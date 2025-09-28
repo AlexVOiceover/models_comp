@@ -1,0 +1,9 @@
+Dimension,Your_Score,Weight
+Task Domain Complexity,6,25%
+Customization Needs,4,15%
+Latency Requirements,5,17%
+Deployment Environment,5,12%
+Model Format/Runtime,6,12%
+Accuracy Requirements,6,7%
+Context/Sequence Length,4,7%
+Quantization Flexibility,4,5%

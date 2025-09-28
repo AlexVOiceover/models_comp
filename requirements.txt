@@ -1,0 +1,29 @@
+# AI Model Comparison Tool Requirements
+
+# Stage 1: Command-line calculator (✅ Complete)
+# No dependencies - uses Python standard library only
+
+# Stage 2: Jupyter notebook interface (🚧 Current)
+pandas>=2.0.0              # Data manipulation and analysis
+numpy>=1.24.0              # Numerical computing
+ipywidgets>=8.0.0          # Interactive Jupyter widgets
+matplotlib>=3.7.0          # Plotting and visualization
+seaborn>=0.12.0            # Statistical visualization
+plotly>=5.15.0             # Interactive charts
+jupyter>=1.0.0             # Jupyter notebook environment
+
+# Stage 3: Multi-source model database (🚧 Current)
+requests>=2.31.0           # HTTP requests for API calls
+supabase>=2.0.0            # Database integration
+huggingface_hub>=0.16.0    # HuggingFace API integration
+python-dotenv>=1.0.0       # Environment variables management
+
+# Stage 4: Web application interface (🚧 Current)
+flask>=2.3.0               # Web framework
+jinja2>=3.1.0              # Template engine (included with Flask)
+werkzeug>=2.3.0            # WSGI toolkit (included with Flask)
+
+# Stage 5+: Future dependencies
+# fastapi>=0.100.0         # Alternative web framework (Stage 5+)
+# openai>=1.0.0            # OpenAI API (Stage 5+)
+# anthropic>=0.3.0         # Anthropic API (Stage 5+)

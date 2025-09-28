@@ -1,0 +1,5649 @@
+{
+  "huggingface-microsoft-DialoGPT-medium": {
+    "model": {
+      "id": "huggingface-microsoft-DialoGPT-medium",
+      "name": "DialoGPT-medium",
+      "source": "huggingface",
+      "model_id": "microsoft/DialoGPT-medium",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation",
+        "conversational"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 552,856 downloads",
+      "download_url": "https://huggingface.co/microsoft/DialoGPT-medium",
+      "documentation_url": "https://huggingface.co/microsoft/DialoGPT-medium",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T15:50:10.453092",
+    "source_type": "huggingface"
+  },
+  "huggingface-microsoft-DialoGPT-large": {
+    "model": {
+      "id": "huggingface-microsoft-DialoGPT-large",
+      "name": "DialoGPT-large",
+      "source": "huggingface",
+      "model_id": "microsoft/DialoGPT-large",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation",
+        "conversational"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 79,343 downloads",
+      "download_url": "https://huggingface.co/microsoft/DialoGPT-large",
+      "documentation_url": "https://huggingface.co/microsoft/DialoGPT-large",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T15:50:10.453107",
+    "source_type": "huggingface"
+  },
+  "huggingface-gpt2": {
+    "model": {
+      "id": "huggingface-gpt2",
+      "name": "gpt2",
+      "source": "huggingface",
+      "model_id": "gpt2",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 11,739,834 downloads",
+      "download_url": "https://huggingface.co/gpt2",
+      "documentation_url": "https://huggingface.co/gpt2",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T15:50:10.453109",
+    "source_type": "huggingface"
+  },
+  "huggingface-gpt2-medium": {
+    "model": {
+      "id": "huggingface-gpt2-medium",
+      "name": "gpt2-medium",
+      "source": "huggingface",
+      "model_id": "gpt2-medium",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 425,385 downloads",
+      "download_url": "https://huggingface.co/gpt2-medium",
+      "documentation_url": "https://huggingface.co/gpt2-medium",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T15:50:10.453110",
+    "source_type": "huggingface"
+  },
+  "huggingface-gpt2-large": {
+    "model": {
+      "id": "huggingface-gpt2-large",
+      "name": "gpt2-large",
+      "source": "huggingface",
+      "model_id": "gpt2-large",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 1,766,984 downloads",
+      "download_url": "https://huggingface.co/gpt2-large",
+      "documentation_url": "https://huggingface.co/gpt2-large",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T15:50:10.453112",
+    "source_type": "huggingface"
+  },
+  "huggingface-gpt2-xl": {
+    "model": {
+      "id": "huggingface-gpt2-xl",
+      "name": "gpt2-xl",
+      "source": "huggingface",
+      "model_id": "gpt2-xl",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 125,830 downloads",
+      "download_url": "https://huggingface.co/gpt2-xl",
+      "documentation_url": "https://huggingface.co/gpt2-xl",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T15:50:10.453113",
+    "source_type": "huggingface"
+  },
+  "huggingface-distilgpt2": {
+    "model": {
+      "id": "huggingface-distilgpt2",
+      "name": "distilgpt2",
+      "source": "huggingface",
+      "model_id": "distilgpt2",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 3,537,064 downloads",
+      "download_url": "https://huggingface.co/distilgpt2",
+      "documentation_url": "https://huggingface.co/distilgpt2",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T15:50:10.453114",
+    "source_type": "huggingface"
+  },
+  "huggingface-facebook-opt-350m": {
+    "model": {
+      "id": "huggingface-facebook-opt-350m",
+      "name": "opt-350m",
+      "source": "huggingface",
+      "model_id": "facebook/opt-350m",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 155,170 downloads",
+      "download_url": "https://huggingface.co/facebook/opt-350m",
+      "documentation_url": "https://huggingface.co/facebook/opt-350m",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T15:50:10.453115",
+    "source_type": "huggingface"
+  },
+  "huggingface-facebook-opt-1.3b": {
+    "model": {
+      "id": "huggingface-facebook-opt-1.3b",
+      "name": "opt-1.3b",
+      "source": "huggingface",
+      "model_id": "facebook/opt-1.3b",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 181,177 downloads",
+      "download_url": "https://huggingface.co/facebook/opt-1.3b",
+      "documentation_url": "https://huggingface.co/facebook/opt-1.3b",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T15:50:10.453116",
+    "source_type": "huggingface"
+  },
+  "huggingface-facebook-opt-2.7b": {
+    "model": {
+      "id": "huggingface-facebook-opt-2.7b",
+      "name": "opt-2.7b",
+      "source": "huggingface",
+      "model_id": "facebook/opt-2.7b",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 57,432 downloads",
+      "download_url": "https://huggingface.co/facebook/opt-2.7b",
+      "documentation_url": "https://huggingface.co/facebook/opt-2.7b",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T15:50:10.453117",
+    "source_type": "huggingface"
+  },
+  "huggingface-EleutherAI-gpt-neo-125M": {
+    "model": {
+      "id": "huggingface-EleutherAI-gpt-neo-125M",
+      "name": "gpt-neo-125m",
+      "source": "huggingface",
+      "model_id": "EleutherAI/gpt-neo-125M",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 78,122 downloads",
+      "download_url": "https://huggingface.co/EleutherAI/gpt-neo-125M",
+      "documentation_url": "https://huggingface.co/EleutherAI/gpt-neo-125M",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T15:50:10.453118",
+    "source_type": "huggingface"
+  },
+  "huggingface-EleutherAI-gpt-neo-1.3B": {
+    "model": {
+      "id": "huggingface-EleutherAI-gpt-neo-1.3B",
+      "name": "gpt-neo-1.3B",
+      "source": "huggingface",
+      "model_id": "EleutherAI/gpt-neo-1.3B",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 67,237 downloads",
+      "download_url": "https://huggingface.co/EleutherAI/gpt-neo-1.3B",
+      "documentation_url": "https://huggingface.co/EleutherAI/gpt-neo-1.3B",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T15:50:10.453119",
+    "source_type": "huggingface"
+  },
+  "huggingface-EleutherAI-gpt-neo-2.7B": {
+    "model": {
+      "id": "huggingface-EleutherAI-gpt-neo-2.7B",
+      "name": "gpt-neo-2.7B",
+      "source": "huggingface",
+      "model_id": "EleutherAI/gpt-neo-2.7B",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 29,651 downloads",
+      "download_url": "https://huggingface.co/EleutherAI/gpt-neo-2.7B",
+      "documentation_url": "https://huggingface.co/EleutherAI/gpt-neo-2.7B",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T15:50:10.453121",
+    "source_type": "huggingface"
+  },
+  "huggingface-EleutherAI-gpt-j-6B": {
+    "model": {
+      "id": "huggingface-EleutherAI-gpt-j-6B",
+      "name": "gpt-j-6b",
+      "source": "huggingface",
+      "model_id": "EleutherAI/gpt-j-6B",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 50,508 downloads",
+      "download_url": "https://huggingface.co/EleutherAI/gpt-j-6B",
+      "documentation_url": "https://huggingface.co/EleutherAI/gpt-j-6B",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T15:50:10.453122",
+    "source_type": "huggingface"
+  },
+  "huggingface-bigscience-bloom-560m": {
+    "model": {
+      "id": "huggingface-bigscience-bloom-560m",
+      "name": "bloom-560m",
+      "source": "huggingface",
+      "model_id": "bigscience/bloom-560m",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 102,820 downloads",
+      "download_url": "https://huggingface.co/bigscience/bloom-560m",
+      "documentation_url": "https://huggingface.co/bigscience/bloom-560m",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T15:50:10.453123",
+    "source_type": "huggingface"
+  },
+  "huggingface-bigscience-bloom-1b1": {
+    "model": {
+      "id": "huggingface-bigscience-bloom-1b1",
+      "name": "bloom-1b1",
+      "source": "huggingface",
+      "model_id": "bigscience/bloom-1b1",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 9,945 downloads",
+      "download_url": "https://huggingface.co/bigscience/bloom-1b1",
+      "documentation_url": "https://huggingface.co/bigscience/bloom-1b1",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T15:50:10.453124",
+    "source_type": "huggingface"
+  },
+  "huggingface-bigscience-bloom-3b": {
+    "model": {
+      "id": "huggingface-bigscience-bloom-3b",
+      "name": "bloom-3b",
+      "source": "huggingface",
+      "model_id": "bigscience/bloom-3b",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 12,820 downloads",
+      "download_url": "https://huggingface.co/bigscience/bloom-3b",
+      "documentation_url": "https://huggingface.co/bigscience/bloom-3b",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T15:50:10.453125",
+    "source_type": "huggingface"
+  },
+  "huggingface-microsoft-CodeBERT-base": {
+    "model": {
+      "id": "huggingface-microsoft-CodeBERT-base",
+      "name": "codebert-base",
+      "source": "huggingface",
+      "model_id": "microsoft/CodeBERT-base",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 552,395 downloads",
+      "download_url": "https://huggingface.co/microsoft/CodeBERT-base",
+      "documentation_url": "https://huggingface.co/microsoft/CodeBERT-base",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T15:50:10.453126",
+    "source_type": "huggingface"
+  },
+  "huggingface-Salesforce-codegen-350M-mono": {
+    "model": {
+      "id": "huggingface-Salesforce-codegen-350M-mono",
+      "name": "codegen-350M-mono",
+      "source": "huggingface",
+      "model_id": "Salesforce/codegen-350M-mono",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 100,793 downloads",
+      "download_url": "https://huggingface.co/Salesforce/codegen-350M-mono",
+      "documentation_url": "https://huggingface.co/Salesforce/codegen-350M-mono",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T15:50:10.453127",
+    "source_type": "huggingface"
+  },
+  "huggingface-Salesforce-codegen-2B-mono": {
+    "model": {
+      "id": "huggingface-Salesforce-codegen-2B-mono",
+      "name": "codegen-2B-mono",
+      "source": "huggingface",
+      "model_id": "Salesforce/codegen-2B-mono",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 1,432 downloads",
+      "download_url": "https://huggingface.co/Salesforce/codegen-2B-mono",
+      "documentation_url": "https://huggingface.co/Salesforce/codegen-2B-mono",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T15:50:10.453128",
+    "source_type": "huggingface"
+  },
+  "huggingface-huggingface-CodeBERTa-small-v1": {
+    "model": {
+      "id": "huggingface-huggingface-CodeBERTa-small-v1",
+      "name": "CodeBERTa-small-v1",
+      "source": "huggingface",
+      "model_id": "huggingface/CodeBERTa-small-v1",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 171,129 downloads",
+      "download_url": "https://huggingface.co/huggingface/CodeBERTa-small-v1",
+      "documentation_url": "https://huggingface.co/huggingface/CodeBERTa-small-v1",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T15:50:10.453130",
+    "source_type": "huggingface"
+  },
+  "huggingface-microsoft-codebert-base-mlm": {
+    "model": {
+      "id": "huggingface-microsoft-codebert-base-mlm",
+      "name": "codebert-base-mlm",
+      "source": "huggingface",
+      "model_id": "microsoft/codebert-base-mlm",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 16,186 downloads",
+      "download_url": "https://huggingface.co/microsoft/codebert-base-mlm",
+      "documentation_url": "https://huggingface.co/microsoft/codebert-base-mlm",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T15:50:10.453130",
+    "source_type": "huggingface"
+  },
+  "huggingface-sentence-transformers-all-MiniLM-L6-v2": {
+    "model": {
+      "id": "huggingface-sentence-transformers-all-MiniLM-L6-v2",
+      "name": "all-MiniLM-L6-v2",
+      "source": "huggingface",
+      "model_id": "sentence-transformers/all-MiniLM-L6-v2",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 91,854,685 downloads",
+      "download_url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2",
+      "documentation_url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T15:50:10.453131",
+    "source_type": "huggingface"
+  },
+  "huggingface-sentence-transformers-all-mpnet-base-v2": {
+    "model": {
+      "id": "huggingface-sentence-transformers-all-mpnet-base-v2",
+      "name": "all-mpnet-base-v2",
+      "source": "huggingface",
+      "model_id": "sentence-transformers/all-mpnet-base-v2",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 16,842,379 downloads",
+      "download_url": "https://huggingface.co/sentence-transformers/all-mpnet-base-v2",
+      "documentation_url": "https://huggingface.co/sentence-transformers/all-mpnet-base-v2",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T15:50:10.453132",
+    "source_type": "huggingface"
+  },
+  "huggingface-bert-base-uncased": {
+    "model": {
+      "id": "huggingface-bert-base-uncased",
+      "name": "bert-base-uncased",
+      "source": "huggingface",
+      "model_id": "bert-base-uncased",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 54,229,912 downloads",
+      "download_url": "https://huggingface.co/bert-base-uncased",
+      "documentation_url": "https://huggingface.co/bert-base-uncased",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T15:50:10.453133",
+    "source_type": "huggingface"
+  },
+  "huggingface-bert-large-uncased": {
+    "model": {
+      "id": "huggingface-bert-large-uncased",
+      "name": "bert-large-uncased",
+      "source": "huggingface",
+      "model_id": "bert-large-uncased",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 585,417 downloads",
+      "download_url": "https://huggingface.co/bert-large-uncased",
+      "documentation_url": "https://huggingface.co/bert-large-uncased",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T15:50:10.453134",
+    "source_type": "huggingface"
+  },
+  "huggingface-distilbert-base-uncased": {
+    "model": {
+      "id": "huggingface-distilbert-base-uncased",
+      "name": "distilbert-base-uncased",
+      "source": "huggingface",
+      "model_id": "distilbert-base-uncased",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 11,401,476 downloads",
+      "download_url": "https://huggingface.co/distilbert-base-uncased",
+      "documentation_url": "https://huggingface.co/distilbert-base-uncased",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T15:50:10.453135",
+    "source_type": "huggingface"
+  },
+  "huggingface-roberta-base": {
+    "model": {
+      "id": "huggingface-roberta-base",
+      "name": "roberta-base",
+      "source": "huggingface",
+      "model_id": "roberta-base",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 11,432,413 downloads",
+      "download_url": "https://huggingface.co/roberta-base",
+      "documentation_url": "https://huggingface.co/roberta-base",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T15:50:10.453136",
+    "source_type": "huggingface"
+  },
+  "huggingface-roberta-large": {
+    "model": {
+      "id": "huggingface-roberta-large",
+      "name": "roberta-large",
+      "source": "huggingface",
+      "model_id": "roberta-large",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 13,384,842 downloads",
+      "download_url": "https://huggingface.co/roberta-large",
+      "documentation_url": "https://huggingface.co/roberta-large",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T15:50:10.453137",
+    "source_type": "huggingface"
+  },
+  "huggingface-albert-base-v2": {
+    "model": {
+      "id": "huggingface-albert-base-v2",
+      "name": "albert-base-v2",
+      "source": "huggingface",
+      "model_id": "albert-base-v2",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 1,193,882 downloads",
+      "download_url": "https://huggingface.co/albert-base-v2",
+      "documentation_url": "https://huggingface.co/albert-base-v2",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T15:50:10.453138",
+    "source_type": "huggingface"
+  },
+  "huggingface-facebook-bart-base": {
+    "model": {
+      "id": "huggingface-facebook-bart-base",
+      "name": "bart-base",
+      "source": "huggingface",
+      "model_id": "facebook/bart-base",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 6,024,853 downloads",
+      "download_url": "https://huggingface.co/facebook/bart-base",
+      "documentation_url": "https://huggingface.co/facebook/bart-base",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T15:50:10.453139",
+    "source_type": "huggingface"
+  },
+  "huggingface-facebook-bart-large": {
+    "model": {
+      "id": "huggingface-facebook-bart-large",
+      "name": "bart-large",
+      "source": "huggingface",
+      "model_id": "facebook/bart-large",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 77,018 downloads",
+      "download_url": "https://huggingface.co/facebook/bart-large",
+      "documentation_url": "https://huggingface.co/facebook/bart-large",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T15:50:10.453140",
+    "source_type": "huggingface"
+  },
+  "huggingface-t5-small": {
+    "model": {
+      "id": "huggingface-t5-small",
+      "name": "t5-small",
+      "source": "huggingface",
+      "model_id": "t5-small",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation",
+        "translation",
+        "summarization"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 5,054,011 downloads",
+      "download_url": "https://huggingface.co/t5-small",
+      "documentation_url": "https://huggingface.co/t5-small",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T15:50:10.453141",
+    "source_type": "huggingface"
+  },
+  "huggingface-t5-base": {
+    "model": {
+      "id": "huggingface-t5-base",
+      "name": "t5-base",
+      "source": "huggingface",
+      "model_id": "t5-base",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation",
+        "translation",
+        "summarization"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 1,413,756 downloads",
+      "download_url": "https://huggingface.co/t5-base",
+      "documentation_url": "https://huggingface.co/t5-base",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T15:50:10.453142",
+    "source_type": "huggingface"
+  },
+  "huggingface-t5-large": {
+    "model": {
+      "id": "huggingface-t5-large",
+      "name": "t5-large",
+      "source": "huggingface",
+      "model_id": "t5-large",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation",
+        "translation",
+        "summarization"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 258,449 downloads",
+      "download_url": "https://huggingface.co/t5-large",
+      "documentation_url": "https://huggingface.co/t5-large",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T15:50:10.453143",
+    "source_type": "huggingface"
+  },
+  "ollama-kimi-k2-1t": {
+    "model": {
+      "id": "ollama-kimi-k2-1t",
+      "name": "Kimi K2 1t",
+      "source": "ollama",
+      "model_id": "kimi-k2:1t",
+      "parameters": 7000000000,
+      "memory_gb_fp16": 14.34,
+      "memory_gb_int8": 7.17,
+      "memory_gb_int4": 3.59,
+      "task_types": [
+        "text-generation"
+      ],
+      "license": "Various",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": false,
+        "edge": false
+      },
+      "description": "Ollama model: Kimi K2 1t",
+      "download_url": "https://ollama.ai/library/kimi-k2:1t",
+      "documentation_url": "https://ollama.ai/library/kimi-k2:1t",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T15:50:10.885000",
+    "source_type": "ollama"
+  },
+  "ollama-qwen3-coder-480b": {
+    "model": {
+      "id": "ollama-qwen3-coder-480b",
+      "name": "Qwen3 Coder 480b",
+      "source": "ollama",
+      "model_id": "qwen3-coder:480b",
+      "parameters": 7000000000,
+      "memory_gb_fp16": 14.34,
+      "memory_gb_int8": 7.17,
+      "memory_gb_int4": 3.59,
+      "task_types": [
+        "text-generation",
+        "code-generation"
+      ],
+      "license": "Tongyi Qianwen License",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": false,
+        "edge": false
+      },
+      "description": "Ollama model: Qwen3 Coder 480b",
+      "download_url": "https://ollama.ai/library/qwen3-coder:480b",
+      "documentation_url": "https://ollama.ai/library/qwen3-coder:480b",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T15:50:10.885009",
+    "source_type": "ollama"
+  },
+  "ollama-deepseek-v3.1-671b": {
+    "model": {
+      "id": "ollama-deepseek-v3.1-671b",
+      "name": "Deepseek V3.1 671b",
+      "source": "ollama",
+      "model_id": "deepseek-v3.1:671b",
+      "parameters": 7000000000,
+      "memory_gb_fp16": 14.34,
+      "memory_gb_int8": 7.17,
+      "memory_gb_int4": 3.59,
+      "task_types": [
+        "text-generation"
+      ],
+      "license": "Various",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": false,
+        "edge": false
+      },
+      "description": "Ollama model: Deepseek V3.1 671b",
+      "download_url": "https://ollama.ai/library/deepseek-v3.1:671b",
+      "documentation_url": "https://ollama.ai/library/deepseek-v3.1:671b",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T15:50:10.885011",
+    "source_type": "ollama"
+  },
+  "ollama-gpt-oss-120b": {
+    "model": {
+      "id": "ollama-gpt-oss-120b",
+      "name": "Gpt Oss 120b",
+      "source": "ollama",
+      "model_id": "gpt-oss:120b",
+      "parameters": 7000000000,
+      "memory_gb_fp16": 14.34,
+      "memory_gb_int8": 7.17,
+      "memory_gb_int4": 3.59,
+      "task_types": [
+        "text-generation"
+      ],
+      "license": "Various",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": false,
+        "edge": false
+      },
+      "description": "Ollama model: Gpt Oss 120b",
+      "download_url": "https://ollama.ai/library/gpt-oss:120b",
+      "documentation_url": "https://ollama.ai/library/gpt-oss:120b",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T15:50:10.885012",
+    "source_type": "ollama"
+  },
+  "ollama-gpt-oss-20b": {
+    "model": {
+      "id": "ollama-gpt-oss-20b",
+      "name": "Gpt Oss 20b",
+      "source": "ollama",
+      "model_id": "gpt-oss:20b",
+      "parameters": 7000000000,
+      "memory_gb_fp16": 14.34,
+      "memory_gb_int8": 7.17,
+      "memory_gb_int4": 3.59,
+      "task_types": [
+        "text-generation"
+      ],
+      "license": "Various",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": false,
+        "edge": false
+      },
+      "description": "Ollama model: Gpt Oss 20b",
+      "download_url": "https://ollama.ai/library/gpt-oss:20b",
+      "documentation_url": "https://ollama.ai/library/gpt-oss:20b",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T15:50:10.885012",
+    "source_type": "ollama"
+  },
+  "openai-gpt-4-turbo": {
+    "model": {
+      "id": "openai-gpt-4-turbo",
+      "name": "GPT-4 Turbo",
+      "source": "openai",
+      "model_id": "gpt-4-turbo",
+      "parameters": 1760000000000,
+      "memory_gb_fp16": null,
+      "memory_gb_int8": null,
+      "memory_gb_int4": null,
+      "task_types": [
+        "text-generation",
+        "conversational",
+        "code-generation"
+      ],
+      "license": "Commercial",
+      "access_type": "api",
+      "deployment_options": {
+        "local": false,
+        "cloud": true,
+        "edge": false
+      },
+      "description": "OpenAI GPT-4 Turbo - system",
+      "download_url": "https://platform.openai.com/docs/models",
+      "documentation_url": null,
+      "context_length": 128000,
+      "metadata": {
+        "owned_by": "system",
+        "created": 1712361441,
+        "api_endpoint": "https://api.openai.com/v1/chat/completions"
+      }
+    },
+    "last_updated": "2025-09-28T15:50:11.663770",
+    "source_type": "openai"
+  },
+  "openai-gpt-4": {
+    "model": {
+      "id": "openai-gpt-4",
+      "name": "GPT-4",
+      "source": "openai",
+      "model_id": "gpt-4",
+      "parameters": 1760000000000,
+      "memory_gb_fp16": null,
+      "memory_gb_int8": null,
+      "memory_gb_int4": null,
+      "task_types": [
+        "text-generation",
+        "conversational",
+        "code-generation"
+      ],
+      "license": "Commercial",
+      "access_type": "api",
+      "deployment_options": {
+        "local": false,
+        "cloud": true,
+        "edge": false
+      },
+      "description": "OpenAI GPT-4 - openai",
+      "download_url": "https://platform.openai.com/docs/models",
+      "documentation_url": null,
+      "context_length": 8192,
+      "metadata": {
+        "owned_by": "openai",
+        "created": 1687882411,
+        "api_endpoint": "https://api.openai.com/v1/chat/completions"
+      }
+    },
+    "last_updated": "2025-09-28T15:50:11.663766",
+    "source_type": "openai"
+  },
+  "openai-gpt-3.5-turbo": {
+    "model": {
+      "id": "openai-gpt-3.5-turbo",
+      "name": "GPT-3.5 Turbo",
+      "source": "openai",
+      "model_id": "gpt-3.5-turbo",
+      "parameters": 175000000000,
+      "memory_gb_fp16": null,
+      "memory_gb_int8": null,
+      "memory_gb_int4": null,
+      "task_types": [
+        "text-generation",
+        "conversational"
+      ],
+      "license": "Commercial",
+      "access_type": "api",
+      "deployment_options": {
+        "local": false,
+        "cloud": true,
+        "edge": false
+      },
+      "description": "Fast, inexpensive model for simple tasks",
+      "download_url": "https://platform.openai.com/docs/models/gpt-3.5-turbo",
+      "documentation_url": null,
+      "context_length": 16385,
+      "metadata": {
+        "pricing_input": 0.0005,
+        "pricing_output": 0.0015,
+        "api_endpoint": "https://api.openai.com/v1/chat/completions"
+      }
+    },
+    "last_updated": "2025-09-28T12:54:13.704264",
+    "source_type": "openai"
+  },
+  "openai-gpt-3.5-turbo-instruct": {
+    "model": {
+      "id": "openai-gpt-3.5-turbo-instruct",
+      "name": "GPT-3.5 Turbo Instruct",
+      "source": "openai",
+      "model_id": "gpt-3.5-turbo-instruct",
+      "parameters": 175000000000,
+      "memory_gb_fp16": null,
+      "memory_gb_int8": null,
+      "memory_gb_int4": null,
+      "task_types": [
+        "text-generation"
+      ],
+      "license": "Commercial",
+      "access_type": "api",
+      "deployment_options": {
+        "local": false,
+        "cloud": true,
+        "edge": false
+      },
+      "description": "Similar capabilities to text-davinci-003 but compatible with legacy Completions endpoint",
+      "download_url": "https://platform.openai.com/docs/models/gpt-3.5-turbo-instruct",
+      "documentation_url": null,
+      "context_length": 4096,
+      "metadata": {
+        "pricing_input": 0.0015,
+        "pricing_output": 0.002,
+        "api_endpoint": "https://api.openai.com/v1/chat/completions"
+      }
+    },
+    "last_updated": "2025-09-28T12:54:13.704265",
+    "source_type": "openai"
+  },
+  "openai-dall-e-3": {
+    "model": {
+      "id": "openai-dall-e-3",
+      "name": "DALL\u00b7E 3",
+      "source": "openai",
+      "model_id": "dall-e-3",
+      "parameters": null,
+      "memory_gb_fp16": null,
+      "memory_gb_int8": null,
+      "memory_gb_int4": null,
+      "task_types": [
+        "text-to-image"
+      ],
+      "license": "Commercial",
+      "access_type": "api",
+      "deployment_options": {
+        "local": false,
+        "cloud": true,
+        "edge": false
+      },
+      "description": "Most capable image generation model",
+      "download_url": "https://platform.openai.com/docs/models/dall-e-3",
+      "documentation_url": null,
+      "context_length": 4000,
+      "metadata": {
+        "pricing_input": 0.04,
+        "pricing_output": null,
+        "api_endpoint": "https://api.openai.com/v1/completions"
+      }
+    },
+    "last_updated": "2025-09-28T12:54:13.704267",
+    "source_type": "openai"
+  },
+  "openai-dall-e-2": {
+    "model": {
+      "id": "openai-dall-e-2",
+      "name": "DALL\u00b7E 2",
+      "source": "openai",
+      "model_id": "dall-e-2",
+      "parameters": null,
+      "memory_gb_fp16": null,
+      "memory_gb_int8": null,
+      "memory_gb_int4": null,
+      "task_types": [
+        "text-to-image"
+      ],
+      "license": "Commercial",
+      "access_type": "api",
+      "deployment_options": {
+        "local": false,
+        "cloud": true,
+        "edge": false
+      },
+      "description": "Previous generation image model",
+      "download_url": "https://platform.openai.com/docs/models/dall-e-2",
+      "documentation_url": null,
+      "context_length": 1000,
+      "metadata": {
+        "pricing_input": 0.02,
+        "pricing_output": null,
+        "api_endpoint": "https://api.openai.com/v1/completions"
+      }
+    },
+    "last_updated": "2025-09-28T12:54:13.704268",
+    "source_type": "openai"
+  },
+  "openai-whisper-1": {
+    "model": {
+      "id": "openai-whisper-1",
+      "name": "Whisper",
+      "source": "openai",
+      "model_id": "whisper-1",
+      "parameters": 1550000000,
+      "memory_gb_fp16": null,
+      "memory_gb_int8": null,
+      "memory_gb_int4": null,
+      "task_types": [
+        "audio-transcription"
+      ],
+      "license": "Commercial",
+      "access_type": "api",
+      "deployment_options": {
+        "local": false,
+        "cloud": true,
+        "edge": false
+      },
+      "description": "General-purpose speech recognition model",
+      "download_url": "https://platform.openai.com/docs/models/whisper-1",
+      "documentation_url": null,
+      "context_length": null,
+      "metadata": {
+        "pricing_input": 0.006,
+        "pricing_output": null,
+        "api_endpoint": "https://api.openai.com/v1/completions"
+      }
+    },
+    "last_updated": "2025-09-28T12:54:13.704269",
+    "source_type": "openai"
+  },
+  "openai-text-embedding-3-large": {
+    "model": {
+      "id": "openai-text-embedding-3-large",
+      "name": "Text Embedding 3 Large",
+      "source": "openai",
+      "model_id": "text-embedding-3-large",
+      "parameters": null,
+      "memory_gb_fp16": null,
+      "memory_gb_int8": null,
+      "memory_gb_int4": null,
+      "task_types": [
+        "embedding"
+      ],
+      "license": "Commercial",
+      "access_type": "api",
+      "deployment_options": {
+        "local": false,
+        "cloud": true,
+        "edge": false
+      },
+      "description": "Most capable embedding model for measuring text similarity",
+      "download_url": "https://platform.openai.com/docs/models/text-embedding-3-large",
+      "documentation_url": null,
+      "context_length": 8191,
+      "metadata": {
+        "pricing_input": 0.00013,
+        "pricing_output": null,
+        "api_endpoint": "https://api.openai.com/v1/completions"
+      }
+    },
+    "last_updated": "2025-09-28T12:54:13.704270",
+    "source_type": "openai"
+  },
+  "openai-text-embedding-3-small": {
+    "model": {
+      "id": "openai-text-embedding-3-small",
+      "name": "Text Embedding 3 Small",
+      "source": "openai",
+      "model_id": "text-embedding-3-small",
+      "parameters": null,
+      "memory_gb_fp16": null,
+      "memory_gb_int8": null,
+      "memory_gb_int4": null,
+      "task_types": [
+        "embedding"
+      ],
+      "license": "Commercial",
+      "access_type": "api",
+      "deployment_options": {
+        "local": false,
+        "cloud": true,
+        "edge": false
+      },
+      "description": "Increased performance over 2nd generation ada embedding model",
+      "download_url": "https://platform.openai.com/docs/models/text-embedding-3-small",
+      "documentation_url": null,
+      "context_length": 8191,
+      "metadata": {
+        "pricing_input": 2e-05,
+        "pricing_output": null,
+        "api_endpoint": "https://api.openai.com/v1/completions"
+      }
+    },
+    "last_updated": "2025-09-28T12:54:13.704271",
+    "source_type": "openai"
+  },
+  "openai-text-embedding-ada-002": {
+    "model": {
+      "id": "openai-text-embedding-ada-002",
+      "name": "Text Embedding Ada 002",
+      "source": "openai",
+      "model_id": "text-embedding-ada-002",
+      "parameters": null,
+      "memory_gb_fp16": null,
+      "memory_gb_int8": null,
+      "memory_gb_int4": null,
+      "task_types": [
+        "embedding"
+      ],
+      "license": "Commercial",
+      "access_type": "api",
+      "deployment_options": {
+        "local": false,
+        "cloud": true,
+        "edge": false
+      },
+      "description": "Previous generation embedding model",
+      "download_url": "https://platform.openai.com/docs/models/text-embedding-ada-002",
+      "documentation_url": null,
+      "context_length": 8191,
+      "metadata": {
+        "pricing_input": 0.0001,
+        "pricing_output": null,
+        "api_endpoint": "https://api.openai.com/v1/completions"
+      }
+    },
+    "last_updated": "2025-09-28T12:54:13.704272",
+    "source_type": "openai"
+  },
+  "anthropic-claude-3-5-sonnet-20241022": {
+    "model": {
+      "id": "anthropic-claude-3-5-sonnet-20241022",
+      "name": "Claude 3.5 Sonnet",
+      "source": "anthropic",
+      "model_id": "claude-3-5-sonnet-20241022",
+      "parameters": null,
+      "memory_gb_fp16": null,
+      "memory_gb_int8": null,
+      "memory_gb_int4": null,
+      "task_types": [
+        "text-generation",
+        "conversational",
+        "code-generation",
+        "summarization"
+      ],
+      "license": "Commercial",
+      "access_type": "api",
+      "deployment_options": {
+        "local": false,
+        "cloud": true,
+        "edge": false
+      },
+      "description": "Most intelligent model, strongest performance on reasoning, knowledge, and coding",
+      "download_url": "https://docs.anthropic.com/claude/reference/models",
+      "documentation_url": null,
+      "context_length": 200000,
+      "metadata": {
+        "pricing_input": 0.003,
+        "pricing_output": 0.015,
+        "max_output_tokens": 8192,
+        "api_endpoint": "https://api.anthropic.com/v1/messages",
+        "model_family": "claude-3"
+      }
+    },
+    "last_updated": "2025-09-28T15:50:11.663852",
+    "source_type": "anthropic"
+  },
+  "anthropic-claude-3-opus-20240229": {
+    "model": {
+      "id": "anthropic-claude-3-opus-20240229",
+      "name": "Claude 3 Opus",
+      "source": "anthropic",
+      "model_id": "claude-3-opus-20240229",
+      "parameters": null,
+      "memory_gb_fp16": null,
+      "memory_gb_int8": null,
+      "memory_gb_int4": null,
+      "task_types": [
+        "text-generation",
+        "conversational",
+        "code-generation"
+      ],
+      "license": "Commercial",
+      "access_type": "api",
+      "deployment_options": {
+        "local": false,
+        "cloud": true,
+        "edge": false
+      },
+      "description": "Most powerful model for highly complex tasks",
+      "download_url": "https://docs.anthropic.com/claude/reference/models",
+      "documentation_url": null,
+      "context_length": 200000,
+      "metadata": {
+        "pricing_input": 0.015,
+        "pricing_output": 0.075,
+        "max_output_tokens": 4096,
+        "api_endpoint": "https://api.anthropic.com/v1/messages",
+        "model_family": "claude-3"
+      }
+    },
+    "last_updated": "2025-09-28T15:50:11.663855",
+    "source_type": "anthropic"
+  },
+  "anthropic-claude-3-sonnet-20240229": {
+    "model": {
+      "id": "anthropic-claude-3-sonnet-20240229",
+      "name": "Claude 3 Sonnet",
+      "source": "anthropic",
+      "model_id": "claude-3-sonnet-20240229",
+      "parameters": null,
+      "memory_gb_fp16": null,
+      "memory_gb_int8": null,
+      "memory_gb_int4": null,
+      "task_types": [
+        "text-generation",
+        "conversational",
+        "code-generation"
+      ],
+      "license": "Commercial",
+      "access_type": "api",
+      "deployment_options": {
+        "local": false,
+        "cloud": true,
+        "edge": false
+      },
+      "description": "Balance of intelligence and speed for enterprise workloads",
+      "download_url": "https://docs.anthropic.com/claude/reference/models",
+      "documentation_url": null,
+      "context_length": 200000,
+      "metadata": {
+        "pricing_input": 0.003,
+        "pricing_output": 0.015,
+        "max_output_tokens": 4096,
+        "api_endpoint": "https://api.anthropic.com/v1/messages",
+        "model_family": "claude-3"
+      }
+    },
+    "last_updated": "2025-09-28T15:50:11.663856",
+    "source_type": "anthropic"
+  },
+  "anthropic-claude-3-haiku-20240307": {
+    "model": {
+      "id": "anthropic-claude-3-haiku-20240307",
+      "name": "Claude 3 Haiku",
+      "source": "anthropic",
+      "model_id": "claude-3-haiku-20240307",
+      "parameters": null,
+      "memory_gb_fp16": null,
+      "memory_gb_int8": null,
+      "memory_gb_int4": null,
+      "task_types": [
+        "text-generation",
+        "conversational"
+      ],
+      "license": "Commercial",
+      "access_type": "api",
+      "deployment_options": {
+        "local": false,
+        "cloud": true,
+        "edge": false
+      },
+      "description": "Fastest and most compact model for near-instant responsiveness",
+      "download_url": "https://docs.anthropic.com/claude/reference/models",
+      "documentation_url": null,
+      "context_length": 200000,
+      "metadata": {
+        "pricing_input": 0.00025,
+        "pricing_output": 0.00125,
+        "max_output_tokens": 4096,
+        "api_endpoint": "https://api.anthropic.com/v1/messages",
+        "model_family": "claude-3"
+      }
+    },
+    "last_updated": "2025-09-28T15:50:11.663857",
+    "source_type": "anthropic"
+  },
+  "anthropic-claude-2.1": {
+    "model": {
+      "id": "anthropic-claude-2.1",
+      "name": "Claude 2.1",
+      "source": "anthropic",
+      "model_id": "claude-2.1",
+      "parameters": null,
+      "memory_gb_fp16": null,
+      "memory_gb_int8": null,
+      "memory_gb_int4": null,
+      "task_types": [
+        "text-generation",
+        "conversational",
+        "summarization"
+      ],
+      "license": "Commercial",
+      "access_type": "api",
+      "deployment_options": {
+        "local": false,
+        "cloud": true,
+        "edge": false
+      },
+      "description": "Previous generation Claude model with strong performance",
+      "download_url": "https://docs.anthropic.com/claude/reference/models",
+      "documentation_url": null,
+      "context_length": 200000,
+      "metadata": {
+        "pricing_input": 0.008,
+        "pricing_output": 0.024,
+        "max_output_tokens": 4096,
+        "api_endpoint": "https://api.anthropic.com/v1/messages",
+        "model_family": "claude-2"
+      }
+    },
+    "last_updated": "2025-09-28T15:50:11.663857",
+    "source_type": "anthropic"
+  },
+  "anthropic-claude-2.0": {
+    "model": {
+      "id": "anthropic-claude-2.0",
+      "name": "Claude 2.0",
+      "source": "anthropic",
+      "model_id": "claude-2.0",
+      "parameters": null,
+      "memory_gb_fp16": null,
+      "memory_gb_int8": null,
+      "memory_gb_int4": null,
+      "task_types": [
+        "text-generation",
+        "conversational"
+      ],
+      "license": "Commercial",
+      "access_type": "api",
+      "deployment_options": {
+        "local": false,
+        "cloud": true,
+        "edge": false
+      },
+      "description": "Earlier version of Claude 2",
+      "download_url": "https://docs.anthropic.com/claude/reference/models",
+      "documentation_url": null,
+      "context_length": 100000,
+      "metadata": {
+        "pricing_input": 0.008,
+        "pricing_output": 0.024,
+        "max_output_tokens": 4096,
+        "api_endpoint": "https://api.anthropic.com/v1/messages",
+        "model_family": "claude-2"
+      }
+    },
+    "last_updated": "2025-09-28T15:50:11.663858",
+    "source_type": "anthropic"
+  },
+  "anthropic-claude-instant-1.2": {
+    "model": {
+      "id": "anthropic-claude-instant-1.2",
+      "name": "Claude Instant 1.2",
+      "source": "anthropic",
+      "model_id": "claude-instant-1.2",
+      "parameters": null,
+      "memory_gb_fp16": null,
+      "memory_gb_int8": null,
+      "memory_gb_int4": null,
+      "task_types": [
+        "text-generation",
+        "conversational"
+      ],
+      "license": "Commercial",
+      "access_type": "api",
+      "deployment_options": {
+        "local": false,
+        "cloud": true,
+        "edge": false
+      },
+      "description": "Faster, lower-cost model for simple tasks",
+      "download_url": "https://docs.anthropic.com/claude/reference/models",
+      "documentation_url": null,
+      "context_length": 100000,
+      "metadata": {
+        "pricing_input": 0.0008,
+        "pricing_output": 0.0024,
+        "max_output_tokens": 4096,
+        "api_endpoint": "https://api.anthropic.com/v1/messages",
+        "model_family": "claude-instant"
+      }
+    },
+    "last_updated": "2025-09-28T15:50:11.663859",
+    "source_type": "anthropic"
+  },
+  "google-gemini-1.5-pro": {
+    "model": {
+      "id": "google-gemini-1.5-pro",
+      "name": "Gemini 1.5 Pro",
+      "source": "google",
+      "model_id": "gemini-1.5-pro",
+      "parameters": null,
+      "memory_gb_fp16": null,
+      "memory_gb_int8": null,
+      "memory_gb_int4": null,
+      "task_types": [
+        "text-generation",
+        "conversational",
+        "code-generation",
+        "summarization"
+      ],
+      "license": "Commercial",
+      "access_type": "api",
+      "deployment_options": {
+        "local": false,
+        "cloud": true,
+        "edge": false
+      },
+      "description": "Most capable Gemini model with 2M context window",
+      "download_url": "https://ai.google.dev/models",
+      "documentation_url": null,
+      "context_length": 2097152,
+      "metadata": {
+        "pricing_input": 0.00125,
+        "pricing_output": 0.00375,
+        "multimodal": true,
+        "api_endpoint": "https://generativelanguage.googleapis.com/v1/models/gemini-1.5-pro:generateContent",
+        "model_family": "gemini"
+      }
+    },
+    "last_updated": "2025-09-28T15:50:11.663896",
+    "source_type": "google"
+  },
+  "google-gemini-1.5-flash": {
+    "model": {
+      "id": "google-gemini-1.5-flash",
+      "name": "Gemini 1.5 Flash",
+      "source": "google",
+      "model_id": "gemini-1.5-flash",
+      "parameters": null,
+      "memory_gb_fp16": null,
+      "memory_gb_int8": null,
+      "memory_gb_int4": null,
+      "task_types": [
+        "text-generation",
+        "conversational",
+        "code-generation"
+      ],
+      "license": "Commercial",
+      "access_type": "api",
+      "deployment_options": {
+        "local": false,
+        "cloud": true,
+        "edge": false
+      },
+      "description": "Fast and versatile performance across multimodal tasks",
+      "download_url": "https://ai.google.dev/models",
+      "documentation_url": null,
+      "context_length": 1048576,
+      "metadata": {
+        "pricing_input": 7.5e-05,
+        "pricing_output": 0.0003,
+        "multimodal": true,
+        "api_endpoint": "https://generativelanguage.googleapis.com/v1/models/gemini-1.5-flash:generateContent",
+        "model_family": "gemini"
+      }
+    },
+    "last_updated": "2025-09-28T15:50:11.663898",
+    "source_type": "google"
+  },
+  "google-gemini-1.0-pro": {
+    "model": {
+      "id": "google-gemini-1.0-pro",
+      "name": "Gemini 1.0 Pro",
+      "source": "google",
+      "model_id": "gemini-1.0-pro",
+      "parameters": null,
+      "memory_gb_fp16": null,
+      "memory_gb_int8": null,
+      "memory_gb_int4": null,
+      "task_types": [
+        "text-generation",
+        "conversational",
+        "code-generation"
+      ],
+      "license": "Commercial",
+      "access_type": "api",
+      "deployment_options": {
+        "local": false,
+        "cloud": true,
+        "edge": false
+      },
+      "description": "Best performance for complex reasoning tasks",
+      "download_url": "https://ai.google.dev/models",
+      "documentation_url": null,
+      "context_length": 32768,
+      "metadata": {
+        "pricing_input": 0.0005,
+        "pricing_output": 0.0015,
+        "multimodal": false,
+        "api_endpoint": "https://generativelanguage.googleapis.com/v1/models/gemini-1.0-pro:generateContent",
+        "model_family": "gemini"
+      }
+    },
+    "last_updated": "2025-09-28T15:50:11.663899",
+    "source_type": "google"
+  },
+  "google-gemini-1.0-pro-vision": {
+    "model": {
+      "id": "google-gemini-1.0-pro-vision",
+      "name": "Gemini 1.0 Pro Vision",
+      "source": "google",
+      "model_id": "gemini-1.0-pro-vision",
+      "parameters": null,
+      "memory_gb_fp16": null,
+      "memory_gb_int8": null,
+      "memory_gb_int4": null,
+      "task_types": [
+        "text-generation",
+        "image-classification",
+        "conversational"
+      ],
+      "license": "Commercial",
+      "access_type": "api",
+      "deployment_options": {
+        "local": false,
+        "cloud": true,
+        "edge": false
+      },
+      "description": "Multimodal model that accepts text and images",
+      "download_url": "https://ai.google.dev/models",
+      "documentation_url": null,
+      "context_length": 16384,
+      "metadata": {
+        "pricing_input": 0.00025,
+        "pricing_output": 0.0005,
+        "multimodal": true,
+        "api_endpoint": "https://generativelanguage.googleapis.com/v1/models/gemini-1.0-pro-vision:generateContent",
+        "model_family": "gemini"
+      }
+    },
+    "last_updated": "2025-09-28T15:50:11.663900",
+    "source_type": "google"
+  },
+  "google-text-bison": {
+    "model": {
+      "id": "google-text-bison",
+      "name": "PaLM 2 Text Bison",
+      "source": "google",
+      "model_id": "text-bison",
+      "parameters": 340000000000,
+      "memory_gb_fp16": null,
+      "memory_gb_int8": null,
+      "memory_gb_int4": null,
+      "task_types": [
+        "text-generation",
+        "summarization"
+      ],
+      "license": "Commercial",
+      "access_type": "api",
+      "deployment_options": {
+        "local": false,
+        "cloud": true,
+        "edge": false
+      },
+      "description": "Optimized for text generation tasks",
+      "download_url": "https://ai.google.dev/models",
+      "documentation_url": null,
+      "context_length": 8192,
+      "metadata": {
+        "pricing_input": 0.0005,
+        "pricing_output": 0.0005,
+        "multimodal": false,
+        "api_endpoint": "https://us-central1-aiplatform.googleapis.com/v1/projects/{project}/locations/{location}/publishers/google/models/text-bison:predict",
+        "model_family": "palm"
+      }
+    },
+    "last_updated": "2025-09-28T15:50:11.663901",
+    "source_type": "google"
+  },
+  "google-chat-bison": {
+    "model": {
+      "id": "google-chat-bison",
+      "name": "PaLM 2 Chat Bison",
+      "source": "google",
+      "model_id": "chat-bison",
+      "parameters": 340000000000,
+      "memory_gb_fp16": null,
+      "memory_gb_int8": null,
+      "memory_gb_int4": null,
+      "task_types": [
+        "conversational",
+        "text-generation"
+      ],
+      "license": "Commercial",
+      "access_type": "api",
+      "deployment_options": {
+        "local": false,
+        "cloud": true,
+        "edge": false
+      },
+      "description": "Fine-tuned for multi-turn conversations",
+      "download_url": "https://ai.google.dev/models",
+      "documentation_url": null,
+      "context_length": 8192,
+      "metadata": {
+        "pricing_input": 0.0005,
+        "pricing_output": 0.0005,
+        "multimodal": false,
+        "api_endpoint": "https://us-central1-aiplatform.googleapis.com/v1/projects/{project}/locations/{location}/publishers/google/models/chat-bison:predict",
+        "model_family": "palm"
+      }
+    },
+    "last_updated": "2025-09-28T15:50:11.663902",
+    "source_type": "google"
+  },
+  "google-code-bison": {
+    "model": {
+      "id": "google-code-bison",
+      "name": "PaLM 2 Code Bison",
+      "source": "google",
+      "model_id": "code-bison",
+      "parameters": 340000000000,
+      "memory_gb_fp16": null,
+      "memory_gb_int8": null,
+      "memory_gb_int4": null,
+      "task_types": [
+        "code-generation",
+        "text-generation"
+      ],
+      "license": "Commercial",
+      "access_type": "api",
+      "deployment_options": {
+        "local": false,
+        "cloud": true,
+        "edge": false
+      },
+      "description": "Fine-tuned for code generation and completion",
+      "download_url": "https://ai.google.dev/models",
+      "documentation_url": null,
+      "context_length": 8192,
+      "metadata": {
+        "pricing_input": 0.0005,
+        "pricing_output": 0.0005,
+        "multimodal": false,
+        "api_endpoint": "https://us-central1-aiplatform.googleapis.com/v1/projects/{project}/locations/{location}/publishers/google/models/code-bison:predict",
+        "model_family": "palm"
+      }
+    },
+    "last_updated": "2025-09-28T15:50:11.663902",
+    "source_type": "google"
+  },
+  "google-codechat-bison": {
+    "model": {
+      "id": "google-codechat-bison",
+      "name": "PaLM 2 Code Chat Bison",
+      "source": "google",
+      "model_id": "codechat-bison",
+      "parameters": 340000000000,
+      "memory_gb_fp16": null,
+      "memory_gb_int8": null,
+      "memory_gb_int4": null,
+      "task_types": [
+        "code-generation",
+        "conversational"
+      ],
+      "license": "Commercial",
+      "access_type": "api",
+      "deployment_options": {
+        "local": false,
+        "cloud": true,
+        "edge": false
+      },
+      "description": "Code-focused conversational model",
+      "download_url": "https://ai.google.dev/models",
+      "documentation_url": null,
+      "context_length": 8192,
+      "metadata": {
+        "pricing_input": 0.0005,
+        "pricing_output": 0.0005,
+        "multimodal": false,
+        "api_endpoint": "https://us-central1-aiplatform.googleapis.com/v1/projects/{project}/locations/{location}/publishers/google/models/codechat-bison:predict",
+        "model_family": "palm"
+      }
+    },
+    "last_updated": "2025-09-28T15:50:11.663903",
+    "source_type": "google"
+  },
+  "google-textembedding-gecko": {
+    "model": {
+      "id": "google-textembedding-gecko",
+      "name": "Text Embedding Gecko",
+      "source": "google",
+      "model_id": "textembedding-gecko",
+      "parameters": null,
+      "memory_gb_fp16": null,
+      "memory_gb_int8": null,
+      "memory_gb_int4": null,
+      "task_types": [
+        "embedding"
+      ],
+      "license": "Commercial",
+      "access_type": "api",
+      "deployment_options": {
+        "local": false,
+        "cloud": true,
+        "edge": false
+      },
+      "description": "Text embeddings for semantic similarity and search",
+      "download_url": "https://ai.google.dev/models",
+      "documentation_url": null,
+      "context_length": 3072,
+      "metadata": {
+        "pricing_input": 0.0001,
+        "pricing_output": 0,
+        "multimodal": false,
+        "api_endpoint": "https://us-central1-aiplatform.googleapis.com/v1/projects/{project}/locations/{location}/publishers/google/models/textembedding-gecko:predict",
+        "model_family": "palm"
+      }
+    },
+    "last_updated": "2025-09-28T15:50:11.663904",
+    "source_type": "google"
+  },
+  "google-embedding-001": {
+    "model": {
+      "id": "google-embedding-001",
+      "name": "Universal Sentence Encoder",
+      "source": "google",
+      "model_id": "embedding-001",
+      "parameters": null,
+      "memory_gb_fp16": null,
+      "memory_gb_int8": null,
+      "memory_gb_int4": null,
+      "task_types": [
+        "embedding"
+      ],
+      "license": "Commercial",
+      "access_type": "api",
+      "deployment_options": {
+        "local": false,
+        "cloud": true,
+        "edge": false
+      },
+      "description": "Multilingual text embeddings",
+      "download_url": "https://ai.google.dev/models",
+      "documentation_url": null,
+      "context_length": 512,
+      "metadata": {
+        "pricing_input": 0.0001,
+        "pricing_output": 0,
+        "multimodal": false,
+        "api_endpoint": "https://us-central1-aiplatform.googleapis.com/v1/projects/{project}/locations/{location}/publishers/google/models/embedding-001:predict",
+        "model_family": "other"
+      }
+    },
+    "last_updated": "2025-09-28T15:50:11.663905",
+    "source_type": "google"
+  },
+  "meta-llama-2-7b": {
+    "model": {
+      "id": "meta-llama-2-7b",
+      "name": "LLaMA 2 7B",
+      "source": "meta",
+      "model_id": "llama-2-7b",
+      "parameters": 7000000000,
+      "memory_gb_fp16": null,
+      "memory_gb_int8": null,
+      "memory_gb_int4": null,
+      "task_types": [
+        "text-generation",
+        "conversational"
+      ],
+      "license": "Custom Commercial (LLaMA 2)",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": false
+      },
+      "description": "Meta's foundation model for general text tasks",
+      "download_url": "https://ai.meta.com/llama/",
+      "documentation_url": null,
+      "context_length": 4096,
+      "metadata": {
+        "memory_gb_fp16": 14.0,
+        "memory_gb_int8": 7.0,
+        "memory_gb_int4": 3.5,
+        "model_family": "llama-2",
+        "specialized": false,
+        "huggingface_id": "meta-llama/llama_2_7b"
+      }
+    },
+    "last_updated": "2025-09-28T15:50:11.663964",
+    "source_type": "meta"
+  },
+  "meta-llama-2-7b-chat": {
+    "model": {
+      "id": "meta-llama-2-7b-chat",
+      "name": "LLaMA 2 7B Chat",
+      "source": "meta",
+      "model_id": "llama-2-7b-chat",
+      "parameters": 7000000000,
+      "memory_gb_fp16": null,
+      "memory_gb_int8": null,
+      "memory_gb_int4": null,
+      "task_types": [
+        "conversational",
+        "text-generation"
+      ],
+      "license": "Custom Commercial (LLaMA 2)",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": false
+      },
+      "description": "Fine-tuned LLaMA 2 for dialogue use cases",
+      "download_url": "https://ai.meta.com/llama/",
+      "documentation_url": null,
+      "context_length": 4096,
+      "metadata": {
+        "memory_gb_fp16": 14.0,
+        "memory_gb_int8": 7.0,
+        "memory_gb_int4": 3.5,
+        "model_family": "llama-2",
+        "specialized": false,
+        "huggingface_id": "meta-llama/llama_2_7b_chat"
+      }
+    },
+    "last_updated": "2025-09-28T15:50:11.663966",
+    "source_type": "meta"
+  },
+  "meta-llama-2-13b": {
+    "model": {
+      "id": "meta-llama-2-13b",
+      "name": "LLaMA 2 13B",
+      "source": "meta",
+      "model_id": "llama-2-13b",
+      "parameters": 13000000000,
+      "memory_gb_fp16": null,
+      "memory_gb_int8": null,
+      "memory_gb_int4": null,
+      "task_types": [
+        "text-generation",
+        "conversational"
+      ],
+      "license": "Custom Commercial (LLaMA 2)",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": false
+      },
+      "description": "Larger LLaMA 2 model with improved capabilities",
+      "download_url": "https://ai.meta.com/llama/",
+      "documentation_url": null,
+      "context_length": 4096,
+      "metadata": {
+        "memory_gb_fp16": 26.0,
+        "memory_gb_int8": 13.0,
+        "memory_gb_int4": 6.5,
+        "model_family": "llama-2",
+        "specialized": false,
+        "huggingface_id": "meta-llama/llama_2_13b"
+      }
+    },
+    "last_updated": "2025-09-28T15:50:11.663968",
+    "source_type": "meta"
+  },
+  "meta-llama-2-13b-chat": {
+    "model": {
+      "id": "meta-llama-2-13b-chat",
+      "name": "LLaMA 2 13B Chat",
+      "source": "meta",
+      "model_id": "llama-2-13b-chat",
+      "parameters": 13000000000,
+      "memory_gb_fp16": null,
+      "memory_gb_int8": null,
+      "memory_gb_int4": null,
+      "task_types": [
+        "conversational",
+        "text-generation"
+      ],
+      "license": "Custom Commercial (LLaMA 2)",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": false
+      },
+      "description": "Chat-optimized LLaMA 2 13B model",
+      "download_url": "https://ai.meta.com/llama/",
+      "documentation_url": null,
+      "context_length": 4096,
+      "metadata": {
+        "memory_gb_fp16": 26.0,
+        "memory_gb_int8": 13.0,
+        "memory_gb_int4": 6.5,
+        "model_family": "llama-2",
+        "specialized": false,
+        "huggingface_id": "meta-llama/llama_2_13b_chat"
+      }
+    },
+    "last_updated": "2025-09-28T15:50:11.663969",
+    "source_type": "meta"
+  },
+  "meta-llama-2-70b": {
+    "model": {
+      "id": "meta-llama-2-70b",
+      "name": "LLaMA 2 70B",
+      "source": "meta",
+      "model_id": "llama-2-70b",
+      "parameters": 70000000000,
+      "memory_gb_fp16": null,
+      "memory_gb_int8": null,
+      "memory_gb_int4": null,
+      "task_types": [
+        "text-generation",
+        "conversational",
+        "code-generation"
+      ],
+      "license": "Custom Commercial (LLaMA 2)",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": false
+      },
+      "description": "Largest LLaMA 2 model with state-of-the-art performance",
+      "download_url": "https://ai.meta.com/llama/",
+      "documentation_url": null,
+      "context_length": 4096,
+      "metadata": {
+        "memory_gb_fp16": 140.0,
+        "memory_gb_int8": 70.0,
+        "memory_gb_int4": 35.0,
+        "model_family": "llama-2",
+        "specialized": false,
+        "huggingface_id": "meta-llama/llama_2_70b"
+      }
+    },
+    "last_updated": "2025-09-28T15:50:11.663970",
+    "source_type": "meta"
+  },
+  "meta-llama-2-70b-chat": {
+    "model": {
+      "id": "meta-llama-2-70b-chat",
+      "name": "LLaMA 2 70B Chat",
+      "source": "meta",
+      "model_id": "llama-2-70b-chat",
+      "parameters": 70000000000,
+      "memory_gb_fp16": null,
+      "memory_gb_int8": null,
+      "memory_gb_int4": null,
+      "task_types": [
+        "conversational",
+        "text-generation",
+        "code-generation"
+      ],
+      "license": "Custom Commercial (LLaMA 2)",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": false
+      },
+      "description": "Chat-optimized LLaMA 2 70B model",
+      "download_url": "https://ai.meta.com/llama/",
+      "documentation_url": null,
+      "context_length": 4096,
+      "metadata": {
+        "memory_gb_fp16": 140.0,
+        "memory_gb_int8": 70.0,
+        "memory_gb_int4": 35.0,
+        "model_family": "llama-2",
+        "specialized": false,
+        "huggingface_id": "meta-llama/llama_2_70b_chat"
+      }
+    },
+    "last_updated": "2025-09-28T15:50:11.663970",
+    "source_type": "meta"
+  },
+  "meta-code-llama-7b": {
+    "model": {
+      "id": "meta-code-llama-7b",
+      "name": "Code Llama 7B",
+      "source": "meta",
+      "model_id": "code-llama-7b",
+      "parameters": 7000000000,
+      "memory_gb_fp16": null,
+      "memory_gb_int8": null,
+      "memory_gb_int4": null,
+      "task_types": [
+        "code-generation",
+        "text-generation"
+      ],
+      "license": "Custom Commercial (LLaMA 2)",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": false
+      },
+      "description": "Code-specialized LLaMA model for programming tasks",
+      "download_url": "https://ai.meta.com/llama/",
+      "documentation_url": null,
+      "context_length": 16384,
+      "metadata": {
+        "memory_gb_fp16": 14.0,
+        "memory_gb_int8": 7.0,
+        "memory_gb_int4": 3.5,
+        "model_family": "code-llama",
+        "specialized": true,
+        "huggingface_id": "meta-llama/code_llama_7b"
+      }
+    },
+    "last_updated": "2025-09-28T15:50:11.663971",
+    "source_type": "meta"
+  },
+  "meta-code-llama-7b-instruct": {
+    "model": {
+      "id": "meta-code-llama-7b-instruct",
+      "name": "Code Llama 7B Instruct",
+      "source": "meta",
+      "model_id": "code-llama-7b-instruct",
+      "parameters": 7000000000,
+      "memory_gb_fp16": null,
+      "memory_gb_int8": null,
+      "memory_gb_int4": null,
+      "task_types": [
+        "code-generation",
+        "text-generation"
+      ],
+      "license": "Custom Commercial (LLaMA 2)",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": false
+      },
+      "description": "Instruction-tuned Code Llama for code assistance",
+      "download_url": "https://ai.meta.com/llama/",
+      "documentation_url": null,
+      "context_length": 16384,
+      "metadata": {
+        "memory_gb_fp16": 14.0,
+        "memory_gb_int8": 7.0,
+        "memory_gb_int4": 3.5,
+        "model_family": "code-llama",
+        "specialized": true,
+        "huggingface_id": "meta-llama/code_llama_7b_instruct"
+      }
+    },
+    "last_updated": "2025-09-28T15:50:11.663972",
+    "source_type": "meta"
+  },
+  "meta-code-llama-13b": {
+    "model": {
+      "id": "meta-code-llama-13b",
+      "name": "Code Llama 13B",
+      "source": "meta",
+      "model_id": "code-llama-13b",
+      "parameters": 13000000000,
+      "memory_gb_fp16": null,
+      "memory_gb_int8": null,
+      "memory_gb_int4": null,
+      "task_types": [
+        "code-generation",
+        "text-generation"
+      ],
+      "license": "Custom Commercial (LLaMA 2)",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": false
+      },
+      "description": "Larger Code Llama for complex programming tasks",
+      "download_url": "https://ai.meta.com/llama/",
+      "documentation_url": null,
+      "context_length": 16384,
+      "metadata": {
+        "memory_gb_fp16": 26.0,
+        "memory_gb_int8": 13.0,
+        "memory_gb_int4": 6.5,
+        "model_family": "code-llama",
+        "specialized": true,
+        "huggingface_id": "meta-llama/code_llama_13b"
+      }
+    },
+    "last_updated": "2025-09-28T15:50:11.663972",
+    "source_type": "meta"
+  },
+  "meta-code-llama-13b-instruct": {
+    "model": {
+      "id": "meta-code-llama-13b-instruct",
+      "name": "Code Llama 13B Instruct",
+      "source": "meta",
+      "model_id": "code-llama-13b-instruct",
+      "parameters": 13000000000,
+      "memory_gb_fp16": null,
+      "memory_gb_int8": null,
+      "memory_gb_int4": null,
+      "task_types": [
+        "code-generation",
+        "text-generation"
+      ],
+      "license": "Custom Commercial (LLaMA 2)",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": false
+      },
+      "description": "Instruction-tuned Code Llama 13B model",
+      "download_url": "https://ai.meta.com/llama/",
+      "documentation_url": null,
+      "context_length": 16384,
+      "metadata": {
+        "memory_gb_fp16": 26.0,
+        "memory_gb_int8": 13.0,
+        "memory_gb_int4": 6.5,
+        "model_family": "code-llama",
+        "specialized": true,
+        "huggingface_id": "meta-llama/code_llama_13b_instruct"
+      }
+    },
+    "last_updated": "2025-09-28T15:50:11.663973",
+    "source_type": "meta"
+  },
+  "meta-code-llama-34b": {
+    "model": {
+      "id": "meta-code-llama-34b",
+      "name": "Code Llama 34B",
+      "source": "meta",
+      "model_id": "code-llama-34b",
+      "parameters": 34000000000,
+      "memory_gb_fp16": null,
+      "memory_gb_int8": null,
+      "memory_gb_int4": null,
+      "task_types": [
+        "code-generation",
+        "text-generation"
+      ],
+      "license": "Custom Commercial (LLaMA 2)",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": false
+      },
+      "description": "Largest Code Llama for professional development",
+      "download_url": "https://ai.meta.com/llama/",
+      "documentation_url": null,
+      "context_length": 16384,
+      "metadata": {
+        "memory_gb_fp16": 68.0,
+        "memory_gb_int8": 34.0,
+        "memory_gb_int4": 17.0,
+        "model_family": "code-llama",
+        "specialized": true,
+        "huggingface_id": "meta-llama/code_llama_34b"
+      }
+    },
+    "last_updated": "2025-09-28T15:50:11.663974",
+    "source_type": "meta"
+  },
+  "meta-code-llama-34b-instruct": {
+    "model": {
+      "id": "meta-code-llama-34b-instruct",
+      "name": "Code Llama 34B Instruct",
+      "source": "meta",
+      "model_id": "code-llama-34b-instruct",
+      "parameters": 34000000000,
+      "memory_gb_fp16": null,
+      "memory_gb_int8": null,
+      "memory_gb_int4": null,
+      "task_types": [
+        "code-generation",
+        "text-generation"
+      ],
+      "license": "Custom Commercial (LLaMA 2)",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": false
+      },
+      "description": "Instruction-tuned Code Llama 34B model",
+      "download_url": "https://ai.meta.com/llama/",
+      "documentation_url": null,
+      "context_length": 16384,
+      "metadata": {
+        "memory_gb_fp16": 68.0,
+        "memory_gb_int8": 34.0,
+        "memory_gb_int4": 17.0,
+        "model_family": "code-llama",
+        "specialized": true,
+        "huggingface_id": "meta-llama/code_llama_34b_instruct"
+      }
+    },
+    "last_updated": "2025-09-28T15:50:11.663974",
+    "source_type": "meta"
+  },
+  "meta-purple-llama-cybersecurity": {
+    "model": {
+      "id": "meta-purple-llama-cybersecurity",
+      "name": "Purple Llama CyberSecurity",
+      "source": "meta",
+      "model_id": "purple-llama-cybersecurity",
+      "parameters": 7000000000,
+      "memory_gb_fp16": null,
+      "memory_gb_int8": null,
+      "memory_gb_int4": null,
+      "task_types": [
+        "text-classification",
+        "text-generation"
+      ],
+      "license": "Custom Commercial (LLaMA 2)",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": false
+      },
+      "description": "Cybersecurity evaluation model for responsible AI",
+      "download_url": "https://ai.meta.com/llama/",
+      "documentation_url": null,
+      "context_length": 4096,
+      "metadata": {
+        "memory_gb_fp16": 14.0,
+        "memory_gb_int8": 7.0,
+        "memory_gb_int4": 3.5,
+        "model_family": "purple-llama",
+        "specialized": true,
+        "huggingface_id": "meta-llama/purple_llama_cybersecurity"
+      }
+    },
+    "last_updated": "2025-09-28T15:50:11.663975",
+    "source_type": "meta"
+  },
+  "meta-seamless-m4t-large": {
+    "model": {
+      "id": "meta-seamless-m4t-large",
+      "name": "SeamlessM4T Large",
+      "source": "meta",
+      "model_id": "seamless-m4t-large",
+      "parameters": 2300000000,
+      "memory_gb_fp16": null,
+      "memory_gb_int8": null,
+      "memory_gb_int4": null,
+      "task_types": [
+        "translation",
+        "speech-to-text",
+        "text-to-speech"
+      ],
+      "license": "CC BY-NC 4.0",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "Multimodal machine translation and speech model",
+      "download_url": "https://ai.meta.com/llama/",
+      "documentation_url": null,
+      "context_length": 1024,
+      "metadata": {
+        "memory_gb_fp16": 4.6,
+        "memory_gb_int8": 2.3,
+        "memory_gb_int4": 1.15,
+        "model_family": "seamless-m4t",
+        "specialized": false,
+        "huggingface_id": null
+      }
+    },
+    "last_updated": "2025-09-28T15:50:11.663976",
+    "source_type": "meta"
+  },
+  "meta-musicgen-small": {
+    "model": {
+      "id": "meta-musicgen-small",
+      "name": "MusicGen Small",
+      "source": "meta",
+      "model_id": "musicgen-small",
+      "parameters": 300000000,
+      "memory_gb_fp16": null,
+      "memory_gb_int8": null,
+      "memory_gb_int4": null,
+      "task_types": [
+        "text-to-speech"
+      ],
+      "license": "CC BY-NC 4.0",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "Text-to-music generation model",
+      "download_url": "https://ai.meta.com/llama/",
+      "documentation_url": null,
+      "context_length": 512,
+      "metadata": {
+        "memory_gb_fp16": 0.6,
+        "memory_gb_int8": 0.3,
+        "memory_gb_int4": 0.15,
+        "model_family": "audiocraft",
+        "specialized": true,
+        "huggingface_id": null
+      }
+    },
+    "last_updated": "2025-09-28T15:50:11.663976",
+    "source_type": "meta"
+  },
+  "meta-musicgen-medium": {
+    "model": {
+      "id": "meta-musicgen-medium",
+      "name": "MusicGen Medium",
+      "source": "meta",
+      "model_id": "musicgen-medium",
+      "parameters": 1500000000,
+      "memory_gb_fp16": null,
+      "memory_gb_int8": null,
+      "memory_gb_int4": null,
+      "task_types": [
+        "text-to-speech"
+      ],
+      "license": "CC BY-NC 4.0",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "Medium-sized text-to-music generation model",
+      "download_url": "https://ai.meta.com/llama/",
+      "documentation_url": null,
+      "context_length": 512,
+      "metadata": {
+        "memory_gb_fp16": 3.0,
+        "memory_gb_int8": 1.5,
+        "memory_gb_int4": 0.75,
+        "model_family": "audiocraft",
+        "specialized": true,
+        "huggingface_id": null
+      }
+    },
+    "last_updated": "2025-09-28T15:50:11.663977",
+    "source_type": "meta"
+  },
+  "meta-musicgen-large": {
+    "model": {
+      "id": "meta-musicgen-large",
+      "name": "MusicGen Large",
+      "source": "meta",
+      "model_id": "musicgen-large",
+      "parameters": 3300000000,
+      "memory_gb_fp16": null,
+      "memory_gb_int8": null,
+      "memory_gb_int4": null,
+      "task_types": [
+        "text-to-speech"
+      ],
+      "license": "CC BY-NC 4.0",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "Large text-to-music generation model",
+      "download_url": "https://ai.meta.com/llama/",
+      "documentation_url": null,
+      "context_length": 512,
+      "metadata": {
+        "memory_gb_fp16": 6.6,
+        "memory_gb_int8": 3.3,
+        "memory_gb_int4": 1.65,
+        "model_family": "audiocraft",
+        "specialized": true,
+        "huggingface_id": null
+      }
+    },
+    "last_updated": "2025-09-28T15:50:11.663978",
+    "source_type": "meta"
+  },
+  "meta-imagebind": {
+    "model": {
+      "id": "meta-imagebind",
+      "name": "ImageBind",
+      "source": "meta",
+      "model_id": "imagebind",
+      "parameters": 600000000,
+      "memory_gb_fp16": null,
+      "memory_gb_int8": null,
+      "memory_gb_int4": null,
+      "task_types": [
+        "image-classification",
+        "embedding"
+      ],
+      "license": "CC BY-NC 4.0",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "Multimodal embedding model binding multiple modalities",
+      "download_url": "https://ai.meta.com/llama/",
+      "documentation_url": null,
+      "context_length": null,
+      "metadata": {
+        "memory_gb_fp16": 1.2,
+        "memory_gb_int8": 0.6,
+        "memory_gb_int4": 0.3,
+        "model_family": "imagebind",
+        "specialized": false,
+        "huggingface_id": null
+      }
+    },
+    "last_updated": "2025-09-28T15:50:11.663978",
+    "source_type": "meta"
+  },
+  "huggingface-openai-community-gpt2": {
+    "model": {
+      "id": "huggingface-openai-community-gpt2",
+      "name": "gpt2",
+      "source": "huggingface",
+      "model_id": "openai-community/gpt2",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 11,739,834 downloads",
+      "download_url": "https://huggingface.co/openai-community/gpt2",
+      "documentation_url": "https://huggingface.co/openai-community/gpt2",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266391",
+    "source_type": "huggingface"
+  },
+  "huggingface-facebook-opt-125m": {
+    "model": {
+      "id": "huggingface-facebook-opt-125m",
+      "name": "opt-125m",
+      "source": "huggingface",
+      "model_id": "facebook/opt-125m",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 8,269,238 downloads",
+      "download_url": "https://huggingface.co/facebook/opt-125m",
+      "documentation_url": "https://huggingface.co/facebook/opt-125m",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266400",
+    "source_type": "huggingface"
+  },
+  "huggingface-Qwen-Qwen2.5-3B-Instruct": {
+    "model": {
+      "id": "huggingface-Qwen-Qwen2.5-3B-Instruct",
+      "name": "Qwen2.5-3B-Instruct",
+      "source": "huggingface",
+      "model_id": "Qwen/Qwen2.5-3B-Instruct",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation",
+        "conversational"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 7,715,935 downloads",
+      "download_url": "https://huggingface.co/Qwen/Qwen2.5-3B-Instruct",
+      "documentation_url": "https://huggingface.co/Qwen/Qwen2.5-3B-Instruct",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266443",
+    "source_type": "huggingface"
+  },
+  "huggingface-meta-llama-Llama-3.1-8B-Instruct": {
+    "model": {
+      "id": "huggingface-meta-llama-Llama-3.1-8B-Instruct",
+      "name": "Llama-3.1-8B-Instruct",
+      "source": "huggingface",
+      "model_id": "meta-llama/Llama-3.1-8B-Instruct",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation",
+        "conversational"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 7,180,503 downloads",
+      "download_url": "https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct",
+      "documentation_url": "https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266444",
+    "source_type": "huggingface"
+  },
+  "huggingface-Qwen-Qwen2.5-7B-Instruct": {
+    "model": {
+      "id": "huggingface-Qwen-Qwen2.5-7B-Instruct",
+      "name": "Qwen2.5-7B-Instruct",
+      "source": "huggingface",
+      "model_id": "Qwen/Qwen2.5-7B-Instruct",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation",
+        "conversational"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 7,133,927 downloads",
+      "download_url": "https://huggingface.co/Qwen/Qwen2.5-7B-Instruct",
+      "documentation_url": "https://huggingface.co/Qwen/Qwen2.5-7B-Instruct",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266445",
+    "source_type": "huggingface"
+  },
+  "huggingface-meta-llama-Llama-3.2-1B-Instruct": {
+    "model": {
+      "id": "huggingface-meta-llama-Llama-3.2-1B-Instruct",
+      "name": "Llama-3.2-1B-Instruct",
+      "source": "huggingface",
+      "model_id": "meta-llama/Llama-3.2-1B-Instruct",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation",
+        "conversational"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 6,948,756 downloads",
+      "download_url": "https://huggingface.co/meta-llama/Llama-3.2-1B-Instruct",
+      "documentation_url": "https://huggingface.co/meta-llama/Llama-3.2-1B-Instruct",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266446",
+    "source_type": "huggingface"
+  },
+  "huggingface-openai-gpt-oss-20b": {
+    "model": {
+      "id": "huggingface-openai-gpt-oss-20b",
+      "name": "gpt-oss-20b",
+      "source": "huggingface",
+      "model_id": "openai/gpt-oss-20b",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation",
+        "conversational"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 6,713,961 downloads",
+      "download_url": "https://huggingface.co/openai/gpt-oss-20b",
+      "documentation_url": "https://huggingface.co/openai/gpt-oss-20b",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266446",
+    "source_type": "huggingface"
+  },
+  "huggingface-Qwen-Qwen3-0.6B": {
+    "model": {
+      "id": "huggingface-Qwen-Qwen3-0.6B",
+      "name": "Qwen3-0.6B",
+      "source": "huggingface",
+      "model_id": "Qwen/Qwen3-0.6B",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation",
+        "conversational"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 6,506,041 downloads",
+      "download_url": "https://huggingface.co/Qwen/Qwen3-0.6B",
+      "documentation_url": "https://huggingface.co/Qwen/Qwen3-0.6B",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266447",
+    "source_type": "huggingface"
+  },
+  "huggingface-google-gemma-3-1b-it": {
+    "model": {
+      "id": "huggingface-google-gemma-3-1b-it",
+      "name": "gemma-3-1b-it",
+      "source": "huggingface",
+      "model_id": "google/gemma-3-1b-it",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation",
+        "conversational"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 5,660,486 downloads",
+      "download_url": "https://huggingface.co/google/gemma-3-1b-it",
+      "documentation_url": "https://huggingface.co/google/gemma-3-1b-it",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266448",
+    "source_type": "huggingface"
+  },
+  "huggingface-Qwen-Qwen3-32B": {
+    "model": {
+      "id": "huggingface-Qwen-Qwen3-32B",
+      "name": "Qwen3-32B",
+      "source": "huggingface",
+      "model_id": "Qwen/Qwen3-32B",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation",
+        "conversational"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 5,607,010 downloads",
+      "download_url": "https://huggingface.co/Qwen/Qwen3-32B",
+      "documentation_url": "https://huggingface.co/Qwen/Qwen3-32B",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266449",
+    "source_type": "huggingface"
+  },
+  "huggingface-Qwen-Qwen2.5-1.5B-Instruct": {
+    "model": {
+      "id": "huggingface-Qwen-Qwen2.5-1.5B-Instruct",
+      "name": "Qwen2.5-1.5B-Instruct",
+      "source": "huggingface",
+      "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation",
+        "conversational"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 5,058,859 downloads",
+      "download_url": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct",
+      "documentation_url": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266449",
+    "source_type": "huggingface"
+  },
+  "huggingface-dphn-dolphin-2.9.1-yi-1.5-34b": {
+    "model": {
+      "id": "huggingface-dphn-dolphin-2.9.1-yi-1.5-34b",
+      "name": "dolphin-2.9.1-yi-1.5-34b",
+      "source": "huggingface",
+      "model_id": "dphn/dolphin-2.9.1-yi-1.5-34b",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation",
+        "conversational"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 4,681,794 downloads",
+      "download_url": "https://huggingface.co/dphn/dolphin-2.9.1-yi-1.5-34b",
+      "documentation_url": "https://huggingface.co/dphn/dolphin-2.9.1-yi-1.5-34b",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266450",
+    "source_type": "huggingface"
+  },
+  "huggingface-trl-internal-testing-tiny-Qwen2ForCausalLM-2.5": {
+    "model": {
+      "id": "huggingface-trl-internal-testing-tiny-Qwen2ForCausalLM-2.5",
+      "name": "tiny-Qwen2ForCausalLM-2.5",
+      "source": "huggingface",
+      "model_id": "trl-internal-testing/tiny-Qwen2ForCausalLM-2.5",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation",
+        "conversational"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 4,630,096 downloads",
+      "download_url": "https://huggingface.co/trl-internal-testing/tiny-Qwen2ForCausalLM-2.5",
+      "documentation_url": "https://huggingface.co/trl-internal-testing/tiny-Qwen2ForCausalLM-2.5",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266451",
+    "source_type": "huggingface"
+  },
+  "huggingface-Gensyn-Qwen2.5-0.5B-Instruct": {
+    "model": {
+      "id": "huggingface-Gensyn-Qwen2.5-0.5B-Instruct",
+      "name": "Qwen2.5-0.5B-Instruct",
+      "source": "huggingface",
+      "model_id": "Gensyn/Qwen2.5-0.5B-Instruct",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation",
+        "conversational"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 3,917,874 downloads",
+      "download_url": "https://huggingface.co/Gensyn/Qwen2.5-0.5B-Instruct",
+      "documentation_url": "https://huggingface.co/Gensyn/Qwen2.5-0.5B-Instruct",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266453",
+    "source_type": "huggingface"
+  },
+  "huggingface-context-labs-meta-llama-Llama-3.2-3B-Instruct-FP16": {
+    "model": {
+      "id": "huggingface-context-labs-meta-llama-Llama-3.2-3B-Instruct-FP16",
+      "name": "meta-llama-Llama-3.2-3B-Instruct-FP16",
+      "source": "huggingface",
+      "model_id": "context-labs/meta-llama-Llama-3.2-3B-Instruct-FP16",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation",
+        "conversational"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 3,580,007 downloads",
+      "download_url": "https://huggingface.co/context-labs/meta-llama-Llama-3.2-3B-Instruct-FP16",
+      "documentation_url": "https://huggingface.co/context-labs/meta-llama-Llama-3.2-3B-Instruct-FP16",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266455",
+    "source_type": "huggingface"
+  },
+  "huggingface-distilbert-distilgpt2": {
+    "model": {
+      "id": "huggingface-distilbert-distilgpt2",
+      "name": "distilgpt2",
+      "source": "huggingface",
+      "model_id": "distilbert/distilgpt2",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 3,537,064 downloads",
+      "download_url": "https://huggingface.co/distilbert/distilgpt2",
+      "documentation_url": "https://huggingface.co/distilbert/distilgpt2",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266420",
+    "source_type": "huggingface"
+  },
+  "huggingface-openai-gpt-oss-120b": {
+    "model": {
+      "id": "huggingface-openai-gpt-oss-120b",
+      "name": "gpt-oss-120b",
+      "source": "huggingface",
+      "model_id": "openai/gpt-oss-120b",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation",
+        "conversational"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 3,522,334 downloads",
+      "download_url": "https://huggingface.co/openai/gpt-oss-120b",
+      "documentation_url": "https://huggingface.co/openai/gpt-oss-120b",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266456",
+    "source_type": "huggingface"
+  },
+  "huggingface-deepseek-ai-DeepSeek-R1-Distill-Qwen-32B": {
+    "model": {
+      "id": "huggingface-deepseek-ai-DeepSeek-R1-Distill-Qwen-32B",
+      "name": "DeepSeek-R1-Distill-Qwen-32B",
+      "source": "huggingface",
+      "model_id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-32B",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation",
+        "conversational"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 3,112,090 downloads",
+      "download_url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-32B",
+      "documentation_url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-32B",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266456",
+    "source_type": "huggingface"
+  },
+  "huggingface-deepseek-ai-DeepSeek-R1-Distill-Llama-8B": {
+    "model": {
+      "id": "huggingface-deepseek-ai-DeepSeek-R1-Distill-Llama-8B",
+      "name": "DeepSeek-R1-Distill-Llama-8B",
+      "source": "huggingface",
+      "model_id": "deepseek-ai/DeepSeek-R1-Distill-Llama-8B",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation",
+        "conversational"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 2,959,734 downloads",
+      "download_url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Llama-8B",
+      "documentation_url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Llama-8B",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266457",
+    "source_type": "huggingface"
+  },
+  "huggingface-Qwen-Qwen3-Embedding-0.6B": {
+    "model": {
+      "id": "huggingface-Qwen-Qwen3-Embedding-0.6B",
+      "name": "Qwen3-Embedding-0.6B",
+      "source": "huggingface",
+      "model_id": "Qwen/Qwen3-Embedding-0.6B",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 2,838,500 downloads",
+      "download_url": "https://huggingface.co/Qwen/Qwen3-Embedding-0.6B",
+      "documentation_url": "https://huggingface.co/Qwen/Qwen3-Embedding-0.6B",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266425",
+    "source_type": "huggingface"
+  },
+  "huggingface-Qwen-Qwen3-Next-80B-A3B-Instruct": {
+    "model": {
+      "id": "huggingface-Qwen-Qwen3-Next-80B-A3B-Instruct",
+      "name": "Qwen3-Next-80B-A3B-Instruct",
+      "source": "huggingface",
+      "model_id": "Qwen/Qwen3-Next-80B-A3B-Instruct",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation",
+        "conversational"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 2,626,489 downloads",
+      "download_url": "https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Instruct",
+      "documentation_url": "https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Instruct",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266458",
+    "source_type": "huggingface"
+  },
+  "huggingface-bigscience-bloomz-560m": {
+    "model": {
+      "id": "huggingface-bigscience-bloomz-560m",
+      "name": "bloomz-560m",
+      "source": "huggingface",
+      "model_id": "bigscience/bloomz-560m",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 2,408,854 downloads",
+      "download_url": "https://huggingface.co/bigscience/bloomz-560m",
+      "documentation_url": "https://huggingface.co/bigscience/bloomz-560m",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266427",
+    "source_type": "huggingface"
+  },
+  "huggingface-TinyLlama-TinyLlama-1.1B-Chat-v1.0": {
+    "model": {
+      "id": "huggingface-TinyLlama-TinyLlama-1.1B-Chat-v1.0",
+      "name": "TinyLlama-1.1B-Chat-v1.0",
+      "source": "huggingface",
+      "model_id": "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation",
+        "conversational"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 2,332,700 downloads",
+      "download_url": "https://huggingface.co/TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+      "documentation_url": "https://huggingface.co/TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266459",
+    "source_type": "huggingface"
+  },
+  "huggingface-meta-llama-Llama-3.2-1B": {
+    "model": {
+      "id": "huggingface-meta-llama-Llama-3.2-1B",
+      "name": "Llama-3.2-1B",
+      "source": "huggingface",
+      "model_id": "meta-llama/Llama-3.2-1B",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 2,304,875 downloads",
+      "download_url": "https://huggingface.co/meta-llama/Llama-3.2-1B",
+      "documentation_url": "https://huggingface.co/meta-llama/Llama-3.2-1B",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266430",
+    "source_type": "huggingface"
+  },
+  "huggingface-meta-llama-Meta-Llama-3-8B": {
+    "model": {
+      "id": "huggingface-meta-llama-Meta-Llama-3-8B",
+      "name": "Meta-Llama-3-8B",
+      "source": "huggingface",
+      "model_id": "meta-llama/Meta-Llama-3-8B",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 2,124,402 downloads",
+      "download_url": "https://huggingface.co/meta-llama/Meta-Llama-3-8B",
+      "documentation_url": "https://huggingface.co/meta-llama/Meta-Llama-3-8B",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266432",
+    "source_type": "huggingface"
+  },
+  "huggingface-Qwen-Qwen2.5-7B": {
+    "model": {
+      "id": "huggingface-Qwen-Qwen2.5-7B",
+      "name": "Qwen2.5-7B",
+      "source": "huggingface",
+      "model_id": "Qwen/Qwen2.5-7B",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation",
+        "conversational"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 2,111,174 downloads",
+      "download_url": "https://huggingface.co/Qwen/Qwen2.5-7B",
+      "documentation_url": "https://huggingface.co/Qwen/Qwen2.5-7B",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266459",
+    "source_type": "huggingface"
+  },
+  "huggingface-meta-llama-Llama-2-7b-hf": {
+    "model": {
+      "id": "huggingface-meta-llama-Llama-2-7b-hf",
+      "name": "Llama-2-7b-hf",
+      "source": "huggingface",
+      "model_id": "meta-llama/Llama-2-7b-hf",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 2,106,942 downloads",
+      "download_url": "https://huggingface.co/meta-llama/Llama-2-7b-hf",
+      "documentation_url": "https://huggingface.co/meta-llama/Llama-2-7b-hf",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266435",
+    "source_type": "huggingface"
+  },
+  "huggingface-Qwen-Qwen3-8B": {
+    "model": {
+      "id": "huggingface-Qwen-Qwen3-8B",
+      "name": "Qwen3-8B",
+      "source": "huggingface",
+      "model_id": "Qwen/Qwen3-8B",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation",
+        "conversational"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 2,080,285 downloads",
+      "download_url": "https://huggingface.co/Qwen/Qwen3-8B",
+      "documentation_url": "https://huggingface.co/Qwen/Qwen3-8B",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266460",
+    "source_type": "huggingface"
+  },
+  "huggingface-petals-team-StableBeluga2": {
+    "model": {
+      "id": "huggingface-petals-team-StableBeluga2",
+      "name": "StableBeluga2",
+      "source": "huggingface",
+      "model_id": "petals-team/StableBeluga2",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 1,833,285 downloads",
+      "download_url": "https://huggingface.co/petals-team/StableBeluga2",
+      "documentation_url": "https://huggingface.co/petals-team/StableBeluga2",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266437",
+    "source_type": "huggingface"
+  },
+  "huggingface-meta-llama-Llama-3.2-3B-Instruct": {
+    "model": {
+      "id": "huggingface-meta-llama-Llama-3.2-3B-Instruct",
+      "name": "Llama-3.2-3B-Instruct",
+      "source": "huggingface",
+      "model_id": "meta-llama/Llama-3.2-3B-Instruct",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation",
+        "conversational"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 1,810,919 downloads",
+      "download_url": "https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct",
+      "documentation_url": "https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266461",
+    "source_type": "huggingface"
+  },
+  "huggingface-openai-community-gpt2-large": {
+    "model": {
+      "id": "huggingface-openai-community-gpt2-large",
+      "name": "gpt2-large",
+      "source": "huggingface",
+      "model_id": "openai-community/gpt2-large",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 1,766,984 downloads",
+      "download_url": "https://huggingface.co/openai-community/gpt2-large",
+      "documentation_url": "https://huggingface.co/openai-community/gpt2-large",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266439",
+    "source_type": "huggingface"
+  },
+  "huggingface-Qwen-Qwen2.5-0.5B-Instruct": {
+    "model": {
+      "id": "huggingface-Qwen-Qwen2.5-0.5B-Instruct",
+      "name": "Qwen2.5-0.5B-Instruct",
+      "source": "huggingface",
+      "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation",
+        "conversational"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 1,704,805 downloads",
+      "download_url": "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct",
+      "documentation_url": "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266461",
+    "source_type": "huggingface"
+  },
+  "huggingface-Qwen-Qwen3-4B-Instruct-2507": {
+    "model": {
+      "id": "huggingface-Qwen-Qwen3-4B-Instruct-2507",
+      "name": "Qwen3-4B-Instruct-2507",
+      "source": "huggingface",
+      "model_id": "Qwen/Qwen3-4B-Instruct-2507",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation",
+        "conversational"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 1,609,367 downloads",
+      "download_url": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507",
+      "documentation_url": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266442",
+    "source_type": "huggingface"
+  },
+  "huggingface-Qwen-Qwen2.5-VL-7B-Instruct": {
+    "model": {
+      "id": "huggingface-Qwen-Qwen2.5-VL-7B-Instruct",
+      "name": "Qwen2.5-VL-7B-Instruct",
+      "source": "huggingface",
+      "model_id": "Qwen/Qwen2.5-VL-7B-Instruct",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "conversational"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 4,272,171 downloads",
+      "download_url": "https://huggingface.co/Qwen/Qwen2.5-VL-7B-Instruct",
+      "documentation_url": "https://huggingface.co/Qwen/Qwen2.5-VL-7B-Instruct",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266451",
+    "source_type": "huggingface"
+  },
+  "huggingface-Qwen-Qwen2.5-VL-3B-Instruct": {
+    "model": {
+      "id": "huggingface-Qwen-Qwen2.5-VL-3B-Instruct",
+      "name": "Qwen2.5-VL-3B-Instruct",
+      "source": "huggingface",
+      "model_id": "Qwen/Qwen2.5-VL-3B-Instruct",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "conversational"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 4,006,891 downloads",
+      "download_url": "https://huggingface.co/Qwen/Qwen2.5-VL-3B-Instruct",
+      "documentation_url": "https://huggingface.co/Qwen/Qwen2.5-VL-3B-Instruct",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266452",
+    "source_type": "huggingface"
+  },
+  "huggingface-Qwen-Qwen2-VL-2B-Instruct": {
+    "model": {
+      "id": "huggingface-Qwen-Qwen2-VL-2B-Instruct",
+      "name": "Qwen2-VL-2B-Instruct",
+      "source": "huggingface",
+      "model_id": "Qwen/Qwen2-VL-2B-Instruct",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "conversational"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 3,911,681 downloads",
+      "download_url": "https://huggingface.co/Qwen/Qwen2-VL-2B-Instruct",
+      "documentation_url": "https://huggingface.co/Qwen/Qwen2-VL-2B-Instruct",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266454",
+    "source_type": "huggingface"
+  },
+  "huggingface-cross-encoder-ms-marco-MiniLM-L6-v2": {
+    "model": {
+      "id": "huggingface-cross-encoder-ms-marco-MiniLM-L6-v2",
+      "name": "ms-marco-MiniLM-L6-v2",
+      "source": "huggingface",
+      "model_id": "cross-encoder/ms-marco-MiniLM-L6-v2",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-classification"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 4,262,123 downloads",
+      "download_url": "https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2",
+      "documentation_url": "https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266462",
+    "source_type": "huggingface"
+  },
+  "huggingface-cardiffnlp-twitter-roberta-base-sentiment-latest": {
+    "model": {
+      "id": "huggingface-cardiffnlp-twitter-roberta-base-sentiment-latest",
+      "name": "twitter-roberta-base-sentiment-latest",
+      "source": "huggingface",
+      "model_id": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-classification"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 4,118,624 downloads",
+      "download_url": "https://huggingface.co/cardiffnlp/twitter-roberta-base-sentiment-latest",
+      "documentation_url": "https://huggingface.co/cardiffnlp/twitter-roberta-base-sentiment-latest",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266463",
+    "source_type": "huggingface"
+  },
+  "huggingface-distilbert-distilbert-base-uncased-finetuned-sst-2-english": {
+    "model": {
+      "id": "huggingface-distilbert-distilbert-base-uncased-finetuned-sst-2-english",
+      "name": "distilbert-base-uncased-finetuned-sst-2-english",
+      "source": "huggingface",
+      "model_id": "distilbert/distilbert-base-uncased-finetuned-sst-2-english",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-classification"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 3,730,089 downloads",
+      "download_url": "https://huggingface.co/distilbert/distilbert-base-uncased-finetuned-sst-2-english",
+      "documentation_url": "https://huggingface.co/distilbert/distilbert-base-uncased-finetuned-sst-2-english",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266465",
+    "source_type": "huggingface"
+  },
+  "huggingface-facebook-bart-large-mnli": {
+    "model": {
+      "id": "huggingface-facebook-bart-large-mnli",
+      "name": "bart-large-mnli",
+      "source": "huggingface",
+      "model_id": "facebook/bart-large-mnli",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-classification"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 3,704,645 downloads",
+      "download_url": "https://huggingface.co/facebook/bart-large-mnli",
+      "documentation_url": "https://huggingface.co/facebook/bart-large-mnli",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266466",
+    "source_type": "huggingface"
+  },
+  "huggingface-BAAI-bge-reranker-v2-m3": {
+    "model": {
+      "id": "huggingface-BAAI-bge-reranker-v2-m3",
+      "name": "bge-reranker-v2-m3",
+      "source": "huggingface",
+      "model_id": "BAAI/bge-reranker-v2-m3",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-classification"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 2,430,874 downloads",
+      "download_url": "https://huggingface.co/BAAI/bge-reranker-v2-m3",
+      "documentation_url": "https://huggingface.co/BAAI/bge-reranker-v2-m3",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266468",
+    "source_type": "huggingface"
+  },
+  "huggingface-sileod-deberta-v3-base-tasksource-nli": {
+    "model": {
+      "id": "huggingface-sileod-deberta-v3-base-tasksource-nli",
+      "name": "deberta-v3-base-tasksource-nli",
+      "source": "huggingface",
+      "model_id": "sileod/deberta-v3-base-tasksource-nli",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-classification"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 2,211,978 downloads",
+      "download_url": "https://huggingface.co/sileod/deberta-v3-base-tasksource-nli",
+      "documentation_url": "https://huggingface.co/sileod/deberta-v3-base-tasksource-nli",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266469",
+    "source_type": "huggingface"
+  },
+  "huggingface-facebook-roberta-hate-speech-dynabench-r4-target": {
+    "model": {
+      "id": "huggingface-facebook-roberta-hate-speech-dynabench-r4-target",
+      "name": "roberta-hate-speech-dynabench-r4-target",
+      "source": "huggingface",
+      "model_id": "facebook/roberta-hate-speech-dynabench-r4-target",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-classification"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 2,186,453 downloads",
+      "download_url": "https://huggingface.co/facebook/roberta-hate-speech-dynabench-r4-target",
+      "documentation_url": "https://huggingface.co/facebook/roberta-hate-speech-dynabench-r4-target",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266470",
+    "source_type": "huggingface"
+  },
+  "huggingface-nlptown-bert-base-multilingual-uncased-sentiment": {
+    "model": {
+      "id": "huggingface-nlptown-bert-base-multilingual-uncased-sentiment",
+      "name": "bert-base-multilingual-uncased-sentiment",
+      "source": "huggingface",
+      "model_id": "nlptown/bert-base-multilingual-uncased-sentiment",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-classification"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 1,745,321 downloads",
+      "download_url": "https://huggingface.co/nlptown/bert-base-multilingual-uncased-sentiment",
+      "documentation_url": "https://huggingface.co/nlptown/bert-base-multilingual-uncased-sentiment",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266472",
+    "source_type": "huggingface"
+  },
+  "huggingface-microsoft-deberta-large-mnli": {
+    "model": {
+      "id": "huggingface-microsoft-deberta-large-mnli",
+      "name": "deberta-large-mnli",
+      "source": "huggingface",
+      "model_id": "microsoft/deberta-large-mnli",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-classification"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 1,484,818 downloads",
+      "download_url": "https://huggingface.co/microsoft/deberta-large-mnli",
+      "documentation_url": "https://huggingface.co/microsoft/deberta-large-mnli",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266473",
+    "source_type": "huggingface"
+  },
+  "huggingface-ProsusAI-finbert": {
+    "model": {
+      "id": "huggingface-ProsusAI-finbert",
+      "name": "finbert",
+      "source": "huggingface",
+      "model_id": "ProsusAI/finbert",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-classification"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 1,420,315 downloads",
+      "download_url": "https://huggingface.co/ProsusAI/finbert",
+      "documentation_url": "https://huggingface.co/ProsusAI/finbert",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266474",
+    "source_type": "huggingface"
+  },
+  "huggingface-pysentimiento-robertuito-sentiment-analysis": {
+    "model": {
+      "id": "huggingface-pysentimiento-robertuito-sentiment-analysis",
+      "name": "robertuito-sentiment-analysis",
+      "source": "huggingface",
+      "model_id": "pysentimiento/robertuito-sentiment-analysis",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-classification"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 1,290,404 downloads",
+      "download_url": "https://huggingface.co/pysentimiento/robertuito-sentiment-analysis",
+      "documentation_url": "https://huggingface.co/pysentimiento/robertuito-sentiment-analysis",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266476",
+    "source_type": "huggingface"
+  },
+  "huggingface-j-hartmann-emotion-english-distilroberta-base": {
+    "model": {
+      "id": "huggingface-j-hartmann-emotion-english-distilroberta-base",
+      "name": "emotion-english-distilroberta-base",
+      "source": "huggingface",
+      "model_id": "j-hartmann/emotion-english-distilroberta-base",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-classification"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 1,238,619 downloads",
+      "download_url": "https://huggingface.co/j-hartmann/emotion-english-distilroberta-base",
+      "documentation_url": "https://huggingface.co/j-hartmann/emotion-english-distilroberta-base",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266477",
+    "source_type": "huggingface"
+  },
+  "huggingface-cardiffnlp-twitter-xlm-roberta-base-sentiment": {
+    "model": {
+      "id": "huggingface-cardiffnlp-twitter-xlm-roberta-base-sentiment",
+      "name": "twitter-xlm-roberta-base-sentiment",
+      "source": "huggingface",
+      "model_id": "cardiffnlp/twitter-xlm-roberta-base-sentiment",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-classification"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 1,097,357 downloads",
+      "download_url": "https://huggingface.co/cardiffnlp/twitter-xlm-roberta-base-sentiment",
+      "documentation_url": "https://huggingface.co/cardiffnlp/twitter-xlm-roberta-base-sentiment",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266479",
+    "source_type": "huggingface"
+  },
+  "huggingface-tomh-toxigen_hatebert": {
+    "model": {
+      "id": "huggingface-tomh-toxigen_hatebert",
+      "name": "toxigen_hatebert",
+      "source": "huggingface",
+      "model_id": "tomh/toxigen_hatebert",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-classification"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 1,076,308 downloads",
+      "download_url": "https://huggingface.co/tomh/toxigen_hatebert",
+      "documentation_url": "https://huggingface.co/tomh/toxigen_hatebert",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266480",
+    "source_type": "huggingface"
+  },
+  "huggingface-Xuhui-ToxDect-roberta-large": {
+    "model": {
+      "id": "huggingface-Xuhui-ToxDect-roberta-large",
+      "name": "ToxDect-roberta-large",
+      "source": "huggingface",
+      "model_id": "Xuhui/ToxDect-roberta-large",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-classification"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 1,072,950 downloads",
+      "download_url": "https://huggingface.co/Xuhui/ToxDect-roberta-large",
+      "documentation_url": "https://huggingface.co/Xuhui/ToxDect-roberta-large",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266481",
+    "source_type": "huggingface"
+  },
+  "huggingface-jinaai-jina-reranker-v2-base-multilingual": {
+    "model": {
+      "id": "huggingface-jinaai-jina-reranker-v2-base-multilingual",
+      "name": "jina-reranker-v2-base-multilingual",
+      "source": "huggingface",
+      "model_id": "jinaai/jina-reranker-v2-base-multilingual",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-classification"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 986,764 downloads",
+      "download_url": "https://huggingface.co/jinaai/jina-reranker-v2-base-multilingual",
+      "documentation_url": "https://huggingface.co/jinaai/jina-reranker-v2-base-multilingual",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266483",
+    "source_type": "huggingface"
+  },
+  "huggingface-mixedbread-ai-mxbai-rerank-xsmall-v1": {
+    "model": {
+      "id": "huggingface-mixedbread-ai-mxbai-rerank-xsmall-v1",
+      "name": "mxbai-rerank-xsmall-v1",
+      "source": "huggingface",
+      "model_id": "mixedbread-ai/mxbai-rerank-xsmall-v1",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-classification"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 916,473 downloads",
+      "download_url": "https://huggingface.co/mixedbread-ai/mxbai-rerank-xsmall-v1",
+      "documentation_url": "https://huggingface.co/mixedbread-ai/mxbai-rerank-xsmall-v1",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266484",
+    "source_type": "huggingface"
+  },
+  "huggingface-cross-encoder-ms-marco-MiniLM-L12-v2": {
+    "model": {
+      "id": "huggingface-cross-encoder-ms-marco-MiniLM-L12-v2",
+      "name": "ms-marco-MiniLM-L12-v2",
+      "source": "huggingface",
+      "model_id": "cross-encoder/ms-marco-MiniLM-L12-v2",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-classification"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 909,462 downloads",
+      "download_url": "https://huggingface.co/cross-encoder/ms-marco-MiniLM-L12-v2",
+      "documentation_url": "https://huggingface.co/cross-encoder/ms-marco-MiniLM-L12-v2",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266485",
+    "source_type": "huggingface"
+  },
+  "huggingface-cross-encoder-ms-marco-MiniLM-L2-v2": {
+    "model": {
+      "id": "huggingface-cross-encoder-ms-marco-MiniLM-L2-v2",
+      "name": "ms-marco-MiniLM-L2-v2",
+      "source": "huggingface",
+      "model_id": "cross-encoder/ms-marco-MiniLM-L2-v2",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-classification"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 892,124 downloads",
+      "download_url": "https://huggingface.co/cross-encoder/ms-marco-MiniLM-L2-v2",
+      "documentation_url": "https://huggingface.co/cross-encoder/ms-marco-MiniLM-L2-v2",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266486",
+    "source_type": "huggingface"
+  },
+  "huggingface-BAAI-bge-reranker-base": {
+    "model": {
+      "id": "huggingface-BAAI-bge-reranker-base",
+      "name": "bge-reranker-base",
+      "source": "huggingface",
+      "model_id": "BAAI/bge-reranker-base",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-classification"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 877,456 downloads",
+      "download_url": "https://huggingface.co/BAAI/bge-reranker-base",
+      "documentation_url": "https://huggingface.co/BAAI/bge-reranker-base",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266488",
+    "source_type": "huggingface"
+  },
+  "huggingface-BAAI-bge-reranker-large": {
+    "model": {
+      "id": "huggingface-BAAI-bge-reranker-large",
+      "name": "bge-reranker-large",
+      "source": "huggingface",
+      "model_id": "BAAI/bge-reranker-large",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-classification"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 766,968 downloads",
+      "download_url": "https://huggingface.co/BAAI/bge-reranker-large",
+      "documentation_url": "https://huggingface.co/BAAI/bge-reranker-large",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266489",
+    "source_type": "huggingface"
+  },
+  "huggingface-yiyanghkust-finbert-tone": {
+    "model": {
+      "id": "huggingface-yiyanghkust-finbert-tone",
+      "name": "finbert-tone",
+      "source": "huggingface",
+      "model_id": "yiyanghkust/finbert-tone",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-classification"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 713,102 downloads",
+      "download_url": "https://huggingface.co/yiyanghkust/finbert-tone",
+      "documentation_url": "https://huggingface.co/yiyanghkust/finbert-tone",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266490",
+    "source_type": "huggingface"
+  },
+  "huggingface-lucadiliello-BLEURT-20-D12": {
+    "model": {
+      "id": "huggingface-lucadiliello-BLEURT-20-D12",
+      "name": "BLEURT-20-D12",
+      "source": "huggingface",
+      "model_id": "lucadiliello/BLEURT-20-D12",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-classification"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 701,143 downloads",
+      "download_url": "https://huggingface.co/lucadiliello/BLEURT-20-D12",
+      "documentation_url": "https://huggingface.co/lucadiliello/BLEURT-20-D12",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266491",
+    "source_type": "huggingface"
+  },
+  "huggingface-cardiffnlp-twitter-roberta-base-sentiment": {
+    "model": {
+      "id": "huggingface-cardiffnlp-twitter-roberta-base-sentiment",
+      "name": "twitter-roberta-base-sentiment",
+      "source": "huggingface",
+      "model_id": "cardiffnlp/twitter-roberta-base-sentiment",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-classification"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 680,423 downloads",
+      "download_url": "https://huggingface.co/cardiffnlp/twitter-roberta-base-sentiment",
+      "documentation_url": "https://huggingface.co/cardiffnlp/twitter-roberta-base-sentiment",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266492",
+    "source_type": "huggingface"
+  },
+  "huggingface-microsoft-deberta-xlarge-mnli": {
+    "model": {
+      "id": "huggingface-microsoft-deberta-xlarge-mnli",
+      "name": "deberta-xlarge-mnli",
+      "source": "huggingface",
+      "model_id": "microsoft/deberta-xlarge-mnli",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-classification"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 679,954 downloads",
+      "download_url": "https://huggingface.co/microsoft/deberta-xlarge-mnli",
+      "documentation_url": "https://huggingface.co/microsoft/deberta-xlarge-mnli",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266493",
+    "source_type": "huggingface"
+  },
+  "huggingface-timm-mobilenetv3_small_100.lamb_in1k": {
+    "model": {
+      "id": "huggingface-timm-mobilenetv3_small_100.lamb_in1k",
+      "name": "mobilenetv3_small_100.lamb_in1k",
+      "source": "huggingface",
+      "model_id": "timm/mobilenetv3_small_100.lamb_in1k",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 114,043,324 downloads",
+      "download_url": "https://huggingface.co/timm/mobilenetv3_small_100.lamb_in1k",
+      "documentation_url": "https://huggingface.co/timm/mobilenetv3_small_100.lamb_in1k",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266495",
+    "source_type": "huggingface"
+  },
+  "huggingface-Falconsai-nsfw_image_detection": {
+    "model": {
+      "id": "huggingface-Falconsai-nsfw_image_detection",
+      "name": "nsfw_image_detection",
+      "source": "huggingface",
+      "model_id": "Falconsai/nsfw_image_detection",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 100,532,952 downloads",
+      "download_url": "https://huggingface.co/Falconsai/nsfw_image_detection",
+      "documentation_url": "https://huggingface.co/Falconsai/nsfw_image_detection",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266496",
+    "source_type": "huggingface"
+  },
+  "huggingface-dima806-fairface_age_image_detection": {
+    "model": {
+      "id": "huggingface-dima806-fairface_age_image_detection",
+      "name": "fairface_age_image_detection",
+      "source": "huggingface",
+      "model_id": "dima806/fairface_age_image_detection",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 62,236,644 downloads",
+      "download_url": "https://huggingface.co/dima806/fairface_age_image_detection",
+      "documentation_url": "https://huggingface.co/dima806/fairface_age_image_detection",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266499",
+    "source_type": "huggingface"
+  },
+  "huggingface-google-bert-bert-base-uncased": {
+    "model": {
+      "id": "huggingface-google-bert-bert-base-uncased",
+      "name": "bert-base-uncased",
+      "source": "huggingface",
+      "model_id": "google-bert/bert-base-uncased",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 54,229,912 downloads",
+      "download_url": "https://huggingface.co/google-bert/bert-base-uncased",
+      "documentation_url": "https://huggingface.co/google-bert/bert-base-uncased",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266500",
+    "source_type": "huggingface"
+  },
+  "huggingface-tech4humans-yolov8s-signature-detector": {
+    "model": {
+      "id": "huggingface-tech4humans-yolov8s-signature-detector",
+      "name": "yolov8s-signature-detector",
+      "source": "huggingface",
+      "model_id": "tech4humans/yolov8s-signature-detector",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 38,722,018 downloads",
+      "download_url": "https://huggingface.co/tech4humans/yolov8s-signature-detector",
+      "documentation_url": "https://huggingface.co/tech4humans/yolov8s-signature-detector",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266501",
+    "source_type": "huggingface"
+  },
+  "huggingface-pyannote-segmentation-3.0": {
+    "model": {
+      "id": "huggingface-pyannote-segmentation-3.0",
+      "name": "segmentation-3.0",
+      "source": "huggingface",
+      "model_id": "pyannote/segmentation-3.0",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 18,507,517 downloads",
+      "download_url": "https://huggingface.co/pyannote/segmentation-3.0",
+      "documentation_url": "https://huggingface.co/pyannote/segmentation-3.0",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266502",
+    "source_type": "huggingface"
+  },
+  "huggingface-google-electra-base-discriminator": {
+    "model": {
+      "id": "huggingface-google-electra-base-discriminator",
+      "name": "electra-base-discriminator",
+      "source": "huggingface",
+      "model_id": "google/electra-base-discriminator",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 17,803,104 downloads",
+      "download_url": "https://huggingface.co/google/electra-base-discriminator",
+      "documentation_url": "https://huggingface.co/google/electra-base-discriminator",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266504",
+    "source_type": "huggingface"
+  },
+  "huggingface-pyannote-wespeaker-voxceleb-resnet34-LM": {
+    "model": {
+      "id": "huggingface-pyannote-wespeaker-voxceleb-resnet34-LM",
+      "name": "wespeaker-voxceleb-resnet34-LM",
+      "source": "huggingface",
+      "model_id": "pyannote/wespeaker-voxceleb-resnet34-LM",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 17,447,276 downloads",
+      "download_url": "https://huggingface.co/pyannote/wespeaker-voxceleb-resnet34-LM",
+      "documentation_url": "https://huggingface.co/pyannote/wespeaker-voxceleb-resnet34-LM",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266506",
+    "source_type": "huggingface"
+  },
+  "huggingface-pyannote-speaker-diarization-3.1": {
+    "model": {
+      "id": "huggingface-pyannote-speaker-diarization-3.1",
+      "name": "speaker-diarization-3.1",
+      "source": "huggingface",
+      "model_id": "pyannote/speaker-diarization-3.1",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 16,440,359 downloads",
+      "download_url": "https://huggingface.co/pyannote/speaker-diarization-3.1",
+      "documentation_url": "https://huggingface.co/pyannote/speaker-diarization-3.1",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266508",
+    "source_type": "huggingface"
+  },
+  "huggingface-Bingsu-adetailer": {
+    "model": {
+      "id": "huggingface-Bingsu-adetailer",
+      "name": "adetailer",
+      "source": "huggingface",
+      "model_id": "Bingsu/adetailer",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 15,059,862 downloads",
+      "download_url": "https://huggingface.co/Bingsu/adetailer",
+      "documentation_url": "https://huggingface.co/Bingsu/adetailer",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266509",
+    "source_type": "huggingface"
+  },
+  "huggingface-openai-clip-vit-base-patch32": {
+    "model": {
+      "id": "huggingface-openai-clip-vit-base-patch32",
+      "name": "clip-vit-base-patch32",
+      "source": "huggingface",
+      "model_id": "openai/clip-vit-base-patch32",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 14,920,496 downloads",
+      "download_url": "https://huggingface.co/openai/clip-vit-base-patch32",
+      "documentation_url": "https://huggingface.co/openai/clip-vit-base-patch32",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266511",
+    "source_type": "huggingface"
+  },
+  "huggingface-FacebookAI-roberta-large": {
+    "model": {
+      "id": "huggingface-FacebookAI-roberta-large",
+      "name": "roberta-large",
+      "source": "huggingface",
+      "model_id": "FacebookAI/roberta-large",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 13,384,842 downloads",
+      "download_url": "https://huggingface.co/FacebookAI/roberta-large",
+      "documentation_url": "https://huggingface.co/FacebookAI/roberta-large",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266512",
+    "source_type": "huggingface"
+  },
+  "huggingface-FacebookAI-roberta-base": {
+    "model": {
+      "id": "huggingface-FacebookAI-roberta-base",
+      "name": "roberta-base",
+      "source": "huggingface",
+      "model_id": "FacebookAI/roberta-base",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 11,432,413 downloads",
+      "download_url": "https://huggingface.co/FacebookAI/roberta-base",
+      "documentation_url": "https://huggingface.co/FacebookAI/roberta-base",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266513",
+    "source_type": "huggingface"
+  },
+  "huggingface-distilbert-distilbert-base-uncased": {
+    "model": {
+      "id": "huggingface-distilbert-distilbert-base-uncased",
+      "name": "distilbert-base-uncased",
+      "source": "huggingface",
+      "model_id": "distilbert/distilbert-base-uncased",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 11,401,476 downloads",
+      "download_url": "https://huggingface.co/distilbert/distilbert-base-uncased",
+      "documentation_url": "https://huggingface.co/distilbert/distilbert-base-uncased",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266515",
+    "source_type": "huggingface"
+  },
+  "huggingface-omni-research-Tarsier2-Recap-7b": {
+    "model": {
+      "id": "huggingface-omni-research-Tarsier2-Recap-7b",
+      "name": "Tarsier2-Recap-7b",
+      "source": "huggingface",
+      "model_id": "omni-research/Tarsier2-Recap-7b",
+      "parameters": 123334656,
+      "memory_gb_fp16": 0.28,
+      "memory_gb_int8": 0.14,
+      "memory_gb_int4": 0.07,
+      "task_types": [
+        "text-generation"
+      ],
+      "license": "Unknown",
+      "access_type": "free",
+      "deployment_options": {
+        "local": true,
+        "cloud": true,
+        "edge": true
+      },
+      "description": "HuggingFace model with 10,167,582 downloads",
+      "download_url": "https://huggingface.co/omni-research/Tarsier2-Recap-7b",
+      "documentation_url": "https://huggingface.co/omni-research/Tarsier2-Recap-7b",
+      "context_length": null,
+      "metadata": {}
+    },
+    "last_updated": "2025-09-28T12:54:13.266516",
+    "source_type": "huggingface"
+  },
+  "openai-gpt-4-0613": {
+    "model": {
+      "id": "openai-gpt-4-0613",
+      "name": "GPT-4",
+      "source": "openai",
+      "model_id": "gpt-4-0613",
+      "parameters": 1760000000000,
+      "memory_gb_fp16": null,
+      "memory_gb_int8": null,
+      "memory_gb_int4": null,
+      "task_types": [
+        "text-generation",
+        "conversational",
+        "code-generation"
+      ],
+      "license": "Commercial",
+      "access_type": "api",
+      "deployment_options": {
+        "local": false,
+        "cloud": true,
+        "edge": false
+      },
+      "description": "OpenAI GPT-4 - openai",
+      "download_url": "https://platform.openai.com/docs/models",
+      "documentation_url": null,
+      "context_length": 8192,
+      "metadata": {
+        "owned_by": "openai",
+        "created": 1686588896,
+        "api_endpoint": "https://api.openai.com/v1/chat/completions"
+      }
+    },
+    "last_updated": "2025-09-28T15:50:11.663757",
+    "source_type": "openai"
+  },
+  "openai-gpt-4-1106-preview": {
+    "model": {
+      "id": "openai-gpt-4-1106-preview",
+      "name": "GPT-4",
+      "source": "openai",
+      "model_id": "gpt-4-1106-preview",
+      "parameters": 1760000000000,
+      "memory_gb_fp16": null,
+      "memory_gb_int8": null,
+      "memory_gb_int4": null,
+      "task_types": [
+        "text-generation",
+        "conversational",
+        "code-generation"
+      ],
+      "license": "Commercial",
+      "access_type": "api",
+      "deployment_options": {
+        "local": false,
+        "cloud": true,
+        "edge": false
+      },
+      "description": "OpenAI GPT-4 - system",
+      "download_url": "https://platform.openai.com/docs/models",
+      "documentation_url": null,
+      "context_length": 8192,
+      "metadata": {
+        "owned_by": "system",
+        "created": 1698957206,
+        "api_endpoint": "https://api.openai.com/v1/chat/completions"
+      }
+    },
+    "last_updated": "2025-09-28T15:50:11.663767",
+    "source_type": "openai"
+  },
+  "openai-gpt-4-0125-preview": {
+    "model": {
+      "id": "openai-gpt-4-0125-preview",
+      "name": "GPT-4",
+      "source": "openai",
+      "model_id": "gpt-4-0125-preview",
+      "parameters": 1760000000000,
+      "memory_gb_fp16": null,
+      "memory_gb_int8": null,
+      "memory_gb_int4": null,
+      "task_types": [
+        "text-generation",
+        "conversational",
+        "code-generation"
+      ],
+      "license": "Commercial",
+      "access_type": "api",
+      "deployment_options": {
+        "local": false,
+        "cloud": true,
+        "edge": false
+      },
+      "description": "OpenAI GPT-4 - system",
+      "download_url": "https://platform.openai.com/docs/models",
+      "documentation_url": null,
+      "context_length": 8192,
+      "metadata": {
+        "owned_by": "system",
+        "created": 1706037612,
+        "api_endpoint": "https://api.openai.com/v1/chat/completions"
+      }
+    },
+    "last_updated": "2025-09-28T15:50:11.663769",
+    "source_type": "openai"
+  },
+  "openai-gpt-4-turbo-preview": {
+    "model": {
+      "id": "openai-gpt-4-turbo-preview",
+      "name": "GPT-4 Turbo",
+      "source": "openai",
+      "model_id": "gpt-4-turbo-preview",
+      "parameters": 1760000000000,
+      "memory_gb_fp16": null,
+      "memory_gb_int8": null,
+      "memory_gb_int4": null,
+      "task_types": [
+        "text-generation",
+        "conversational",
+        "code-generation"
+      ],
+      "license": "Commercial",
+      "access_type": "api",
+      "deployment_options": {
+        "local": false,
+        "cloud": true,
+        "edge": false
+      },
+      "description": "OpenAI GPT-4 Turbo - system",
+      "download_url": "https://platform.openai.com/docs/models",
+      "documentation_url": null,
+      "context_length": 128000,
+      "metadata": {
+        "owned_by": "system",
+        "created": 1706037777,
+        "api_endpoint": "https://api.openai.com/v1/chat/completions"
+      }
+    },
+    "last_updated": "2025-09-28T15:50:11.663770",
+    "source_type": "openai"
+  },
+  "openai-gpt-4-turbo-2024-04-09": {
+    "model": {
+      "id": "openai-gpt-4-turbo-2024-04-09",
+      "name": "GPT-4 Turbo",
+      "source": "openai",
+      "model_id": "gpt-4-turbo-2024-04-09",
+      "parameters": 1760000000000,
+      "memory_gb_fp16": null,
+      "memory_gb_int8": null,
+      "memory_gb_int4": null,
+      "task_types": [
+        "text-generation",
+        "conversational",
+        "code-generation"
+      ],
+      "license": "Commercial",
+      "access_type": "api",
+      "deployment_options": {
+        "local": false,
+        "cloud": true,
+        "edge": false
+      },
+      "description": "OpenAI GPT-4 Turbo - system",
+      "download_url": "https://platform.openai.com/docs/models",
+      "documentation_url": null,
+      "context_length": 128000,
+      "metadata": {
+        "owned_by": "system",
+        "created": 1712601677,
+        "api_endpoint": "https://api.openai.com/v1/chat/completions"
+      }
+    },
+    "last_updated": "2025-09-28T15:50:11.663771",
+    "source_type": "openai"
+  },
+  "openai-gpt-4o": {
+    "model": {
+      "id": "openai-gpt-4o",
+      "name": "GPT-4",
+      "source": "openai",
+      "model_id": "gpt-4o",
+      "parameters": 1760000000000,
+      "memory_gb_fp16": null,
+      "memory_gb_int8": null,
+      "memory_gb_int4": null,
+      "task_types": [
+        "text-generation",
+        "conversational",
+        "code-generation"
+      ],
+      "license": "Commercial",
+      "access_type": "api",
+      "deployment_options": {
+        "local": false,
+        "cloud": true,
+        "edge": false
+      },
+      "description": "OpenAI GPT-4 - system",
+      "download_url": "https://platform.openai.com/docs/models",
+      "documentation_url": null,
+      "context_length": 8192,
+      "metadata": {
+        "owned_by": "system",
+        "created": 1715367049,
+        "api_endpoint": "https://api.openai.com/v1/chat/completions"
+      }
+    },
+    "last_updated": "2025-09-28T15:50:11.663772",
+    "source_type": "openai"
+  },
+  "openai-gpt-4o-2024-05-13": {
+    "model": {
+      "id": "openai-gpt-4o-2024-05-13",
+      "name": "GPT-4",
+      "source": "openai",
+      "model_id": "gpt-4o-2024-05-13",
+      "parameters": 1760000000000,
+      "memory_gb_fp16": null,
+      "memory_gb_int8": null,
+      "memory_gb_int4": null,
+      "task_types": [
+        "text-generation",
+        "conversational",
+        "code-generation"
+      ],
+      "license": "Commercial",
+      "access_type": "api",
+      "deployment_options": {
+        "local": false,
+        "cloud": true,
+        "edge": false
+      },
+      "description": "OpenAI GPT-4 - system",
+      "download_url": "https://platform.openai.com/docs/models",
+      "documentation_url": null,
+      "context_length": 8192,
+      "metadata": {
+        "owned_by": "system",
+        "created": 1715368132,
+        "api_endpoint": "https://api.openai.com/v1/chat/completions"
+      }
+    },
+    "last_updated": "2025-09-28T15:50:11.663772",
+    "source_type": "openai"
+  },
+  "openai-gpt-4o-mini-2024-07-18": {
+    "model": {
+      "id": "openai-gpt-4o-mini-2024-07-18",
+      "name": "GPT-4",
+      "source": "openai",
+      "model_id": "gpt-4o-mini-2024-07-18",
+      "parameters": 1760000000000,
+      "memory_gb_fp16": null,
+      "memory_gb_int8": null,
+      "memory_gb_int4": null,
+      "task_types": [
+        "text-generation",
+        "conversational",
+        "code-generation"
+      ],
+      "license": "Commercial",
+      "access_type": "api",
+      "deployment_options": {
+        "local": false,
+        "cloud": true,
+        "edge": false
+      },
+      "description": "OpenAI GPT-4 - system",
+      "download_url": "https://platform.openai.com/docs/models",
+      "documentation_url": null,
+      "context_length": 8192,
+      "metadata": {
+        "owned_by": "system",
+        "created": 1721172717,
+        "api_endpoint": "https://api.openai.com/v1/chat/completions"
+      }
+    },
+    "last_updated": "2025-09-28T15:50:11.663774",
+    "source_type": "openai"
+  },
+  "openai-gpt-4o-mini": {
+    "model": {
+      "id": "openai-gpt-4o-mini",
+      "name": "GPT-4",
+      "source": "openai",
+      "model_id": "gpt-4o-mini",
+      "parameters": 1760000000000,
+      "memory_gb_fp16": null,
+      "memory_gb_int8": null,
+      "memory_gb_int4": null,
+      "task_types": [
+        "text-generation",
+        "conversational",
+        "code-generation"
+      ],
+      "license": "Commercial",
+      "access_type": "api",
+      "deployment_options": {
+        "local": false,
+        "cloud": true,
+        "edge": false
+      },
+      "description": "OpenAI GPT-4 - system",
+      "download_url": "https://platform.openai.com/docs/models",
+      "documentation_url": null,
+      "context_length": 8192,
+      "metadata": {
+        "owned_by": "system",
+        "created": 1721172741,
+        "api_endpoint": "https://api.openai.com/v1/chat/completions"
+      }
+    },
+    "last_updated": "2025-09-28T15:50:11.663774",
+    "source_type": "openai"
+  },
+  "openai-gpt-4o-2024-08-06": {
+    "model": {
+      "id": "openai-gpt-4o-2024-08-06",
+      "name": "GPT-4",
+      "source": "openai",
+      "model_id": "gpt-4o-2024-08-06",
+      "parameters": 1760000000000,
+      "memory_gb_fp16": null,
+      "memory_gb_int8": null,
+      "memory_gb_int4": null,
+      "task_types": [
+        "text-generation",
+        "conversational",
+        "code-generation"
+      ],
+      "license": "Commercial",
+      "access_type": "api",
+      "deployment_options": {
+        "local": false,
+        "cloud": true,
+        "edge": false
+      },
+      "description": "OpenAI GPT-4 - system",
+      "download_url": "https://platform.openai.com/docs/models",
+      "documentation_url": null,
+      "context_length": 8192,
+      "metadata": {
+        "owned_by": "system",
+        "created": 1722814719,
+        "api_endpoint": "https://api.openai.com/v1/chat/completions"
+      }
+    },
+    "last_updated": "2025-09-28T15:50:11.663775",
+    "source_type": "openai"
+  },
+  "openai-chatgpt-4o-latest": {
+    "model": {
+      "id": "openai-chatgpt-4o-latest",
+      "name": "Chatgpt 4O Latest",
+      "source": "openai",
+      "model_id": "chatgpt-4o-latest",
+      "parameters": 1760000000000,
+      "memory_gb_fp16": null,
+      "memory_gb_int8": null,
+      "memory_gb_int4": null,
+      "task_types": [
+        "text-generation",
+        "conversational",
+        "code-generation"
+      ],
+      "license": "Commercial",
+      "access_type": "api",
+      "deployment_options": {
+        "local": false,
+        "cloud": true,
+        "edge": false
+      },
+      "description": "OpenAI Chatgpt 4O Latest - system",
+      "download_url": "https://platform.openai.com/docs/models",
+      "documentation_url": null,
+      "context_length": 8192,
+      "metadata": {
+        "owned_by": "system",
+        "created": 1723515131,
+        "api_endpoint": "https://api.openai.com/v1/chat/completions"
+      }
+    },
+    "last_updated": "2025-09-28T15:50:11.663776",
+    "source_type": "openai"
+  },
+  "openai-gpt-4o-realtime-preview-2024-10-01": {
+    "model": {
+      "id": "openai-gpt-4o-realtime-preview-2024-10-01",
+      "name": "GPT-4",
+      "source": "openai",
+      "model_id": "gpt-4o-realtime-preview-2024-10-01",
+      "parameters": 1760000000000,
+      "memory_gb_fp16": null,
+      "memory_gb_int8": null,
+      "memory_gb_int4": null,
+      "task_types": [
+        "text-generation",
+        "conversational",
+        "code-generation"
+      ],
+      "license": "Commercial",
+      "access_type": "api",
+      "deployment_options": {
+        "local": false,
+        "cloud": true,
+        "edge": false
+      },
+      "description": "OpenAI GPT-4 - system",
+      "download_url": "https://platform.openai.com/docs/models",
+      "documentation_url": null,
+      "context_length": 8192,
+      "metadata": {
+        "owned_by": "system",
+        "created": 1727131766,
+        "api_endpoint": "https://api.openai.com/v1/chat/completions"
+      }
+    },
+    "last_updated": "2025-09-28T15:50:11.663776",
+    "source_type": "openai"
+  },
+  "openai-gpt-4o-audio-preview-2024-10-01": {
+    "model": {
+      "id": "openai-gpt-4o-audio-preview-2024-10-01",
+      "name": "GPT-4",
+      "source": "openai",
+      "model_id": "gpt-4o-audio-preview-2024-10-01",
+      "parameters": 1760000000000,
+      "memory_gb_fp16": null,
+      "memory_gb_int8": null,
+      "memory_gb_int4": null,
+      "task_types": [
+        "text-generation",
+        "conversational",
+        "code-generation"
+      ],
+      "license": "Commercial",
+      "access_type": "api",
+      "deployment_options": {
+        "local": false,
+        "cloud": true,
+        "edge": false
+      },
+      "description": "OpenAI GPT-4 - system",
+      "download_url": "https://platform.openai.com/docs/models",
+      "documentation_url": null,
+      "context_length": 8192,
+      "metadata": {
+        "owned_by": "system",
+        "created": 1727389042,
+        "api_endpoint": "https://api.openai.com/v1/chat/completions"
+      }
+    },
+    "last_updated": "2025-09-28T15:50:11.663777",
+    "source_type": "openai"
+  },
+  "openai-gpt-4o-audio-preview": {
+    "model": {
+      "id": "openai-gpt-4o-audio-preview",
+      "name": "GPT-4",
+      "source": "openai",
+      "model_id": "gpt-4o-audio-preview",
+      "parameters": 1760000000000,
+      "memory_gb_fp16": null,
+      "memory_gb_int8": null,
+      "memory_gb_int4": null,
+      "task_types": [
+        "text-generation",
+        "conversational",
+        "code-generation"
+      ],
+      "license": "Commercial",
+      "access_type": "api",
+      "deployment_options": {
+        "local": false,
+        "cloud": true,
+        "edge": false
+      },
+      "description": "OpenAI GPT-4 - system",
+      "download_url": "https://platform.openai.com/docs/models",
+      "documentation_url": null,
+      "context_length": 8192,
+      "metadata": {
+        "owned_by": "system",
+        "created": 1727460443,
+        "api_endpoint": "https://api.openai.com/v1/chat/completions"
+      }
+    },
+    "last_updated": "2025-09-28T15:50:11.663778",
+    "source_type": "openai"
+  },
+  "openai-gpt-4o-realtime-preview": {
+    "model": {
+      "id": "openai-gpt-4o-realtime-preview",
+      "name": "GPT-4",
+      "source": "openai",
+      "model_id": "gpt-4o-realtime-preview",
+      "parameters": 1760000000000,
+      "memory_gb_fp16": null,
+      "memory_gb_int8": null,
+      "memory_gb_int4": null,
+      "task_types": [
+        "text-generation",
+        "conversational",
+        "code-generation"
+      ],
+      "license": "Commercial",
+      "access_type": "api",
+      "deployment_options": {
+        "local": false,
+        "cloud": true,
+        "edge": false
+      },
+      "description": "OpenAI GPT-4 - system",
+      "download_url": "https://platform.openai.com/docs/models",
+      "documentation_url": null,
+      "context_length": 8192,
+      "metadata": {
+        "owned_by": "system",
+        "created": 1727659998,
+        "api_endpoint": "https://api.openai.com/v1/chat/completions"
+      }
+    },
+    "last_updated": "2025-09-28T15:50:11.663779",
+    "source_type": "openai"
+  },
+  "openai-gpt-4o-realtime-preview-2024-12-17": {
+    "model": {
+      "id": "openai-gpt-4o-realtime-preview-2024-12-17",
+      "name": "GPT-4",
+      "source": "openai",
+      "model_id": "gpt-4o-realtime-preview-2024-12-17",
+      "parameters": 1760000000000,
+      "memory_gb_fp16": null,
+      "memory_gb_int8": null,
+      "memory_gb_int4": null,
+      "task_types": [
+        "text-generation",
+        "conversational",
+        "code-generation"
+      ],
+      "license": "Commercial",
+      "access_type": "api",
+      "deployment_options": {
+        "local": false,
+        "cloud": true,
+        "edge": false
+      },
+      "description": "OpenAI GPT-4 - system",
+      "download_url": "https://platform.openai.com/docs/models",
+      "documentation_url": null,
+      "context_length": 8192,
+      "metadata": {
+        "owned_by": "system",
+        "created": 1733945430,
+        "api_endpoint": "https://api.openai.com/v1/chat/completions"
+      }
+    },
+    "last_updated": "2025-09-28T15:50:11.663779",
+    "source_type": "openai"
+  },
+  "openai-gpt-4o-audio-preview-2024-12-17": {
+    "model": {
+      "id": "openai-gpt-4o-audio-preview-2024-12-17",
+      "name": "GPT-4",
+      "source": "openai",
+      "model_id": "gpt-4o-audio-preview-2024-12-17",
+      "parameters": 1760000000000,
+      "memory_gb_fp16": null,
+      "memory_gb_int8": null,
+      "memory_gb_int4": null,
+      "task_types": [
+        "text-generation",
+        "conversational",
+        "code-generation"
+      ],
+      "license": "Commercial",
+      "access_type": "api",
+      "deployment_options": {
+        "local": false,
+        "cloud": true,
+        "edge": false
+      },
+      "description": "OpenAI GPT-4 - system",
+      "download_url": "https://platform.openai.com/docs/models",
+      "documentation_url": null,
+      "context_length": 8192,
+      "metadata": {
+        "owned_by": "system",
+        "created": 1734034239,
+        "api_endpoint": "https://api.openai.com/v1/chat/completions"
+      }
+    },
+    "last_updated": "2025-09-28T15:50:11.663780",
+    "source_type": "openai"
+  },
+  "openai-gpt-4o-mini-realtime-preview-2024-12-17": {
+    "model": {
+      "id": "openai-gpt-4o-mini-realtime-preview-2024-12-17",
+      "name": "GPT-4",
+      "source": "openai",
+      "model_id": "gpt-4o-mini-realtime-preview-2024-12-17",
+      "parameters": 1760000000000,
+      "memory_gb_fp16": null,
+      "memory_gb_int8": null,
+      "memory_gb_int4": null,
+      "task_types": [
+        "text-generation",
+        "conversational",
+        "code-generation"
+      ],
+      "license": "Commercial",
+      "access_type": "api",
+      "deployment_options": {
+        "local": false,
+        "cloud": true,
+        "edge": false
+      },
+      "description": "OpenAI GPT-4 - system",
+      "download_url": "https://platform.openai.com/docs/models",
+      "documentation_url": null,
+      "context_length": 8192,
+      "metadata": {
+        "owned_by": "system",
+        "created": 1734112601,
+        "api_endpoint": "https://api.openai.com/v1/chat/completions"
+      }
+    },
+    "last_updated": "2025-09-28T15:50:11.663781",
+    "source_type": "openai"
+  }
+}

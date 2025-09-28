@@ -1,0 +1,298 @@
+/* AI Model Calculator - Custom Styles */
+
+:root {
+    --primary-color: #0d6efd;
+    --success-color: #198754;
+    --info-color: #0dcaf0;
+    --warning-color: #ffc107;
+    --danger-color: #dc3545;
+    --dark-color: #212529;
+    --light-color: #f8f9fa;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+}
+
+.navbar-brand {
+    font-weight: 600;
+    font-size: 1.5rem;
+}
+
+.card {
+    border: none;
+    border-radius: 12px;
+    transition: transform 0.2s ease-in-out;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+}
+
+.card-header {
+    border-radius: 12px 12px 0 0 !important;
+    font-weight: 600;
+}
+
+/* Slider Customization */
+.dimension-slider {
+    height: 8px;
+    background: linear-gradient(to right, #e9ecef, var(--primary-color));
+    border-radius: 5px;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.dimension-slider::-webkit-slider-thumb {
+    appearance: none;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: var(--primary-color);
+    cursor: pointer;
+    border: 3px solid white;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    transition: all 0.2s ease;
+}
+
+.dimension-slider::-webkit-slider-thumb:hover {
+    transform: scale(1.1);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.dimension-slider::-moz-range-thumb {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: var(--primary-color);
+    cursor: pointer;
+    border: 3px solid white;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+/* Button Styling */
+.btn {
+    border-radius: 8px;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.preset-btn {
+    border-radius: 20px;
+    font-size: 0.9rem;
+    transition: all 0.2s ease;
+}
+
+.preset-btn:hover {
+    transform: scale(1.02);
+}
+
+/* Badge Styling */
+.badge {
+    font-size: 0.9rem;
+    padding: 0.5rem 0.75rem;
+    border-radius: 20px;
+}
+
+/* Modal Styling */
+.modal-content {
+    border-radius: 12px;
+    border: none;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+}
+
+.modal-header {
+    border-radius: 12px 12px 0 0;
+    border-bottom: none;
+}
+
+.modal-footer {
+    border-top: 1px solid #dee2e6;
+    border-radius: 0 0 12px 12px;
+}
+
+/* Results Styling */
+.model-card {
+    border: 2px solid #e9ecef;
+    border-radius: 12px;
+    transition: all 0.2s ease;
+    margin-bottom: 1rem;
+}
+
+.model-card:hover {
+    border-color: var(--primary-color);
+    box-shadow: 0 4px 12px rgba(13, 110, 253, 0.1);
+}
+
+.model-card.top-choice {
+    border-color: var(--success-color);
+    background: linear-gradient(135deg, #f8fff9, #e8f5e8);
+}
+
+.model-card.excellent {
+    border-color: var(--info-color);
+    background: linear-gradient(135deg, #f8feff, #e3f2fd);
+}
+
+.compatibility-score {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.compatibility-excellent {
+    color: var(--success-color);
+}
+
+.compatibility-good {
+    color: var(--info-color);
+}
+
+.compatibility-adequate {
+    color: var(--warning-color);
+}
+
+.compatibility-poor {
+    color: var(--danger-color);
+}
+
+/* Loading Animation */
+.spinner-border {
+    width: 3rem;
+    height: 3rem;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .card {
+        margin-bottom: 1rem;
+    }
+
+    .modal-dialog {
+        margin: 0.5rem;
+    }
+
+    .dimension-slider::-webkit-slider-thumb {
+        width: 20px;
+        height: 20px;
+    }
+
+    .dimension-slider::-moz-range-thumb {
+        width: 20px;
+        height: 20px;
+    }
+}
+
+/* Animation for value updates */
+.value-update {
+    animation: pulse 0.3s ease-in-out;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+    100% { transform: scale(1); }
+}
+
+/* Source icons */
+.source-icon {
+    font-size: 1.2rem;
+    margin-right: 0.5rem;
+}
+
+/* Memory requirements styling */
+.memory-info {
+    background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+    border-radius: 8px;
+    padding: 0.5rem;
+    margin: 0.5rem 0;
+}
+
+/* Deployment instructions */
+.deployment-instructions {
+    background: #f8f9fa;
+    border-left: 4px solid var(--primary-color);
+    padding: 0.75rem;
+    border-radius: 0 8px 8px 0;
+    font-family: 'Courier New', monospace;
+    font-size: 0.9rem;
+}
+
+/* Footer */
+footer {
+    border-top: 1px solid #dee2e6;
+    margin-top: auto;
+}
+
+/* Dimension Controls */
+.dimension-container.disabled {
+    opacity: 0.5;
+}
+
+.dimension-container.disabled .dimension-controls {
+    pointer-events: none;
+}
+
+.dimension-container.disabled .dimension-slider {
+    opacity: 0.4;
+}
+
+.dimension-container.disabled .dimension-weight {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+.dimension-toggle {
+    cursor: pointer;
+}
+
+.dimension-controls {
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.dimension-container.disabled .dimension-controls {
+    opacity: 0.5;
+    transform: scale(0.98);
+}
+
+/* Weight Animation */
+.dimension-weight {
+    transition: all 0.3s ease;
+}
+
+.dimension-weight.weight-updated {
+    animation: weightUpdate 0.5s ease-in-out;
+}
+
+@keyframes weightUpdate {
+    0% { transform: scale(1); color: inherit; }
+    50% { transform: scale(1.1); color: var(--success-color); }
+    100% { transform: scale(1); color: inherit; }
+}
+
+/* Source Badge Transitions */
+.badge {
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.list-group-item .badge {
+    transition: all 0.4s ease;
+}
+
+/* Utility classes */
+.text-shadow {
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.bg-gradient-primary {
+    background: linear-gradient(135deg, var(--primary-color), #0056b3);
+}
+
+.bg-gradient-success {
+    background: linear-gradient(135deg, var(--success-color), #146c43);
+}

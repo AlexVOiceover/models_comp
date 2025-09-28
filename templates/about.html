@@ -1,0 +1,89 @@
+{% extends "base.html" %}
+
+{% block title %}About - AI Model Calculator{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-lg-8">
+        <div class="card shadow">
+            <div class="card-header bg-primary text-white">
+                <h2 class="mb-0"><i class="bi bi-info-circle"></i> About AI Model Calculator</h2>
+            </div>
+            <div class="card-body">
+                <p class="lead">
+                    An intelligent tool to help you find the perfect AI model for your specific needs through
+                    scientific assessment of 8 key dimensions.
+                </p>
+
+                <h4 class="mt-4"><i class="bi bi-gear"></i> How It Works</h4>
+                <p>
+                    Our calculator evaluates your requirements across 8 carefully weighted dimensions to provide
+                    personalized model recommendations with specific deployment instructions.
+                </p>
+
+                <h5 class="mt-3">Assessment Dimensions</h5>
+                <div class="row">
+                    <div class="col-md-6">
+                        <ul class="list-unstyled">
+                            <li><strong>Task Domain</strong> (25%) - Complexity of your AI task</li>
+                            <li><strong>Latency Requirements</strong> (17%) - Speed expectations</li>
+                            <li><strong>Deployment Environment</strong> (12%) - Where you'll run it</li>
+                            <li><strong>Model Format</strong> (12%) - Technical constraints</li>
+                        </ul>
+                    </div>
+                    <div class="col-md-6">
+                        <ul class="list-unstyled">
+                            <li><strong>Accuracy Requirements</strong> (10%) - Quality expectations</li>
+                            <li><strong>Context Length</strong> (8%) - Input size needs</li>
+                            <li><strong>Customization</strong> (8%) - Fine-tuning requirements</li>
+                            <li><strong>Quantization</strong> (8%) - Memory optimization</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h4 class="mt-4"><i class="bi bi-database"></i> Model Sources</h4>
+                <p>We provide recommendations from multiple trusted sources:</p>
+                <div class="row">
+                    <div class="col-md-6">
+                        <ul class="list-unstyled">
+                            <li><span class="badge bg-warning text-dark">🦙</span> Ollama - Local deployment</li>
+                            <li><span class="badge bg-info">🤗</span> HuggingFace - Open source models</li>
+                            <li><span class="badge bg-success">🤖</span> OpenAI - Commercial APIs</li>
+                        </ul>
+                    </div>
+                    <div class="col-md-6">
+                        <ul class="list-unstyled">
+                            <li><span class="badge bg-primary">🔹</span> Anthropic - Claude models</li>
+                            <li><span class="badge bg-danger">🌐</span> Google - Gemini models</li>
+                            <li><span class="badge bg-dark">📘</span> Meta - LLaMA variants</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h4 class="mt-4"><i class="bi bi-cpu"></i> What You Get</h4>
+                <ul>
+                    <li><strong>Compatibility Scoring</strong> - Precise match percentages</li>
+                    <li><strong>Memory Requirements</strong> - FP16, INT8, and INT4 estimates</li>
+                    <li><strong>Deployment Instructions</strong> - Step-by-step setup guides</li>
+                    <li><strong>Performance Estimates</strong> - Expected quality and speed</li>
+                    <li><strong>Export Options</strong> - Save results as CSV for analysis</li>
+                </ul>
+
+                <h4 class="mt-4"><i class="bi bi-code-square"></i> Technical Details</h4>
+                <p>
+                    Built with Flask, Bootstrap, and our proprietary compatibility matching engine.
+                    The calculator uses weighted scoring with penalty adjustments to ensure realistic recommendations.
+                </p>
+
+                <div class="alert alert-info">
+                    <h6><i class="bi bi-lightbulb"></i> Pro Tip</h6>
+                    <p class="mb-0">
+                        Start with a preset scenario similar to your use case, then adjust the sliders
+                        to fine-tune the recommendations to your specific requirements.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

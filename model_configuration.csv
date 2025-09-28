@@ -1,0 +1,2 @@
+task_domain,customization,latency,deployment,model_format,accuracy,context_length,quantization,final_score,recommended_params
+5,5,5,5,5,5,5,5,59.20000000000001,1.5B-3B

@@ -1,0 +1,212 @@
+{% extends "base.html" %}
+
+{% block title %}AI Model Calculator - Find Your Perfect Model{% endblock %}
+
+{% block content %}
+<div class="row">
+    <div class="col-lg-8">
+        <div class="card shadow">
+            <div class="card-header bg-primary text-white">
+                <h4 class="mb-0"><i class="bi bi-sliders"></i> Model Requirements Assessment</h4>
+            </div>
+            <div class="card-body">
+                <form id="calculatorForm">
+                    {% for dim_key, dim_data in dimensions.items() %}
+                    <div class="mb-4 dimension-container" data-dimension="{{ dim_key }}">
+                        <div class="d-flex align-items-center justify-content-between mb-2">
+                            <div class="d-flex align-items-center">
+                                <input class="form-check-input dimension-toggle me-2"
+                                       type="checkbox"
+                                       id="{{ dim_key }}-enabled"
+                                       data-dimension="{{ dim_key }}"
+                                       checked>
+                                <label for="{{ dim_key }}" class="form-label mb-0">
+                                    <strong>{{ dim_data.name }}</strong>
+                                    <small class="text-muted dimension-weight ms-2" id="{{ dim_key }}-weight" data-dimension="{{ dim_key }}">(Weight: {{ dim_data.weight }}%)</small>
+                                </label>
+                            </div>
+                            <button type="button"
+                                    class="btn btn-link btn-sm p-0 text-muted dimension-info-btn"
+                                    data-dimension="{{ dim_key }}"
+                                    data-bs-toggle="modal"
+                                    data-bs-target="#dimensionInfoModal"
+                                    title="Learn more about {{ dim_data.name }}">
+                                <i class="bi bi-info-circle"></i>
+                            </button>
+                        </div>
+                        <p class="text-muted small mb-2">{{ dim_data.description }}</p>
+
+                        <div class="dimension-controls" id="{{ dim_key }}-controls">
+                            <div class="row align-items-center">
+                                <div class="col-12">
+                                    <input type="range"
+                                           class="form-range dimension-slider"
+                                           id="{{ dim_key }}"
+                                           name="{{ dim_key }}"
+                                           min="1"
+                                           max="10"
+                                           value="5"
+                                           data-dimension="{{ dim_key }}">
+                                </div>
+                            </div>
+
+                            <div class="row mt-2">
+                                <div class="col-12 text-center">
+                                    <small class="text-muted" id="{{ dim_key }}-description">
+                                        <!-- Description will be filled by JavaScript -->
+                                    </small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    {% endfor %}
+
+                    <!-- Model Sources Management -->
+                    <div class="mb-4">
+                        <div class="card">
+                            <div class="card-header bg-light d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h6 class="mb-0"><i class="bi bi-database"></i> Model Sources</h6>
+                                    <small class="text-muted">Manage and refresh model sources</small>
+                                </div>
+                                <button type="button" class="btn btn-sm btn-outline-primary" onclick="refreshAllSources()">
+                                    <i class="bi bi-arrow-clockwise"></i> Refresh All
+                                </button>
+                            </div>
+                            <div class="card-body">
+                                <div id="sourceManagement">
+                                    <!-- Source management will be populated by JavaScript -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="d-grid gap-2">
+                        <button type="submit" class="btn btn-success btn-lg">
+                            <i class="bi bi-calculator"></i> Find My Models
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-lg-4">
+        <div class="card shadow">
+            <div class="card-header bg-info text-white">
+                <h5 class="mb-0"><i class="bi bi-rocket"></i> Quick Start</h5>
+            </div>
+            <div class="card-body">
+                <!-- Presets Section -->
+                <div class="mb-4">
+                    <h6 class="text-muted mb-2"><i class="bi bi-bookmark-star"></i> Common Scenarios</h6>
+                    {% for preset_key, preset_data in presets.items() %}
+                    <button class="btn btn-outline-primary btn-sm mb-2 w-100 preset-btn"
+                            data-preset="{{ preset_key }}">
+                        {{ preset_data.name }}
+                    </button>
+                    {% endfor %}
+                </div>
+
+                <!-- Quick Use Cases Section -->
+                <div>
+                    <h6 class="text-muted mb-2"><i class="bi bi-lightning"></i> Quick Use Cases</h6>
+                    <div class="row g-2">
+                        <div class="col-6">
+                            <button class="btn btn-outline-info btn-sm w-100 use-case-btn" data-use-case="edge">
+                                📱 Edge
+                            </button>
+                        </div>
+                        <div class="col-6">
+                            <button class="btn btn-outline-info btn-sm w-100 use-case-btn" data-use-case="code">
+                                💻 Code
+                            </button>
+                        </div>
+                        <div class="col-6">
+                            <button class="btn btn-outline-info btn-sm w-100 use-case-btn" data-use-case="chat">
+                                💬 Chat
+                            </button>
+                        </div>
+                        <div class="col-6">
+                            <button class="btn btn-outline-info btn-sm w-100 use-case-btn" data-use-case="server">
+                                🖥️ Server
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Dimension Info Modal -->
+<div class="modal fade" id="dimensionInfoModal" tabindex="-1">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header bg-info text-white">
+                <h5 class="modal-title"><i class="bi bi-info-circle"></i> <span id="dimensionInfoTitle">Dimension Information</span></h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body" id="dimensionInfoContent">
+                <!-- Content will be filled by JavaScript -->
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Results Modal -->
+<div class="modal fade" id="resultsModal" tabindex="-1">
+    <div class="modal-dialog modal-xl">
+        <div class="modal-content">
+            <div class="modal-header bg-success text-white">
+                <h5 class="modal-title"><i class="bi bi-trophy"></i> Your Model Recommendations</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body" id="resultsContent">
+                <div class="text-center">
+                    <div class="spinner-border text-primary" role="status">
+                        <span class="visually-hidden">Calculating...</span>
+                    </div>
+                    <p class="mt-2">Finding your perfect models...</p>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                <button type="button" class="btn btn-primary" id="exportBtn" style="display: none;">
+                    <i class="bi bi-download"></i> Export CSV
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Source Models Modal -->
+<div class="modal fade" id="sourceModelsModal" tabindex="-1" aria-labelledby="sourceModelsModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="sourceModelsModalLabel">
+                    <span id="sourceModelsTitle">Models</span>
+                </h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <div id="sourceModelsContent">
+                    <div class="text-center">
+                        <div class="spinner-border spinner-border-sm text-primary" role="status">
+                            <span class="visually-hidden">Loading...</span>
+                        </div>
+                        <small class="text-muted d-block mt-1">Loading models...</small>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
