@@ -1,473 +1,276 @@
 """
-Meta/LLaMA API Integration
+Meta AI LLaMA API Integration
 
-Fetches model information from Meta's LLaMA family and other Meta AI models
-through public APIs and model registries.
+Fetches real model information from Meta's Llama API
+to provide up-to-date model listings and capabilities.
 """
 
 import requests
+import os
 from typing import List, Dict, Optional
+
+try:
+    from dotenv import load_dotenv
+    load_dotenv()  # Load .env file
+except ImportError:
+    pass
+
 from model_database_standalone import ModelInfo, ModelSource, TaskType
 
 
 class MetaIntegration:
-    """Integration with Meta AI for LLaMA and other Meta models."""
+    """Integration with Meta AI for real Llama model data."""
 
     def __init__(self):
-        self.api_base = "https://ai.meta.com/api"
-        self.huggingface_base = "https://huggingface.co/api"
+        self.api_base = "https://api.llama.com/v1"
+
+        # Load Meta AI API key from environment
+        self.api_key = os.getenv('META_AI_API_KEY')
+
+        if self.api_key:
+            print(f"🔑 Using Meta AI API key for authenticated access")
+            self.headers = {
+                "Authorization": f"Bearer {self.api_key}",
+                "Content-Type": "application/json"
+            }
+        else:
+            print(f"⚠️  No Meta AI API key found in .env file")
+            self.headers = {}
 
     def fetch_available_models(self, limit: int = 50) -> List[ModelInfo]:
-        """Fetch available models from Meta AI."""
-        print(f"🔍 Fetching Meta AI models...")
+        """Fetch available models from Meta Llama API."""
+        print(f"🔍 Fetching Meta AI Llama models from API...")
 
-        models = []
+        if not self.api_key:
+            print("❌ No Meta AI API key found - cannot fetch models")
+            return []
 
-        # Meta's current model lineup
-        meta_models = {
-            # LLaMA 2 family
-            "llama-2-7b": {
-                "name": "LLaMA 2 7B",
-                "parameters": 7_000_000_000,
-                "context_length": 4096,
-                "task_types": [TaskType.TEXT_GENERATION, TaskType.CONVERSATIONAL],
-                "description": "Meta's foundation model for general text tasks",
-                "license": "Custom Commercial (LLaMA 2)",
-                "memory_gb_fp16": 14.0,
-                "memory_gb_int8": 7.0,
-                "memory_gb_int4": 3.5,
-            },
-            "llama-2-7b-chat": {
-                "name": "LLaMA 2 7B Chat",
-                "parameters": 7_000_000_000,
-                "context_length": 4096,
-                "task_types": [TaskType.CONVERSATIONAL, TaskType.TEXT_GENERATION],
-                "description": "Fine-tuned LLaMA 2 for dialogue use cases",
-                "license": "Custom Commercial (LLaMA 2)",
-                "memory_gb_fp16": 14.0,
-                "memory_gb_int8": 7.0,
-                "memory_gb_int4": 3.5,
-            },
-            "llama-2-13b": {
-                "name": "LLaMA 2 13B",
-                "parameters": 13_000_000_000,
-                "context_length": 4096,
-                "task_types": [TaskType.TEXT_GENERATION, TaskType.CONVERSATIONAL],
-                "description": "Larger LLaMA 2 model with improved capabilities",
-                "license": "Custom Commercial (LLaMA 2)",
-                "memory_gb_fp16": 26.0,
-                "memory_gb_int8": 13.0,
-                "memory_gb_int4": 6.5,
-            },
-            "llama-2-13b-chat": {
-                "name": "LLaMA 2 13B Chat",
-                "parameters": 13_000_000_000,
-                "context_length": 4096,
-                "task_types": [TaskType.CONVERSATIONAL, TaskType.TEXT_GENERATION],
-                "description": "Chat-optimized LLaMA 2 13B model",
-                "license": "Custom Commercial (LLaMA 2)",
-                "memory_gb_fp16": 26.0,
-                "memory_gb_int8": 13.0,
-                "memory_gb_int4": 6.5,
-            },
-            "llama-2-70b": {
-                "name": "LLaMA 2 70B",
-                "parameters": 70_000_000_000,
-                "context_length": 4096,
-                "task_types": [TaskType.TEXT_GENERATION, TaskType.CONVERSATIONAL, TaskType.CODE_GENERATION],
-                "description": "Largest LLaMA 2 model with state-of-the-art performance",
-                "license": "Custom Commercial (LLaMA 2)",
-                "memory_gb_fp16": 140.0,
-                "memory_gb_int8": 70.0,
-                "memory_gb_int4": 35.0,
-            },
-            "llama-2-70b-chat": {
-                "name": "LLaMA 2 70B Chat",
-                "parameters": 70_000_000_000,
-                "context_length": 4096,
-                "task_types": [TaskType.CONVERSATIONAL, TaskType.TEXT_GENERATION, TaskType.CODE_GENERATION],
-                "description": "Chat-optimized LLaMA 2 70B model",
-                "license": "Custom Commercial (LLaMA 2)",
-                "memory_gb_fp16": 140.0,
-                "memory_gb_int8": 70.0,
-                "memory_gb_int4": 35.0,
-            },
-
-            # Code Llama family
-            "code-llama-7b": {
-                "name": "Code Llama 7B",
-                "parameters": 7_000_000_000,
-                "context_length": 16384,
-                "task_types": [TaskType.CODE_GENERATION, TaskType.TEXT_GENERATION],
-                "description": "Code-specialized LLaMA model for programming tasks",
-                "license": "Custom Commercial (LLaMA 2)",
-                "memory_gb_fp16": 14.0,
-                "memory_gb_int8": 7.0,
-                "memory_gb_int4": 3.5,
-            },
-            "code-llama-7b-instruct": {
-                "name": "Code Llama 7B Instruct",
-                "parameters": 7_000_000_000,
-                "context_length": 16384,
-                "task_types": [TaskType.CODE_GENERATION, TaskType.TEXT_GENERATION],
-                "description": "Instruction-tuned Code Llama for code assistance",
-                "license": "Custom Commercial (LLaMA 2)",
-                "memory_gb_fp16": 14.0,
-                "memory_gb_int8": 7.0,
-                "memory_gb_int4": 3.5,
-            },
-            "code-llama-13b": {
-                "name": "Code Llama 13B",
-                "parameters": 13_000_000_000,
-                "context_length": 16384,
-                "task_types": [TaskType.CODE_GENERATION, TaskType.TEXT_GENERATION],
-                "description": "Larger Code Llama for complex programming tasks",
-                "license": "Custom Commercial (LLaMA 2)",
-                "memory_gb_fp16": 26.0,
-                "memory_gb_int8": 13.0,
-                "memory_gb_int4": 6.5,
-            },
-            "code-llama-13b-instruct": {
-                "name": "Code Llama 13B Instruct",
-                "parameters": 13_000_000_000,
-                "context_length": 16384,
-                "task_types": [TaskType.CODE_GENERATION, TaskType.TEXT_GENERATION],
-                "description": "Instruction-tuned Code Llama 13B model",
-                "license": "Custom Commercial (LLaMA 2)",
-                "memory_gb_fp16": 26.0,
-                "memory_gb_int8": 13.0,
-                "memory_gb_int4": 6.5,
-            },
-            "code-llama-34b": {
-                "name": "Code Llama 34B",
-                "parameters": 34_000_000_000,
-                "context_length": 16384,
-                "task_types": [TaskType.CODE_GENERATION, TaskType.TEXT_GENERATION],
-                "description": "Largest Code Llama for professional development",
-                "license": "Custom Commercial (LLaMA 2)",
-                "memory_gb_fp16": 68.0,
-                "memory_gb_int8": 34.0,
-                "memory_gb_int4": 17.0,
-            },
-            "code-llama-34b-instruct": {
-                "name": "Code Llama 34B Instruct",
-                "parameters": 34_000_000_000,
-                "context_length": 16384,
-                "task_types": [TaskType.CODE_GENERATION, TaskType.TEXT_GENERATION],
-                "description": "Instruction-tuned Code Llama 34B model",
-                "license": "Custom Commercial (LLaMA 2)",
-                "memory_gb_fp16": 68.0,
-                "memory_gb_int8": 34.0,
-                "memory_gb_int4": 17.0,
-            },
-
-            # Purple Llama (Safety models)
-            "purple-llama-cybersecurity": {
-                "name": "Purple Llama CyberSecurity",
-                "parameters": 7_000_000_000,
-                "context_length": 4096,
-                "task_types": [TaskType.TEXT_CLASSIFICATION, TaskType.TEXT_GENERATION],
-                "description": "Cybersecurity evaluation model for responsible AI",
-                "license": "Custom Commercial (LLaMA 2)",
-                "memory_gb_fp16": 14.0,
-                "memory_gb_int8": 7.0,
-                "memory_gb_int4": 3.5,
-            },
-
-            # SeamlessM4T (Multimodal)
-            "seamless-m4t-large": {
-                "name": "SeamlessM4T Large",
-                "parameters": 2_300_000_000,
-                "context_length": 1024,
-                "task_types": [TaskType.TRANSLATION, TaskType.SPEECH_TO_TEXT, TaskType.TEXT_TO_SPEECH],
-                "description": "Multimodal machine translation and speech model",
-                "license": "CC BY-NC 4.0",
-                "memory_gb_fp16": 4.6,
-                "memory_gb_int8": 2.3,
-                "memory_gb_int4": 1.15,
-            },
-
-            # AudioCraft models
-            "musicgen-small": {
-                "name": "MusicGen Small",
-                "parameters": 300_000_000,
-                "context_length": 512,
-                "task_types": [TaskType.TEXT_TO_SPEECH],
-                "description": "Text-to-music generation model",
-                "license": "CC BY-NC 4.0",
-                "memory_gb_fp16": 0.6,
-                "memory_gb_int8": 0.3,
-                "memory_gb_int4": 0.15,
-            },
-            "musicgen-medium": {
-                "name": "MusicGen Medium",
-                "parameters": 1_500_000_000,
-                "context_length": 512,
-                "task_types": [TaskType.TEXT_TO_SPEECH],
-                "description": "Medium-sized text-to-music generation model",
-                "license": "CC BY-NC 4.0",
-                "memory_gb_fp16": 3.0,
-                "memory_gb_int8": 1.5,
-                "memory_gb_int4": 0.75,
-            },
-            "musicgen-large": {
-                "name": "MusicGen Large",
-                "parameters": 3_300_000_000,
-                "context_length": 512,
-                "task_types": [TaskType.TEXT_TO_SPEECH],
-                "description": "Large text-to-music generation model",
-                "license": "CC BY-NC 4.0",
-                "memory_gb_fp16": 6.6,
-                "memory_gb_int8": 3.3,
-                "memory_gb_int4": 1.65,
-            },
-
-            # ImageBind
-            "imagebind": {
-                "name": "ImageBind",
-                "parameters": 600_000_000,
-                "context_length": None,
-                "task_types": [TaskType.IMAGE_CLASSIFICATION, TaskType.EMBEDDING],
-                "description": "Multimodal embedding model binding multiple modalities",
-                "license": "CC BY-NC 4.0",
-                "memory_gb_fp16": 1.2,
-                "memory_gb_int8": 0.6,
-                "memory_gb_int4": 0.3,
-            },
-        }
-
-        for model_id, model_data in meta_models.items():
-            try:
-                model_info = ModelInfo(
-                    id=f"meta-{model_id}",
-                    name=model_data["name"],
-                    source=ModelSource.META,
-                    model_id=model_id,
-                    parameters=model_data.get("parameters"),
-                    task_types=model_data["task_types"],
-                    license=model_data["license"],
-                    access_type="free",
-                    deployment_options={
-                        "local": True,
-                        "cloud": True,
-                        "edge": model_data.get("parameters", 0) < 5_000_000_000
-                    },
-                    description=model_data["description"],
-                    download_url=f"https://ai.meta.com/llama/",
-                    context_length=model_data.get("context_length"),
-                    metadata={
-                        "memory_gb_fp16": model_data.get("memory_gb_fp16"),
-                        "memory_gb_int8": model_data.get("memory_gb_int8"),
-                        "memory_gb_int4": model_data.get("memory_gb_int4"),
-                        "model_family": self._get_model_family(model_id),
-                        "specialized": "code" in model_id or "music" in model_id or "cyber" in model_id,
-                        "huggingface_id": f"meta-llama/{model_id.replace('-', '_')}" if "llama" in model_id else None
-                    }
-                )
-                models.append(model_info)
-
-            except Exception as e:
-                print(f"  ❌ Error processing Meta model {model_id}: {e}")
-
-        print(f"✅ Found {len(models)} Meta AI models")
-        return models[:limit]
-
-    def _get_model_family(self, model_id: str) -> str:
-        """Determine the model family based on model ID."""
-        if "llama-2" in model_id:
-            return "llama-2"
-        elif "code-llama" in model_id:
-            return "code-llama"
-        elif "purple-llama" in model_id:
-            return "purple-llama"
-        elif "seamless" in model_id:
-            return "seamless-m4t"
-        elif "musicgen" in model_id:
-            return "audiocraft"
-        elif "imagebind" in model_id:
-            return "imagebind"
-        else:
-            return "other"
-
-    def get_model_capabilities(self, model_id: str) -> Optional[Dict]:
-        """Get capabilities for a specific Meta model."""
-        capabilities = {
-            "llama-2-70b": {
-                "reasoning": "Expert",
-                "coding": "Advanced",
-                "mathematics": "Advanced",
-                "creative_writing": "Expert",
-                "multilingual": "Good",
-                "safety": "High"
-            },
-            "llama-2-13b": {
-                "reasoning": "Advanced",
-                "coding": "Good",
-                "mathematics": "Good",
-                "creative_writing": "Advanced",
-                "multilingual": "Good",
-                "safety": "High"
-            },
-            "llama-2-7b": {
-                "reasoning": "Good",
-                "coding": "Good",
-                "mathematics": "Good",
-                "creative_writing": "Good",
-                "multilingual": "Fair",
-                "safety": "High"
-            },
-            "code-llama-34b": {
-                "reasoning": "Advanced",
-                "coding": "Expert",
-                "mathematics": "Advanced",
-                "languages": "Python, JavaScript, C++, Java, Go, Rust, etc.",
-                "context_length": "16K tokens"
-            },
-            "code-llama-13b": {
-                "reasoning": "Good",
-                "coding": "Advanced",
-                "mathematics": "Good",
-                "languages": "Python, JavaScript, C++, Java, Go, etc.",
-                "context_length": "16K tokens"
-            },
-            "code-llama-7b": {
-                "reasoning": "Good",
-                "coding": "Advanced",
-                "mathematics": "Fair",
-                "languages": "Python, JavaScript, C++, Java, etc.",
-                "context_length": "16K tokens"
-            }
-        }
-
-        return capabilities.get(model_id.replace("meta-", ""))
-
-    def fetch_huggingface_variants(self, limit: int = 20) -> List[ModelInfo]:
-        """Fetch Meta model variants from HuggingFace."""
-        models = []
-
-        # Meta models available on HuggingFace
-        hf_models = [
-            "meta-llama/Llama-2-7b-hf",
-            "meta-llama/Llama-2-7b-chat-hf",
-            "meta-llama/Llama-2-13b-hf",
-            "meta-llama/Llama-2-13b-chat-hf",
-            "meta-llama/Llama-2-70b-hf",
-            "meta-llama/Llama-2-70b-chat-hf",
-            "meta-llama/CodeLlama-7b-hf",
-            "meta-llama/CodeLlama-7b-Instruct-hf",
-            "meta-llama/CodeLlama-13b-hf",
-            "meta-llama/CodeLlama-13b-Instruct-hf",
-            "meta-llama/CodeLlama-34b-hf",
-            "meta-llama/CodeLlama-34b-Instruct-hf"
-        ]
-
-        for hf_id in hf_models[:limit]:
-            try:
-                # Try to get model info from HuggingFace API
-                response = requests.get(
-                    f"https://huggingface.co/api/models/{hf_id}",
-                    timeout=5
-                )
-
-                if response.status_code == 200:
-                    hf_data = response.json()
-                    model_info = self._process_hf_model(hf_id, hf_data)
-                    if model_info:
-                        models.append(model_info)
-
-            except Exception as e:
-                print(f"  Error fetching HF model {hf_id}: {e}")
-
-        return models
-
-    def _process_hf_model(self, hf_id: str, hf_data: Dict) -> Optional[ModelInfo]:
-        """Process HuggingFace model data into ModelInfo."""
         try:
-            model_name = hf_data.get('modelId', hf_id).split('/')[-1]
+            # Fetch models from Meta Llama API
+            response = requests.get(
+                f"{self.api_base}/models",
+                headers=self.headers,
+                timeout=10
+            )
 
-            # Extract parameters from model card or estimate
-            parameters = self._estimate_parameters_from_name(model_name)
+            if response.status_code != 200:
+                print(f"❌ Meta AI API error: {response.status_code}")
+                return []
 
-            # Determine task types
-            task_types = []
-            if 'code' in model_name.lower():
-                task_types = [TaskType.CODE_GENERATION, TaskType.TEXT_GENERATION]
-            elif 'chat' in model_name.lower():
-                task_types = [TaskType.CONVERSATIONAL, TaskType.TEXT_GENERATION]
-            else:
-                task_types = [TaskType.TEXT_GENERATION]
+            data = response.json()
+            models = []
 
-            return ModelInfo(
-                id=f"meta-hf-{model_name.lower().replace('-', '_')}",
-                name=f"Meta {model_name}",
+            for model_data in data.get('data', []):
+                model_id = model_data.get('id', '')
+                if not model_id:
+                    continue
+
+                model_info = self._process_meta_model(model_id, model_data)
+                if model_info:
+                    models.append(model_info)
+
+            print(f"✅ Found {len(models)} Meta AI Llama models from API")
+            return models[:limit]
+
+        except Exception as e:
+            print(f"❌ Error fetching Meta AI models: {e}")
+            return []
+
+    def _process_meta_model(self, model_id: str, model_data: dict) -> Optional[ModelInfo]:
+        """Process a model from Meta API response."""
+        try:
+            # Extract basic info
+            name = self._get_model_display_name(model_id)
+            parameters = self._estimate_parameters(model_id)
+            context_length = self._get_context_length(model_id)
+            task_types = self._get_task_types(model_id)
+            memory_requirements = self._calculate_memory_requirements(parameters)
+
+            # Create model info
+            model_info = ModelInfo(
+                id=f"meta-{model_id}",
+                name=name,
                 source=ModelSource.META,
-                model_id=hf_id,
+                model_id=model_id,
                 parameters=parameters,
+                memory_gb_fp16=memory_requirements[0],
+                memory_gb_int8=memory_requirements[1],
+                memory_gb_int4=memory_requirements[2],
                 task_types=task_types,
-                license="Custom Commercial (LLaMA 2)",
-                access_type="free",
-                deployment_options={"local": True, "cloud": True, "edge": False},
-                description=f"Meta's {model_name} available via HuggingFace",
-                download_url=f"https://huggingface.co/{hf_id}",
+                license=self._get_license(model_id),
+                access_type="api",
+                deployment_options={
+                    "local": True,  # Llama models can be downloaded
+                    "cloud": True,  # Available via API
+                    "edge": parameters and parameters < 5_000_000_000  # Small models can run on edge
+                },
+                description=f"Meta {name} - {model_data.get('description', 'Llama family model')}",
+                download_url="https://llama.com/llama-downloads/",
+                context_length=context_length,
                 metadata={
-                    "huggingface_id": hf_id,
-                    "downloads": hf_data.get('downloads', 0),
-                    "likes": hf_data.get('likes', 0)
+                    "api_endpoint": f"{self.api_base}/chat/completions",
+                    "model_family": self._get_model_family(model_id),
+                    "created": model_data.get('created'),
+                    "owned_by": model_data.get('owned_by', 'meta'),
+                    "object": model_data.get('object', 'model'),
+                    "multimodal": self._is_multimodal(model_id),
+                    "architecture": self._get_architecture(model_id)
                 }
             )
 
+            return model_info
+
         except Exception as e:
-            print(f"Error processing HF model {hf_id}: {e}")
+            print(f"  ❌ Error processing Meta model {model_id}: {e}")
             return None
 
-    def _estimate_parameters_from_name(self, name: str) -> Optional[int]:
-        """Estimate parameter count from model name."""
-        name_lower = name.lower()
+    def _get_model_display_name(self, model_id: str) -> str:
+        """Get display name for model."""
+        name_mapping = {
+            'llama-4-scout': 'Llama 4 Scout',
+            'llama-4-maverick': 'Llama 4 Maverick',
+            'llama-3.3-70b': 'Llama 3.3 70B',
+            'llama-3.3-8b': 'Llama 3.3 8B',
+            'llama-3.2-90b': 'Llama 3.2 90B Vision',
+            'llama-3.2-11b': 'Llama 3.2 11B Vision',
+            'llama-3.2-3b': 'Llama 3.2 3B',
+            'llama-3.2-1b': 'Llama 3.2 1B',
+            'llama-3.1-405b': 'Llama 3.1 405B',
+            'llama-3.1-70b': 'Llama 3.1 70B',
+            'llama-3.1-8b': 'Llama 3.1 8B',
+            'llama-3-70b': 'Llama 3 70B',
+            'llama-3-8b': 'Llama 3 8B',
+            'code-llama': 'Code Llama'
+        }
 
-        if '7b' in name_lower:
-            return 7_000_000_000
-        elif '13b' in name_lower:
-            return 13_000_000_000
-        elif '34b' in name_lower:
-            return 34_000_000_000
-        elif '70b' in name_lower:
+        # Check for partial matches
+        for key, name in name_mapping.items():
+            if key in model_id.lower():
+                return name
+
+        # Default formatting
+        return model_id.replace('-', ' ').title()
+
+    def _estimate_parameters(self, model_id: str) -> Optional[int]:
+        """Estimate parameters based on model ID."""
+        model_lower = model_id.lower()
+
+        if '405b' in model_lower:
+            return 405_000_000_000
+        elif '90b' in model_lower:
+            return 90_000_000_000
+        elif '70b' in model_lower:
             return 70_000_000_000
+        elif '11b' in model_lower:
+            return 11_000_000_000
+        elif '8b' in model_lower:
+            return 8_000_000_000
+        elif '3b' in model_lower:
+            return 3_000_000_000
+        elif '1b' in model_lower:
+            return 1_000_000_000
+        elif 'scout' in model_lower:
+            return 17_000_000_000  # Scout has 17B active parameters
+        elif 'maverick' in model_lower:
+            return 17_000_000_000  # Maverick has 17B active out of 400B total
         else:
             return None
 
+    def _get_context_length(self, model_id: str) -> Optional[int]:
+        """Get context length for model."""
+        if any(x in model_id.lower() for x in ['llama-4', 'llama-3']):
+            return 128000  # 128K tokens for Llama 3+ models
+        elif 'code-llama' in model_id.lower():
+            return 16384  # 16K tokens for Code Llama
+        else:
+            return 4096  # 4K tokens default
+
+    def _get_task_types(self, model_id: str) -> List[TaskType]:
+        """Get task types for model."""
+        base_tasks = [TaskType.TEXT_GENERATION, TaskType.CONVERSATIONAL]
+
+        if 'code' in model_id.lower():
+            base_tasks.append(TaskType.CODE_GENERATION)
+
+        if any(x in model_id.lower() for x in ['vision', 'scout', 'maverick', '11b', '90b']):
+            base_tasks.append(TaskType.IMAGE_CLASSIFICATION)
+
+        return base_tasks
+
+    def _get_license(self, model_id: str) -> str:
+        """Get license for model."""
+        return "Custom Commercial (Llama 2/3)"
+
+    def _get_model_family(self, model_id: str) -> str:
+        """Get model family."""
+        if 'llama-4' in model_id.lower():
+            return 'llama-4'
+        elif 'llama-3.3' in model_id.lower():
+            return 'llama-3.3'
+        elif 'llama-3.2' in model_id.lower():
+            return 'llama-3.2'
+        elif 'llama-3.1' in model_id.lower():
+            return 'llama-3.1'
+        elif 'llama-3' in model_id.lower():
+            return 'llama-3'
+        elif 'code-llama' in model_id.lower():
+            return 'code-llama'
+        else:
+            return 'other'
+
+    def _is_multimodal(self, model_id: str) -> bool:
+        """Check if model is multimodal."""
+        return any(x in model_id.lower() for x in ['vision', 'scout', 'maverick', '11b', '90b'])
+
+    def _get_architecture(self, model_id: str) -> str:
+        """Get model architecture."""
+        if any(x in model_id.lower() for x in ['scout', 'maverick']):
+            return 'Mixture-of-Experts (MoE)'
+        else:
+            return 'Transformer'
+
+    def _calculate_memory_requirements(self, parameters: Optional[int]) -> tuple:
+        """Calculate memory requirements for different precisions."""
+        if not parameters:
+            return None, None, None
+
+        # Memory calculation (GB)
+        # FP16: 2 bytes per parameter
+        # INT8: 1 byte per parameter
+        # INT4: 0.5 bytes per parameter
+        # Add ~20% overhead for activations and buffers
+
+        fp16_gb = (parameters * 2 * 1.2) / (1024**3)
+        int8_gb = (parameters * 1 * 1.2) / (1024**3)
+        int4_gb = (parameters * 0.5 * 1.2) / (1024**3)
+
+        return round(fp16_gb, 2), round(int8_gb, 2), round(int4_gb, 2)
+
+    def get_model_capabilities(self, model_id: str) -> Optional[Dict]:
+        """Get capabilities for a specific Meta model."""
+        # This could be enhanced with real-time capability detection
+        return None
+
 
 def main():
-    """Test Meta integration."""
+    """Test Meta AI integration."""
     print("🦙 Testing Meta AI Integration")
     print("=" * 40)
 
     meta = MetaIntegration()
 
     # Fetch Meta models
-    print("Fetching Meta AI models...")
-    models = meta.fetch_available_models(limit=15)
+    print("Fetching Meta AI Llama models...")
+    models = meta.fetch_available_models(limit=10)
 
     print(f"Found {len(models)} models:")
     for model in models:
         params = f"{model.parameters:,}" if model.parameters else "Unknown"
+        memory = f"{model.memory_gb_int4}GB INT4" if model.memory_gb_int4 else "Unknown"
         tasks = ", ".join(task.value for task in model.task_types[:2])
-        print(f"  • {model.name} ({params} params, {tasks})")
+        print(f"  • {model.name} ({params} params, {memory}, {tasks})")
 
-    # Test capabilities
-    print(f"\nLLaMA 2 70B capabilities:")
-    caps = meta.get_model_capabilities("llama-2-70b")
-    if caps:
-        for key, value in caps.items():
-            print(f"  {key}: {value}")
-
-    # Test HuggingFace variants
-    print(f"\nFetching HuggingFace variants...")
-    hf_models = meta.fetch_huggingface_variants(limit=5)
-    print(f"Found {len(hf_models)} HF variants:")
-    for model in hf_models:
-        print(f"  • {model.name}")
-
-    print("\n✅ Meta integration test complete!")
+    print("\n✅ Meta AI integration test complete!")
 
 
 if __name__ == "__main__":

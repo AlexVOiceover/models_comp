@@ -257,7 +257,7 @@ class EnhancedModelDatabase:
         if self.ollama_integration:
             try:
                 print("Fetching Ollama models...")
-                ollama_models = self.ollama_integration.fetch_available_models(limit=50)
+                ollama_models = self.ollama_integration.fetch_available_models(limit=0)  # 0 = no limit, get all models
                 for model in ollama_models:
                     self._cache_model(model, 'ollama')
                 results['ollama'] = len(ollama_models)

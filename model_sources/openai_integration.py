@@ -9,11 +9,7 @@ import requests
 import os
 from typing import List, Dict, Optional
 
-try:
-    from dotenv import load_dotenv
-    load_dotenv()  # Load .env file
-except ImportError:
-    pass
+
 
 from model_database_standalone import ModelInfo, ModelSource, TaskType
 
@@ -42,8 +38,8 @@ class OpenAIIntegration:
         print(f"🔍 Fetching OpenAI models from API...")
 
         if not self.api_key:
-            print("❌ No OpenAI API key found, falling back to basic model list")
-            return self._fetch_fallback_models(limit)
+            print("❌ No OpenAI API key found - cannot fetch models")
+            return []
 
         try:
             # Fetch models from OpenAI API
@@ -55,7 +51,7 @@ class OpenAIIntegration:
 
             if response.status_code != 200:
                 print(f"❌ OpenAI API error: {response.status_code}")
-                return self._fetch_fallback_models(limit)
+                return []
 
             data = response.json()
             models = []
@@ -85,7 +81,7 @@ class OpenAIIntegration:
 
         except Exception as e:
             print(f"❌ Error fetching OpenAI models: {e}")
-            return self._fetch_fallback_models(limit)
+            return []
 
     def _process_openai_model(self, model_id: str, model_data: dict) -> Optional[ModelInfo]:
         """Process a model from OpenAI API response."""
@@ -215,28 +211,6 @@ class OpenAIIntegration:
         else:
             return f"{self.api_base}/completions"
 
-    def _fetch_fallback_models(self, limit: int) -> List[ModelInfo]:
-        """Fallback to basic model list if API fails."""
-        print("📦 Using fallback OpenAI model list")
-
-        basic_models = {
-            "gpt-4-turbo": "GPT-4 Turbo",
-            "gpt-4": "GPT-4",
-            "gpt-3.5-turbo": "GPT-3.5 Turbo",
-            "dall-e-3": "DALL·E 3",
-            "dall-e-2": "DALL·E 2",
-            "whisper-1": "Whisper",
-            "text-embedding-3-large": "Text Embedding 3 Large",
-            "text-embedding-3-small": "Text Embedding 3 Small"
-        }
-
-        models = []
-        for model_id, name in basic_models.items():
-            model_info = self._process_openai_model(model_id, {"owned_by": "openai"})
-            if model_info:
-                models.append(model_info)
-
-        return models[:limit]
 
     def get_model_pricing(self, model_id: str) -> Optional[Dict]:
         """Get pricing information for a specific model."""

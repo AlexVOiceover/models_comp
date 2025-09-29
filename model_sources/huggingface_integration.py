@@ -361,15 +361,15 @@ def main():
     print("\nTesting HuggingFace API integration:")
     hf = HuggingFaceIntegration()
 
-        # Fetch popular models
-        print("Fetching popular models...")
-        models = hf.fetch_popular_models(limit=5)
+    # Fetch popular models
+    print("Fetching popular models...")
+    models = hf.fetch_popular_models(limit=5)
 
-        print(f"Found {len(models)} models:")
-        for model in models[:3]:
-            params = f"{model.parameters:,}" if model.parameters else "Unknown"
-            memory = f"{model.memory_gb_int4}GB INT4" if model.memory_gb_int4 else "Unknown"
-            print(f"  • {model.name} ({params} params, {memory})")
+    print(f"Found {len(models)} models:")
+    for model in models[:3]:
+        params = f"{model.parameters:,}" if model.parameters else "Unknown"
+        memory = f"{model.memory_gb_int4}GB INT4" if model.memory_gb_int4 else "Unknown"
+        print(f"  • {model.name} ({params} params, {memory})")
 
         if use_api and HF_AVAILABLE:
             # Test trending models

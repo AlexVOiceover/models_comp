@@ -42,6 +42,42 @@ except ImportError as e:
 app = Flask(__name__)
 app.secret_key = 'ai-model-calculator-secret-key'  # Change in production
 
+def is_meta_model(model):
+    """Check if a model should be categorized as 'Meta' based on naming patterns."""
+    name_lower = model.name.lower()
+    model_id_lower = model.model_id.lower()
+
+    # Check for Meta/Llama patterns
+    meta_patterns = [
+        'llama', 'meta-llama', 'llama-2', 'llama-3', 'llama-4', 'meta llama',
+        'code llama', 'codellama', 'llama2', 'llama3', 'llama4'
+    ]
+
+    return any(pattern in name_lower or pattern in model_id_lower for pattern in meta_patterns)
+
+def get_virtual_source_breakdown(all_models):
+    """Get source breakdown with virtual Meta category."""
+    # Count actual sources
+    source_counts = {}
+    virtual_meta_count = 0
+
+    for model in all_models:
+        source = model.source.value
+
+        # Count for virtual Meta category
+        if is_meta_model(model):
+            virtual_meta_count += 1
+
+        # Count for actual source (excluding meta since we'll show virtual)
+        if source != 'meta':  # Don't count actual meta source
+            source_counts[source] = source_counts.get(source, 0) + 1
+
+    # Add virtual Meta count
+    if virtual_meta_count > 0:
+        source_counts['meta'] = virtual_meta_count
+
+    return source_counts
+
 # Preset scenarios for quick selection
 PRESET_SCENARIOS = {
     'customer_service': {
@@ -259,11 +295,36 @@ def health_check():
     return jsonify(health_data)
 
 
+@app.route('/health')
+def simple_health_check():
+    """Simple health check endpoint for deployment platforms."""
+    return jsonify({'status': 'healthy'}), 200
+
+
 @app.route('/api/database/status')
 def database_status():
     """Get current database status and statistics."""
     if LIVE_DATA_AVAILABLE:
         stats = calculator.get_database_status()
+
+        # Override source breakdown with virtual Meta categorization
+        if hasattr(calculator, 'model_matcher') and hasattr(calculator.model_matcher, 'model_db'):
+            db = calculator.model_matcher.model_db
+        elif hasattr(calculator, 'database'):
+            db = calculator.database
+        elif hasattr(calculator, 'db'):
+            db = calculator.db
+        else:
+            db = None
+
+        if db:
+            try:
+                all_models = db.get_all_models()
+                virtual_breakdown = get_virtual_source_breakdown(all_models)
+                stats['source_breakdown'] = virtual_breakdown
+            except:
+                pass  # Keep original breakdown if virtual fails
+
         return jsonify({
             'success': True,
             'stats': stats
@@ -340,7 +401,7 @@ def refresh_single_source(source_key):
             results['huggingface'] = len(models)
 
         elif source_key == 'ollama' and hasattr(db, 'ollama_integration') and db.ollama_integration:
-            models = db.ollama_integration.fetch_available_models(limit=50)
+            models = db.ollama_integration.fetch_available_models(limit=0)  # 0 = no limit, get all models
             for model in models:
                 db._cache_model(model, 'ollama')
             results['ollama'] = len(models)
@@ -363,11 +424,27 @@ def refresh_single_source(source_key):
                 db._cache_model(model, 'google')
             results['google'] = len(models)
 
-        elif source_key == 'meta' and hasattr(db, 'meta_integration') and db.meta_integration:
-            models = db.meta_integration.fetch_available_models(limit=30)
-            for model in models:
-                db._cache_model(model, 'meta')
-            results['meta'] = len(models)
+        elif source_key == 'meta':
+            # Virtual Meta refresh - refresh all sources that contain Meta models
+            meta_count = 0
+
+            # Refresh HuggingFace for Meta models
+            if hasattr(db, 'hf_integration') and db.hf_integration:
+                hf_models = db.hf_integration.fetch_popular_models(limit=200)
+                meta_models = [m for m in hf_models if is_meta_model(m)]
+                for model in meta_models:
+                    db._cache_model(model, 'huggingface')
+                meta_count += len(meta_models)
+
+            # Refresh Ollama for Meta models
+            if hasattr(db, 'ollama_integration') and db.ollama_integration:
+                ollama_models = db.ollama_integration.fetch_available_models(limit=0)
+                meta_models = [m for m in ollama_models if is_meta_model(m)]
+                for model in meta_models:
+                    db._cache_model(model, 'ollama')
+                meta_count += len(meta_models)
+
+            results['meta'] = meta_count
         else:
             return jsonify({
                 'success': False,
@@ -410,23 +487,43 @@ def get_source_models(source_key):
                 'error': 'Database not accessible'
             }), 500
 
-        # Get all models and filter by source
+        # Get all models and filter by source (with virtual Meta support)
         all_models = db.get_all_models()
         source_models = []
 
         for model in all_models:
-            if hasattr(model, 'source') and model.source.value == source_key:
-                # Convert model to dict for JSON serialization
-                model_dict = {
-                    'id': model.id,
-                    'name': model.name,
-                    'parameters': model.parameters,
-                    'task_types': [task.value for task in model.task_types] if model.task_types else [],
-                    'description': model.description,
-                    'license': model.license,
-                    'access_type': model.access_type
-                }
-                source_models.append(model_dict)
+            # Handle virtual Meta filtering
+            if source_key == 'meta':
+                # For Meta filter, include models from any source that match Meta patterns
+                if is_meta_model(model):
+                    model_dict = {
+                        'id': model.id,
+                        'name': model.name,
+                        'parameters': model.parameters,
+                        'task_types': [task.value for task in model.task_types] if model.task_types else [],
+                        'description': model.description,
+                        'license': model.license,
+                        'access_type': model.access_type,
+                        'original_source': model.source.value  # Show where it really came from
+                    }
+                    source_models.append(model_dict)
+            else:
+                # Regular source filtering (exclude actual meta source since we virtualize it)
+                if hasattr(model, 'source') and model.source.value == source_key and source_key != 'meta':
+                    # Skip models that should be in virtual Meta category
+                    if is_meta_model(model):
+                        continue
+
+                    model_dict = {
+                        'id': model.id,
+                        'name': model.name,
+                        'parameters': model.parameters,
+                        'task_types': [task.value for task in model.task_types] if model.task_types else [],
+                        'description': model.description,
+                        'license': model.license,
+                        'access_type': model.access_type
+                    }
+                    source_models.append(model_dict)
 
         # Sort by parameters (largest first) or name if no parameters
         source_models.sort(key=lambda x: x['parameters'] or 0, reverse=True)

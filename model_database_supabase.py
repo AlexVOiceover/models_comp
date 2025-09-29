@@ -26,14 +26,13 @@ class SupabaseModelDatabase(EnhancedModelDatabase):
     """Enhanced model database with Supabase integration for persistence."""
 
     def __init__(self, cache_duration_hours: int = 24):
-        # Initialize the enhanced database first
-        super().__init__(cache_duration_hours)
-
-        # Initialize Supabase connection
+        # Initialize Supabase connection BEFORE parent init
         self.supabase_client: Optional[Client] = None
         self.supabase_enabled = False
-
         self._init_supabase()
+
+        # Initialize the enhanced database after Supabase is ready
+        super().__init__(cache_duration_hours)
 
     def _init_supabase(self):
         """Initialize Supabase connection."""
@@ -275,13 +274,22 @@ class SupabaseModelDatabase(EnhancedModelDatabase):
         if self.supabase_enabled:
             try:
                 # Get Supabase model count
-                result = self.supabase_client.table('models').select('count').execute()
-                supabase_count = len(result.data) if result.data else 0
+                result = self.supabase_client.table('models').select('*', count='exact').execute()
+                supabase_count = result.count if hasattr(result, 'count') else len(result.data) if result.data else 0
+
+                # Get source breakdown
+                source_result = self.supabase_client.table('models').select('source').execute()
+                source_counts = {}
+                if source_result.data:
+                    for row in source_result.data:
+                        source = row.get('source', 'unknown')
+                        source_counts[source] = source_counts.get(source, 0) + 1
 
                 status.update({
                     'supabase_enabled': True,
                     'supabase_models': supabase_count,
-                    'storage_type': 'supabase + local_cache'
+                    'storage_type': 'supabase + local_cache',
+                    'source_breakdown': source_counts
                 })
             except Exception as e:
                 status.update({

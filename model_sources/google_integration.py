@@ -1,12 +1,16 @@
 """
 Google AI Integration
 
-Fetches real model information from Google's AI models including
-Gemini, PaLM, and other Google AI offerings.
+Fetches real model information from Google AI Gemini API
+to provide up-to-date model listings and capabilities.
 """
 
 import requests
+import os
 from typing import List, Dict, Optional
+
+
+
 from model_database_standalone import ModelInfo, ModelSource, TaskType
 
 
@@ -15,168 +19,218 @@ class GoogleIntegration:
 
     def __init__(self):
         self.api_base = "https://generativelanguage.googleapis.com/v1"
-        self.vertex_base = "https://us-central1-aiplatform.googleapis.com/v1"
+
+        # Load Google AI API key from environment
+        self.api_key = os.getenv('GOOGLE_AI_API_KEY')
+
+        if self.api_key:
+            print(f"🔑 Using Google AI API key for authenticated access")
+        else:
+            print(f"⚠️  No Google AI API key found in .env file")
 
     def fetch_available_models(self, limit: int = 50) -> List[ModelInfo]:
-        """Fetch available models from Google AI."""
-        print(f"🔍 Fetching Google AI models...")
+        """Fetch available models from Google AI Gemini API."""
+        print(f"🔍 Fetching Google AI models from API...")
 
-        models = []
+        if not self.api_key:
+            print("❌ No Google AI API key found - cannot fetch models")
+            return []
 
-        # Google's current model lineup
-        google_models = {
-            "gemini-1.5-pro": {
-                "name": "Gemini 1.5 Pro",
-                "parameters": None,  # Not publicly disclosed
-                "context_length": 2_097_152,  # 2M tokens!
-                "task_types": [TaskType.TEXT_GENERATION, TaskType.CONVERSATIONAL, TaskType.CODE_GENERATION, TaskType.SUMMARIZATION],
-                "description": "Most capable Gemini model with 2M context window",
-                "pricing_input": 0.00125,  # per 1K tokens (up to 128K)
-                "pricing_output": 0.00375,
-                "multimodal": True,
-            },
-            "gemini-1.5-flash": {
-                "name": "Gemini 1.5 Flash",
-                "parameters": None,
-                "context_length": 1_048_576,  # 1M tokens
-                "task_types": [TaskType.TEXT_GENERATION, TaskType.CONVERSATIONAL, TaskType.CODE_GENERATION],
-                "description": "Fast and versatile performance across multimodal tasks",
-                "pricing_input": 0.000075,
-                "pricing_output": 0.0003,
-                "multimodal": True,
-            },
-            "gemini-1.0-pro": {
-                "name": "Gemini 1.0 Pro",
-                "parameters": None,
-                "context_length": 32768,
-                "task_types": [TaskType.TEXT_GENERATION, TaskType.CONVERSATIONAL, TaskType.CODE_GENERATION],
-                "description": "Best performance for complex reasoning tasks",
-                "pricing_input": 0.0005,
-                "pricing_output": 0.0015,
-                "multimodal": False,
-            },
-            "gemini-1.0-pro-vision": {
-                "name": "Gemini 1.0 Pro Vision",
-                "parameters": None,
-                "context_length": 16384,
-                "task_types": [TaskType.TEXT_GENERATION, TaskType.IMAGE_CLASSIFICATION, TaskType.CONVERSATIONAL],
-                "description": "Multimodal model that accepts text and images",
-                "pricing_input": 0.00025,
-                "pricing_output": 0.0005,
-                "multimodal": True,
-            },
-            "text-bison": {
-                "name": "PaLM 2 Text Bison",
-                "parameters": 340_000_000_000,  # Estimated
-                "context_length": 8192,
-                "task_types": [TaskType.TEXT_GENERATION, TaskType.SUMMARIZATION],
-                "description": "Optimized for text generation tasks",
-                "pricing_input": 0.0005,
-                "pricing_output": 0.0005,
-                "multimodal": False,
-            },
-            "chat-bison": {
-                "name": "PaLM 2 Chat Bison",
-                "parameters": 340_000_000_000,
-                "context_length": 8192,
-                "task_types": [TaskType.CONVERSATIONAL, TaskType.TEXT_GENERATION],
-                "description": "Fine-tuned for multi-turn conversations",
-                "pricing_input": 0.0005,
-                "pricing_output": 0.0005,
-                "multimodal": False,
-            },
-            "code-bison": {
-                "name": "PaLM 2 Code Bison",
-                "parameters": 340_000_000_000,
-                "context_length": 8192,
-                "task_types": [TaskType.CODE_GENERATION, TaskType.TEXT_GENERATION],
-                "description": "Fine-tuned for code generation and completion",
-                "pricing_input": 0.0005,
-                "pricing_output": 0.0005,
-                "multimodal": False,
-            },
-            "codechat-bison": {
-                "name": "PaLM 2 Code Chat Bison",
-                "parameters": 340_000_000_000,
-                "context_length": 8192,
-                "task_types": [TaskType.CODE_GENERATION, TaskType.CONVERSATIONAL],
-                "description": "Code-focused conversational model",
-                "pricing_input": 0.0005,
-                "pricing_output": 0.0005,
-                "multimodal": False,
-            },
-            "textembedding-gecko": {
-                "name": "Text Embedding Gecko",
-                "parameters": None,
-                "context_length": 3072,
-                "task_types": [TaskType.EMBEDDING],
-                "description": "Text embeddings for semantic similarity and search",
-                "pricing_input": 0.0001,
-                "pricing_output": 0,
-                "multimodal": False,
-            },
-            "embedding-001": {
-                "name": "Universal Sentence Encoder",
-                "parameters": None,
-                "context_length": 512,
-                "task_types": [TaskType.EMBEDDING],
-                "description": "Multilingual text embeddings",
-                "pricing_input": 0.0001,
-                "pricing_output": 0,
-                "multimodal": False,
-            },
+        try:
+            # Fetch models from Google AI API
+            response = requests.get(
+                f"{self.api_base}/models",
+                params={"key": self.api_key},
+                timeout=10
+            )
+
+            if response.status_code != 200:
+                print(f"❌ Google AI API error: {response.status_code}")
+                return []
+
+            data = response.json()
+            models = []
+
+            for model_data in data.get('models', []):
+                model_name = model_data.get('name', '')
+                if not model_name:
+                    continue
+
+                # Extract model ID from the full name (e.g., "models/gemini-pro" -> "gemini-pro")
+                model_id = model_name.split('/')[-1] if '/' in model_name else model_name
+
+                model_info = self._process_google_model(model_id, model_data)
+                if model_info:
+                    models.append(model_info)
+
+            print(f"✅ Found {len(models)} Google AI models from API")
+            return models[:limit]
+
+        except Exception as e:
+            print(f"❌ Error fetching Google AI models: {e}")
+            return []
+
+    def _process_google_model(self, model_id: str, model_data: dict) -> Optional[ModelInfo]:
+        """Process a model from Google AI API response."""
+        try:
+            # Extract basic info
+            name = self._get_model_display_name(model_id)
+            context_length = self._extract_context_length(model_data)
+            task_types = self._get_task_types(model_id)
+
+            # Create model info
+            model_info = ModelInfo(
+                id=f"google-{model_id}",
+                name=name,
+                source=ModelSource.GOOGLE,
+                model_id=model_id,
+                parameters=None,  # Google doesn't disclose parameter counts
+                task_types=task_types,
+                license="Commercial",
+                access_type="api",
+                deployment_options={"local": False, "cloud": True, "edge": False},
+                description=model_data.get('description', f"Google {name} model"),
+                download_url="https://ai.google.dev/models",
+                context_length=context_length,
+                metadata={
+                    "api_endpoint": f"{self.api_base}/models/{model_id}:generateContent",
+                    "model_family": self._get_model_family(model_id),
+                    "supported_generation_methods": model_data.get('supportedGenerationMethods', []),
+                    "input_token_limit": model_data.get('inputTokenLimit'),
+                    "output_token_limit": model_data.get('outputTokenLimit'),
+                    "temperature_supported": self._supports_temperature(model_data),
+                    "top_p_supported": self._supports_top_p(model_data),
+                    "top_k_supported": self._supports_top_k(model_data)
+                }
+            )
+
+            return model_info
+
+        except Exception as e:
+            print(f"  ❌ Error processing Google model {model_id}: {e}")
+            return None
+
+    def _get_model_display_name(self, model_id: str) -> str:
+        """Get display name for model."""
+        name_mapping = {
+            'gemini-2.5-pro': 'Gemini 2.5 Pro',
+            'gemini-2.5-flash': 'Gemini 2.5 Flash',
+            'gemini-2.5-flash-lite': 'Gemini 2.5 Flash Lite',
+            'gemini-2.0-flash': 'Gemini 2.0 Flash',
+            'gemini-1.5-pro': 'Gemini 1.5 Pro',
+            'gemini-1.5-flash': 'Gemini 1.5 Flash',
+            'gemini-1.0-pro': 'Gemini 1.0 Pro',
+            'gemini-pro': 'Gemini Pro',
+            'gemini-pro-vision': 'Gemini Pro Vision',
+            'text-bison': 'PaLM 2 Text Bison',
+            'chat-bison': 'PaLM 2 Chat Bison',
+            'code-bison': 'PaLM 2 Code Bison',
+            'textembedding-gecko': 'Text Embedding Gecko'
         }
 
-        for model_id, model_data in google_models.items():
-            try:
-                model_info = ModelInfo(
-                    id=f"google-{model_id}",
-                    name=model_data["name"],
-                    source=ModelSource.GOOGLE,
-                    model_id=model_id,
-                    parameters=model_data.get("parameters"),
-                    task_types=model_data["task_types"],
-                    license="Commercial",
-                    access_type="api",
-                    deployment_options={"local": False, "cloud": True, "edge": False},
-                    description=model_data["description"],
-                    download_url="https://ai.google.dev/models",
-                    context_length=model_data.get("context_length"),
-                    metadata={
-                        "pricing_input": model_data.get("pricing_input"),
-                        "pricing_output": model_data.get("pricing_output"),
-                        "multimodal": model_data.get("multimodal", False),
-                        "api_endpoint": f"{self.api_base}/models/{model_id}:generateContent" if "gemini" in model_id else f"{self.vertex_base}/projects/{{project}}/locations/{{location}}/publishers/google/models/{model_id}:predict",
-                        "model_family": "gemini" if "gemini" in model_id else "palm" if any(x in model_id for x in ["bison", "gecko"]) else "other"
-                    }
-                )
-                models.append(model_info)
+        # Check for exact match first
+        if model_id in name_mapping:
+            return name_mapping[model_id]
 
-            except Exception as e:
-                print(f"  ❌ Error processing Google model {model_id}: {e}")
+        # Check for partial matches
+        for key, name in name_mapping.items():
+            if key in model_id:
+                return name
 
-        print(f"✅ Found {len(models)} Google AI models")
-        return models[:limit]
+        # Default formatting
+        return model_id.replace('-', ' ').title()
+
+    def _extract_context_length(self, model_data: dict) -> Optional[int]:
+        """Extract context length from model metadata."""
+        # Try to get from input token limit
+        input_limit = model_data.get('inputTokenLimit')
+        if input_limit:
+            return int(input_limit)
+
+        # Fallback to model ID patterns
+        model_name = model_data.get('name', '')
+        if 'gemini-2.5' in model_name or 'gemini-1.5' in model_name:
+            return 2_097_152  # 2M tokens for latest Gemini models
+        elif 'gemini' in model_name:
+            return 32768  # 32K tokens for older Gemini models
+        elif any(x in model_name for x in ['bison', 'gecko']):
+            return 8192  # 8K tokens for PaLM models
+        else:
+            return None
+
+    def _get_task_types(self, model_id: str) -> List[TaskType]:
+        """Get task types for model."""
+        base_tasks = [TaskType.TEXT_GENERATION]
+
+        if 'vision' in model_id or 'gemini-2' in model_id or 'gemini-1.5' in model_id:
+            base_tasks.extend([TaskType.IMAGE_CLASSIFICATION, TaskType.CONVERSATIONAL])
+        elif 'chat' in model_id:
+            base_tasks.append(TaskType.CONVERSATIONAL)
+        elif 'code' in model_id:
+            base_tasks.append(TaskType.CODE_GENERATION)
+        elif 'embedding' in model_id or 'gecko' in model_id:
+            base_tasks = [TaskType.EMBEDDING]
+        else:
+            base_tasks.append(TaskType.CONVERSATIONAL)
+
+        return base_tasks
+
+    def _get_model_family(self, model_id: str) -> str:
+        """Get model family."""
+        if 'gemini-2.5' in model_id:
+            return 'gemini-2.5'
+        elif 'gemini-2' in model_id:
+            return 'gemini-2'
+        elif 'gemini-1.5' in model_id:
+            return 'gemini-1.5'
+        elif 'gemini-1' in model_id or 'gemini-pro' in model_id:
+            return 'gemini-1'
+        elif any(x in model_id for x in ['bison', 'gecko']):
+            return 'palm-2'
+        else:
+            return 'other'
+
+    def _supports_temperature(self, model_data: dict) -> bool:
+        """Check if model supports temperature parameter."""
+        # Most generation models support temperature
+        methods = model_data.get('supportedGenerationMethods', [])
+        return 'generateContent' in methods
+
+    def _supports_top_p(self, model_data: dict) -> bool:
+        """Check if model supports top_p parameter."""
+        methods = model_data.get('supportedGenerationMethods', [])
+        return 'generateContent' in methods
+
+    def _supports_top_k(self, model_data: dict) -> bool:
+        """Check if model supports top_k parameter."""
+        methods = model_data.get('supportedGenerationMethods', [])
+        return 'generateContent' in methods
 
     def get_model_capabilities(self, model_id: str) -> Optional[Dict]:
         """Get capabilities for a specific Google model."""
-        capabilities = {
-            "gemini-1.5-pro": {
-                "reasoning": "Expert",
-                "coding": "Advanced",
-                "mathematics": "Expert",
-                "multimodal": "Expert",
-                "context_length": "2M tokens",
-                "languages": "100+"
-            },
-            "gemini-1.5-flash": {
-                "reasoning": "Advanced",
-                "coding": "Advanced",
-                "mathematics": "Advanced",
-                "multimodal": "Advanced",
-                "context_length": "1M tokens",
-                "speed": "Very Fast"
-            }
-        }
+        # This could be enhanced with real-time capability detection
+        return None
 
-        return capabilities.get(model_id.replace("google-", ""))
+
+def main():
+    """Test Google AI integration."""
+    print("🤖 Testing Google AI Integration")
+    print("=" * 40)
+
+    google = GoogleIntegration()
+
+    # Fetch Google models
+    print("Fetching Google AI models...")
+    models = google.fetch_available_models(limit=10)
+
+    print(f"Found {len(models)} models:")
+    for model in models:
+        context = f"{model.context_length:,}" if model.context_length else "Unknown"
+        tasks = ", ".join(task.value for task in model.task_types[:2])
+        print(f"  • {model.name} ({context} tokens, {tasks})")
+
+    print("\n✅ Google AI integration test complete!")
+
+
+if __name__ == "__main__":
+    main()

@@ -16,14 +16,17 @@ jupyter>=1.0.0             # Jupyter notebook environment
 requests>=2.31.0           # HTTP requests for API calls
 supabase>=2.0.0            # Database integration
 huggingface_hub>=0.16.0    # HuggingFace API integration
-python-dotenv>=1.0.0       # Environment variables management
+
 
 # Stage 4: Web application interface (🚧 Current)
 flask>=2.3.0               # Web framework
 jinja2>=3.1.0              # Template engine (included with Flask)
 werkzeug>=2.3.0            # WSGI toolkit (included with Flask)
+gunicorn>=21.2.0           # Production WSGI server
 
 # Stage 5+: Future dependencies
 # fastapi>=0.100.0         # Alternative web framework (Stage 5+)
 # openai>=1.0.0            # OpenAI API (Stage 5+)
-# anthropic>=0.3.0         # Anthropic API (Stage 5+)
+anthropic>=0.3.0         # Anthropic API (Stage 5+)
+google-generativeai>=0.1.0 # Google Generative AI API (Stage 5+)
+openai>=1.0.0            # OpenAI API (Stage 5+)
